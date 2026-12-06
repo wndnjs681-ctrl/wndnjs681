@@ -50,6 +50,7 @@ def main():
                     links.add(h if h.startswith("http") else "https://www.msci.com" + h)
     open(os.path.join(OUT, "links.txt"), "w").write("\n".join(sorted(links)))
     cand = [l for l in links if re.search(r"(GIMI|Global_Investable_Market_Index|Global Investable Market Index|global-investable-market)", l, re.I)]
+    cand = ["https://www.msci.com/index/methodology/latest/GIMI"] + cand
     cand += ["https://www.msci.com/eqb/methodology/meth_docs/MSCI_GIMIMethodology.pdf",
              "https://www.msci.com/documents/10199/4a8a1d5e-56e3-4c58-8a1f-3a6ea3b0b5c2",
              "https://www.msci.com/indexes/documents/methodology/2_MSCI_Global_Investable_Market_Indexes_Methodology.pdf"]
@@ -60,6 +61,10 @@ def main():
             pdf_text(r.content, "gimi"); log("GIMI saved from", u); got = True; break
     if not got:
         log("GIMI PDF not found; see links.txt")
+    # 최근 방법론 변경 요약(2026년 7월)
+    r = get("https://www.msci.com/eqb/methodology/meth_docs/MSCI_Jul26_GIMIMethod_Summary.pdf")
+    if r is not None and r.ok and r.content[:4] == b"%PDF":
+        pdf_text(r.content, "gimi_jul26_summary")
     # EWY 보유 종목
     r = get("https://www.ishares.com/us/products/239681/ishares-msci-south-korea-capped-etf/1467271812596.ajax?fileType=csv&fileName=EWY_holdings&dataType=fund")
     if r is not None and r.ok and len(r.content) > 1000:
