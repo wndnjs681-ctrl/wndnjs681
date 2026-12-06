@@ -1,0 +1,6 @@
+200 1833 https://www.msci.com/indexes/index-resources/index-methodology
+200 1833 https://www.msci.com/index-methodology
+200 340085 https://www.msci.com/our-solutions/indexes/index-methodology
+200 6104936 https://www.msci.com/eqb/methodology/meth_docs/MSCI_GIMIMethodology.pdf
+GIMI saved from https://www.msci.com/eqb/methodology/meth_docs/MSCI_GIMIMethodology.pdf
+200 1512598 https://www.ishares.com/us/products/239681/ishares-msci-south-korea-capped-etf/1467271812596.ajax?fileType=csv&fileName=EWY_holdings&dataType=fund
