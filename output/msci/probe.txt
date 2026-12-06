@@ -1,0 +1,52 @@
+GET 200 1794562 text/html;charset=UTF-8 https://www.ishares.com/us/products/239681/ishares-msci-south-korea-capped-etf
+GET 200 1512598 text/csv;charset=UTF-8 https://www.ishares.com/us/products/239681/ishares-msci-south-korea-capped-etf/1467271812596.ajax?fileType=csv&fileName=EWY_holdings&dataType=fund
+  head: <!DOCTYPE html> | <html xmlns="http://www.w3.org/1999/xhtml" prefix="og: http://ogp.me/ns#" lang="en-US" xml:lang="en-US"> | <head> | <link rel="preload" href="/blk-one02-c-assets/include/bundles/minified-49f85825345381711e96b5a0b7b9e69c.css" as="style" /> | <link rel="preload" href="/blk-one02-c-assets/inc
+GET 200 1512571 application/json;charset=UTF-8 https://www.ishares.com/us/products/239681/ishares-msci-south-korea-capped-etf/1467271812596.ajax?tab=all&fileType=json
+  head: <!DOCTYPE html> | <html xmlns="http://www.w3.org/1999/xhtml" prefix="og: http://ogp.me/ns#" lang="en-US" xml:lang="en-US"> | <head> | <link rel="preload" href="/blk-one02-c-assets/include/bundles/minified-49f85825345381711e96b5a0b7b9e69c.css" as="style" /> | <link rel="preload" href="/blk-one02-c-assets/inc
+GET 200 1512505 text/csv;charset=UTF-8 https://www.ishares.com/us/products/239681/fund/1467271812596.ajax?fileType=csv&fileName=EWY_holdings&dataType=fund
+  head: <!DOCTYPE html> | <html xmlns="http://www.w3.org/1999/xhtml" prefix="og: http://ogp.me/ns#" lang="en-US" xml:lang="en-US"> | <head> | <link rel="preload" href="/blk-one02-c-assets/include/bundles/minified-49f85825345381711e96b5a0b7b9e69c.css" as="style" /> | <link rel="preload" href="/blk-one02-c-assets/inc
+GET 200 1518 text/html; charset=utf-8 https://comp.fnguide.com/SVO2/ASP/SVD_Main.asp?pGB=1&gicode=A005930&cID=&MenuYn=Y&ReportGB=&NewMenuID=101&stkGb=701
+   유동주식수 → 없음
+   외국인 보유비중 → 없음
+   발행주식수 → 없음
+   최대주주 → 없음
+GET 200 1518 text/html; charset=utf-8 https://comp.fnguide.com/SVO2/ASP/SVD_Main.asp?pGB=1&gicode=A015760&cID=&MenuYn=Y&ReportGB=&NewMenuID=101&stkGb=701
+   유동주식수 → 없음
+   외국인 보유비중 → 없음
+   발행주식수 → 없음
+   최대주주 → 없음
+GET 200 93424 text/html; charset=utf-8 https://finance.naver.com/item/main.naver?code=005930
+   상장주식수 → 없음
+   외국인한도주식수 → 없음
+   외국인보유주식수 → 없음
+   외국인소진율 → 없음
+GET 200 93424 text/html; charset=utf-8 https://finance.naver.com/item/main.naver?code=015760
+   상장주식수 → 없음
+   외국인한도주식수 → 없음
+   외국인보유주식수 → 없음
+   외국인소진율 → 없음
+GET 200 93422 text/html; charset=utf-8 https://finance.naver.com/item/main.naver?code=017670
+   상장주식수 → 없음
+   외국인한도주식수 → 없음
+   외국인보유주식수 → 없음
+   외국인소진율 → 없음
+      Symbol                       Name
+30    310970        TIGER MSCI Korea TR
+41    278540        KODEX MSCI Korea TR
+166   251350              KODEX MSCI선진국
+434   182480       TIGER 미국MSCI리츠(합성 H)
+462   332940       HANARO MSCI Korea TR
+469   195980         PLUS 신흥국MSCI(합성 H)
+693   256440          ACE MSCI인도네시아(합성)
+744   156080           KODEX MSCI Korea
+758   195970         PLUS 선진국MSCI(합성 H)
+842   419430      KODEX 차이나2차전지MSCI(합성)
+858   265690            ACE 러시아MSCI(합성)
+863   289040   KODEX MSCI KOREA ESG유니버설
+886   289250   TIGER MSCI KOREA ESG유니버설
+915   225060  TIGER 이머징마켓MSCI레버리지(합성 H)
+916   289260    TIGER MSCI KOREA ESG리더스
+1026  310080       RISE 중국MSCI China(H)
+1054  189400         PLUS 글로벌MSCI(합성 H)
+1108  291890         KODEX MSCI EM선물(H)
+1177  291130            ACE MSCI멕시코(합성)
