@@ -18,8 +18,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: sudo apt-get install -y -qq poppler-utils >/dev/null && pip install --quiet requests
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null && pip install --quiet requests finance-datareader
       - run: python msci_fetch.py
+      - run: python msci_probe.py || true
       - name: Commit
         run: |
           git config user.name  "github-actions[bot]"
