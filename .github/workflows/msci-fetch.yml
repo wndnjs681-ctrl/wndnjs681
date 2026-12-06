@@ -1,0 +1,30 @@
+name: msci-fetch
+
+# MSCI 룰북(GIMI 방법론 PDF → 텍스트)·EWY 보유 종목 받아오기 — 수동 실행
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null && pip install --quiet requests
+      - run: python msci_fetch.py
+      - name: Commit
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/msci
+          git diff --staged --quiet || git commit -m "msci-fetch: $(date -u +%Y-%m-%d\ %H:%M) UTC"
+          git pull --rebase --autostash || true
+          git push
