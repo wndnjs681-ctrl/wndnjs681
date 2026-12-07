@@ -26,51 +26,33 @@ def tryget(s, u, **kw):
 
 
 s = requests.Session()
-for nm, u in [("sa", "https://stockanalysis.com/quote/krx/278540/holdings/"), ("funetf", "https://www.funetf.co.kr/product/etf/view/KR7278540000")]:
+for u in ["https://www.samsungfund.com/api/v1/kodex/search.do?searchText=278540",
+          "https://www.samsungfund.com/api/v1/kodex/product-list.do",
+          "https://www.samsungfund.com/etf/search.do?searchText=278540"]:
     r = tryget(s, u)
     if r is not None and r.ok:
-        open(os.path.join(OUT, "probe_" + nm + ".html"), "w").write(r.text)
-        t = re.sub(r"<[^>]+>", " ", r.text); t = re.sub(r"\s+", " ", t)
-        log("  ", nm, "codes", len(set(re.findall(r"\b\d{6}\b", r.text))), t[:200])
-open(os.path.join(OUT, "probe.txt"), "w").write("\n".join(L))
-raise SystemExit
-# 1) pykrx ETF PDF
-try:
-    from pykrx import stock
-    for d in ["20261204", "20261203"]:
-        try:
-            df = stock.get_etf_portfolio_deposit_file("278540", d)
-            log("pykrx", d, len(df), list(df.columns)[:6], df.head(3).to_string()[:300] if len(df) else "")
-            if len(df):
-                break
-        except Exception as e:
-            log("pykrx err", d, type(e).__name__, str(e)[:200])
-except Exception as e:
-    log("pykrx import", e)
-# 2) KRX 직접
-try:
-    s2 = requests.Session()
-    tryget(s2, "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201030108")
-    r = s2.post("https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd", headers={**UA, "Referer": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201030108"},
-                data={"bld": "dbms/MDC/STAT/standard/MDCSTAT05001", "locale": "ko_KR", "trdDd": "20261204", "isuCd": "KR7278540003", "share": "1", "money": "1", "csvxls_isNo": "false"}, timeout=30)
-    log("KRX", r.status_code, r.text[:400])
-except Exception as e:
-    log("KRX err", e)
-# 3) 삼성 KODEX 사이트
-for u in ["https://www.samsungfund.com/etf/product/view.do?id=2ETFA9", "https://www.samsungfund.com/api/v1/kodex/product/2ETFA9.do"]:
-    r = tryget(s, u)
-    if r is not None and r.ok:
-        log("  ", r.text[:300].replace("\n", " "))
-# 4) 미래 TIGER
-r = tryget(s, "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7310970000")
+        ids = sorted(set(re.findall(r"2ETF[0-9A-Z]{2}", r.text)))
+        i = r.text.find("278540")
+        log("  ids", len(ids), ids[:80], "| 278540 near:", r.text[max(0, i - 300):i + 100] if i >= 0 else "없음")
+r = tryget(s, "https://etf.dws.com/en-gb/LU0292100190-msci-korea-ucits-etf-1c/")
 if r is not None and r.ok:
-    m = re.findall(r'[^"\']*(?:pdf|PDF|excel|Excel)[^"\']*', r.text)
-    log("  tiger links", m[:20])
-# 5) 네이버 etfAnalysis 안의 구성 종목 수
-r = tryget(s, "https://m.stock.naver.com/api/stock/278540/etfAnalysis")
-if r is not None and r.ok:
-    j = r.json(); log("  naver keys", list(j.keys()))
-    for k, v in j.items():
-        if isinstance(v, list):
-            log("  ", k, len(v), str(v[:2])[:300])
+    log("  dws links", sorted(set(re.findall(r'https?://[^"\']*(?:export|constituent|holding)[^"\']*', r.text)))[:10])
+BASE = os.getenv("KIS_BASE", "https://openapi.koreainvestment.com:9443")
+KEY, SECRET = os.getenv("KIS_APP_KEY", "").strip(), os.getenv("KIS_APP_SECRET", "").strip()
+if KEY:
+    j = requests.post(BASE + "/oauth2/tokenP", json={"grant_type": "client_credentials", "appkey": KEY, "appsecret": SECRET}, timeout=20).json()
+    tok = j.get("access_token")
+    if tok:
+        U = {}
+        for etf in ["278540", "310970", "332940", "156080"]:
+            h = {"authorization": "Bearer " + tok, "appkey": KEY, "appsecret": SECRET, "tr_id": "FHKST121600C0", "custtype": "P"}
+            r = requests.get(BASE + "/uapi/etfetn/v1/quotations/inquire-component-stock-price", headers=h,
+                             params={"FID_COND_MRKT_DIV_CODE": "J", "FID_INPUT_ISCD": etf, "FID_COND_SCR_DIV_CODE": "11216"}, timeout=20)
+            o2 = r.json().get("output2") or []
+            cs = [x["stck_shrn_iscd"] for x in o2]
+            log("KIS", etf, len(cs), cs)
+            for c in cs:
+                U[c] = U.get(c, 0) + 1
+            time.sleep(0.4)
+        log("union", len(U))
 open(os.path.join(OUT, "probe.txt"), "w").write("\n".join(L))
