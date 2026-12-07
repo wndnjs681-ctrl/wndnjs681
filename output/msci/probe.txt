@@ -1,3 +1,3 @@
-GET 200 83368 text/html https://stockanalysis.com/quote/krx/278540/holdings/
+GET 200 83097 text/html https://stockanalysis.com/quote/krx/278540/holdings/
    sa codes 26  {"@context":"https://schema.org","@type":"WebPage","name":"KRX:278540 Holdings List - KODEX MSCI Korea TR","description":"A list of holdings for KRX:278540 (KODEX MSCI Korea TR) with details about ea
-GET 403 4547 text/html; charset=UTF-8 https://www.funetf.co.kr/product/etf/view/KR7278540000
+GET 403 4548 text/html; charset=UTF-8 https://www.funetf.co.kr/product/etf/view/KR7278540000
