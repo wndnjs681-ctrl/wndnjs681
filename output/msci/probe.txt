@@ -1,3 +1,22 @@
-GET 200 83097 text/html https://stockanalysis.com/quote/krx/278540/holdings/
-   sa codes 26  {"@context":"https://schema.org","@type":"WebPage","name":"KRX:278540 Holdings List - KODEX MSCI Korea TR","description":"A list of holdings for KRX:278540 (KODEX MSCI Korea TR) with details about ea
-GET 403 4548 text/html; charset=UTF-8 https://www.funetf.co.kr/product/etf/view/KR7278540000
+GET 404 63793 text/html;charset=UTF-8 https://www.samsungfund.com/api/v1/kodex/search.do?searchText=278540
+GET 404 63793 text/html;charset=UTF-8 https://www.samsungfund.com/api/v1/kodex/product-list.do
+GET 200 85830 text/html;charset=UTF-8 https://www.samsungfund.com/etf/search.do?searchText=278540
+  ids 5 ['2ETFJ9', '2ETFL3', '2ETFL9', '2ETFM2', '2ETFM8'] | 278540 near:  = new Sns('6e34a757331dff5182c5ac77ed6ececc');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1440">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+
+<title>통합검색 | Kodex</title>
+<link rel="canonical" href="https://www.samsungfund.com/etf/search.do?searchText=278540"/>
+
+<meta name="keyword"			content="Kodex, 통합검색"/>
+<meta name="description"		content="찾으시는
+GET 429 65 text/html https://etf.dws.com/en-gb/LU0292100190-msci-korea-ucits-etf-1c/
+KIS 278540 30 ['005930', '000660', '005935', '402340', '009150', '105560', '055550', '005380', '086790', '068270', '006400', '012450', '028260', '000270', '034020', '035420', '032830', '034730', '316140', '012330', '005490', '066570', '000810', '207940', '033780', '373220', '267260', '298040', '010120', '009540']
+KIS 310970 30 ['005930', '000660', '005935', '402340', '009150', '105560', '055550', '005380', '086790', '068270', '006400', '012450', '028260', '000270', '034020', '035420', '032830', '034730', '316140', '012330', '005490', '066570', '000810', '207940', '033780', '373220', '267260', '010120', '298040', '009540']
+KIS 332940 30 ['005930', '000660', '005935', '402340', '009150', '105560', '055550', '005380', '086790', '068270', '006400', '012450', '028260', '000270', '034020', '035420', '032830', '034730', '316140', '012330', '005490', '066570', '000810', '207940', '033780', '373220', '267260', '010120', '298040', '009540']
+KIS 156080 30 ['005930', '000660', '005935', '402340', '009150', '105560', '055550', '005380', '086790', '068270', '006400', '012450', '028260', '000270', '034020', '035420', '032830', '034730', '316140', '012330', '005490', '066570', '000810', '207940', '033780', '373220', '267260', '298040', '010120', '009540']
+union 30
