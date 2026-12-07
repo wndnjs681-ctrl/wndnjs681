@@ -26,6 +26,11 @@ def tryget(s, u, **kw):
 
 
 s = requests.Session()
+r = tryget(s, "https://www.samsungfund.com/api/v1/kodex/product/2ETFA9.do")
+if r is not None and r.ok:
+    open(os.path.join(OUT, "kodex_2ETFA9.json"), "w").write(r.text)
+open(os.path.join(OUT, "probe.txt"), "w").write("\n".join(L))
+raise SystemExit
 # 1) pykrx ETF PDF
 try:
     from pykrx import stock
