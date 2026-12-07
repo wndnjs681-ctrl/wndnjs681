@@ -3,8 +3,8 @@
 """
 MSCI 룰북·자료 받아오기 (수동 실행용)
   - MSCI 방법론 페이지에서 GIMI(Global Investable Market Indexes) 방법론 PDF 를 찾아 텍스트로 저장
-  - iShares EWY(MSCI Korea 추종 ETF) 보유 종목 CSV 저장 → 현재 MSCI Korea 구성 종목 근사
-결과: output/msci/ (gimi.txt, links.txt, ewy_holdings.csv, log.txt)
+  - 2026년 7월 방법론 변경 요약 PDF
+결과: output/msci/ (gimi.txt, gimi_jul26_summary.txt, links.txt, log.txt)
 """
 import os, re, subprocess, sys
 import requests
@@ -65,10 +65,6 @@ def main():
     r = get("https://www.msci.com/eqb/methodology/meth_docs/MSCI_Jul26_GIMIMethod_Summary.pdf")
     if r is not None and r.ok and r.content[:4] == b"%PDF":
         pdf_text(r.content, "gimi_jul26_summary")
-    # EWY 보유 종목
-    r = get("https://www.ishares.com/us/products/239681/ishares-msci-south-korea-capped-etf/1467271812596.ajax?fileType=csv&fileName=EWY_holdings&dataType=fund")
-    if r is not None and r.ok and len(r.content) > 1000:
-        open(os.path.join(OUT, "ewy_holdings.csv"), "wb").write(r.content)
     open(os.path.join(OUT, "log.txt"), "w").write("\n".join(LOG))
 
 

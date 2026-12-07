@@ -1,12 +1,8 @@
 name: msci-fetch
 
-# MSCI 룰북(GIMI 방법론 PDF → 텍스트)·EWY 보유 종목 받아오기 — 수동 실행
+# MSCI 룰북(GIMI 방법론 PDF → 텍스트) 받아오기 — 수동 실행(룰북이 바뀌었을 때)
 on:
   workflow_dispatch:
-    inputs:
-      full:
-        description: "룰북도 다시 받기(yes)"
-        default: "no"
 
 permissions:
   contents: write
@@ -22,14 +18,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: sudo apt-get install -y -qq poppler-utils >/dev/null && pip install --quiet requests finance-datareader pykrx
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null && pip install --quiet requests finance-datareader
       - run: python msci_fetch.py
-        if: ${{ github.event.inputs.full == 'yes' }}
-      - name: Probe
-        env:
-          KIS_APP_KEY: ${{ secrets.KIS_APP_KEY || secrets.KIS_APPKEY || secrets.APP_KEY || secrets.APPKEY || secrets.KIS_KEY || secrets.KIS_API_KEY || secrets.KOREA_INVEST_APP_KEY || secrets.HANTU_APP_KEY }}
-          KIS_APP_SECRET: ${{ secrets.KIS_APP_SECRET || secrets.KIS_APPSECRET || secrets.APP_SECRET || secrets.APPSECRET || secrets.KIS_SECRET || secrets.KIS_API_SECRET || secrets.KOREA_INVEST_APP_SECRET || secrets.HANTU_APP_SECRET }}
-        run: python msci_probe.py || true
       - name: Commit
         run: |
           git config user.name  "github-actions[bot]"
