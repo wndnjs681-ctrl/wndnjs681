@@ -1,14 +1,17 @@
-GET 500 245148 text/html; Charset=UTF-8 https://etf.dws.com/etfdata/export/GBR/ENG/excel/product/constituent/LU0292100190/
-GET 500 245148 text/html; Charset=UTF-8 https://etf.dws.com/etfdata/export/DEU/DEU/excel/product/constituent/LU0292100190/
-GET 404 304896 text/html; charset=utf-8 https://www.ishares.com/uk/individual/en/products/251852/ishares-msci-korea-ucits-etf-inc-fund/1506575576011.ajax?fileType=csv&fileName=IKOR_holdings&dataType=fund
-  head <!doctype html> | <html lang="en-GB"> |   <head> |     <meta charset="UTF-8" /> |     <meta name="viewport" content="width=device-width, initial-scale=1.0" /> |     <link rel="icon" href="/favicon.ico" type="im
-GET 200 1512598 text/csv;charset=UTF-8 https://www.ishares.com/us/products/239681/ishares-msci-south-korea-capped-etf/1467271812596.ajax?fileType=csv&fileName=EWY_holdings&dataType=fund
-  head <!DOCTYPE html> | <html xmlns="http://www.w3.org/1999/xhtml" prefix="og: http://ogp.me/ns#" lang="en-US" xml:lang="en-US"> | <head> | <link rel="preload" href="/blk-one02-c-assets/include/bundles/minified-4
+pykrx 20261204 0 [] 
+pykrx 20261203 0 [] 
+GET 200 407 text/html;charset=utf-8 https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201030108
+KRX 400 LOGOUT
+GET 200 74743 text/html;charset=UTF-8 https://www.samsungfund.com/etf/product/view.do?id=2ETFA9
+   <!DOCTYPE html>  <html lang="ko" id="top-of-site"> <head> 	     <script> 	var lang			= "ko"; 	var langUri         = ""; 	var resourceDomain	= "/assets"; </script>  	    	 	         <script> 	(function() { 		const hostname	= location.hostname; 		const isLocal	= hostname.
+GET 200 155632 application/json https://www.samsungfund.com/api/v1/kodex/product/2ETFA9.do
+   {"suik":{"standardList":[{"BM_IDX":27610.99,"TAX_F_P_DIFF":270.69,"SEC_CLOSE_P":29485,"F_P_DIFF":272.19,"BM_IDX_DIFF":243.43,"BM_IDX_RATIO_RAW":0.00889483753758099004807151240373639448,"SEC_CLOSE_P_RATIO_RAW":-0.0184753661784287616511318242343541944075,"F_P_RATIO":0.91,"F_P":30191.04,"EVAL_D":"20261
+GET 403 882 text/html https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7310970000
 GET 200 4475 application/json;charset=UTF-8 https://m.stock.naver.com/api/stock/278540/etfAnalysis
-  head {"itemCode":"278540","itemName":"KODEX MSCI Korea TR","etfSummary":"MSCI KOREA GROSS TR(Total Return) Index 지수를 기초지수로 하여 1좌당 순자산가치의 변동률을 기초지수의 변동률과 유사하도록 투자신탁재산을 운용함을 그 운용목적으로 합니다.","listedDate":"20171109","issuerName":"삼성자산운용(ETF)","etfBaseIndex":"MSCI Korea TR Index","marketValue":"1조 8,176억","totalNav":"1조 7,856억","nav":29176.08,"etfChaseEarningRateSymbol":"+","etfChaseEarningRate":1.000000,"de
-GET 404 4209 text/html;charset=UTF-8 https://m.stock.naver.com/api/etf/278540/portfolio
-GET 200 8961 application/json;charset=UTF-8 https://m.stock.naver.com/api/stock/278540/integration
-  head {"stockEndType":"etf","itemCode":"278540","reutersCode":"278540","stockName":"KODEX MSCI Korea TR","totalInfos":[{"code":"lastClosePrice","key":"전일","value":"29,225"},{"code":"openPrice","key":"시가","value":"29,655","compareToPreviousPrice":{"code":"2","text":"상승","name":"RISING"}},{"code":"highPrice","key":"고가","value":"29,700","compareToPreviousPrice":{"code":"2","text":"상승","name":"RISING"}},{"c
-KIS page 0 tr_cont  n 30 o1 keys ['stck_prpr', 'prdy_vrss', 'prdy_vrss_sign', 'prdy_ctrt', 'etf_cnfg_issu_avls', 'nav', 'nav_prdy_vrss_sign', 'nav_prdy_vrss', 'nav_prdy_ctrt', 'etf_ntas_ttam', 'prdy_clpr_nav', 'oprc_nav', 'hprc_nav', 'lprc_nav', 'etf_cu_unit_scrt_cnt', 'etf_cnfg_issu_cnt']
-KIS total 30 30 ['373220', '267260', '298040', '010120', '009540']
-KIS o1 {"stck_prpr": "29570", "prdy_vrss": "345", "prdy_vrss_sign": "2", "prdy_ctrt": "1.18", "etf_cnfg_issu_avls": "295512", "nav": "29560.49", "nav_prdy_vrss_sign": "2", "nav_prdy_vrss": "384.41", "nav_prdy_ctrt": "1.32", "etf_ntas_ttam": "17855", "prdy_clpr_nav": "29176.08", "oprc_nav": "29465.03", "hprc_nav": "29786.82", "lprc_nav": "29465.03", "etf_cu_unit_scrt_cnt": "100000", "etf_cnfg_issu_cnt": "75"}
+  naver keys ['itemCode', 'itemName', 'etfSummary', 'listedDate', 'issuerName', 'etfBaseIndex', 'marketValue', 'totalNav', 'nav', 'etfChaseEarningRateSymbol', 'etfChaseEarningRate', 'deviationSign', 'deviationRate', 'totalFee', 'chaseErrorRate', 'taxationTypeCode', 'themeReturns', 'returnPerformanceReferenceDate', 'returnPerformanceList', 'navPerformanceReferenceDate', 'navPerformanceList', 'cumulativeNetInflowList', 'assetPortfolioTotalWeight', 'assetPortfolioList', 'countryPortfolioTotalWeight', 'countryPortfolioList', 'sectorPortfolioTotalWeight', 'sectorPortfolioList', 'etfTop10MajorConstituentAssets', 'dividend', 'marketValueRaw']
+   returnPerformanceList 9 [{'periodTypeCode': 'D1', 'value': -4.82}, {'periodTypeCode': 'W1', 'value': 8.0}]
+   navPerformanceList 9 [{'periodTypeCode': 'D1', 'value': -5.38}, {'periodTypeCode': 'W1', 'value': 7.5}]
+   assetPortfolioList 5 [{'detailTypeCode': 'EQUITY', 'weight': 99.56}, {'detailTypeCode': 'CASH', 'weight': 0.05}]
+   countryPortfolioList 6 [{'detailTypeCode': 'KR', 'weight': 99.61}, {'detailTypeCode': 'US', 'weight': 0.0}]
+   sectorPortfolioList 12 [{'detailTypeCode': 'IT', 'weight': 68.25}, {'detailTypeCode': 'INDUSTRIALS', 'weight': 12.08}]
+   etfTop10MajorConstituentAssets 10 [{'seq': 1, 'itemCode': '005930', 'itemName': '삼성전자', 'stockCount': '5,123', 'etfWeight': '33.15%'}, {'seq': 2, 'itemCode': '000660', 'itemName': 'SK하이닉스', 'stockCount': '620', 'etfWeight': '26.63%'}]
