@@ -260,12 +260,11 @@ def main():
                     "conf": any(x["code"] in conf_set for x in xs),
                     "kin": main_x["name"] in known_in or cc in known_in, "kout": main_x["name"] in known_out or cc in known_out})
     out.sort(key=lambda o: -o["cm"])
-    # 투자 가능 종목(순위 매길 때 쓰는 느슨한 기준 = 기존 종목 완충 기준): FIF ≥ 0.15, 외국인 여유 ≥ 15%(한도 종목), 유동성(12M ATVR 10%·3M 5%·빈도 70%)
+    # 투자 가능 종목(순위 매길 때 쓰는 느슨한 기준 = 기존 종목 완충 기준): FIF ≥ 0.15, 유동성(12M ATVR 10%·3M 5%·빈도 70%)
+    # 외국인 여유분 15% 조건은 신규 편입에만 적용(룰북 3.1.2.6) → 순위에선 빼지 않고 화면에서 신규 후보에만 적용
     def elig(o):
         best = max(o["s"], key=lambda x: x["mc"] * (x["fif"] or 0))
         if (best["fif"] or 0) < 0.15:
-            return False
-        if best["room"] is not None and best["room"] < 15:
             return False
         if best["a12"] is not None and (best["a12"] < 10 or (best["a3"] or 0) < 5 or (best["fot"] or 0) < 70):
             return False
