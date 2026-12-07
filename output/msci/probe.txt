@@ -1,52 +1,24 @@
-GET 200 1794562 text/html;charset=UTF-8 https://www.ishares.com/us/products/239681/ishares-msci-south-korea-capped-etf
-GET 200 1512598 text/csv;charset=UTF-8 https://www.ishares.com/us/products/239681/ishares-msci-south-korea-capped-etf/1467271812596.ajax?fileType=csv&fileName=EWY_holdings&dataType=fund
-  head: <!DOCTYPE html> | <html xmlns="http://www.w3.org/1999/xhtml" prefix="og: http://ogp.me/ns#" lang="en-US" xml:lang="en-US"> | <head> | <link rel="preload" href="/blk-one02-c-assets/include/bundles/minified-49f85825345381711e96b5a0b7b9e69c.css" as="style" /> | <link rel="preload" href="/blk-one02-c-assets/inc
-GET 200 1512571 application/json;charset=UTF-8 https://www.ishares.com/us/products/239681/ishares-msci-south-korea-capped-etf/1467271812596.ajax?tab=all&fileType=json
-  head: <!DOCTYPE html> | <html xmlns="http://www.w3.org/1999/xhtml" prefix="og: http://ogp.me/ns#" lang="en-US" xml:lang="en-US"> | <head> | <link rel="preload" href="/blk-one02-c-assets/include/bundles/minified-49f85825345381711e96b5a0b7b9e69c.css" as="style" /> | <link rel="preload" href="/blk-one02-c-assets/inc
-GET 200 1512505 text/csv;charset=UTF-8 https://www.ishares.com/us/products/239681/fund/1467271812596.ajax?fileType=csv&fileName=EWY_holdings&dataType=fund
-  head: <!DOCTYPE html> | <html xmlns="http://www.w3.org/1999/xhtml" prefix="og: http://ogp.me/ns#" lang="en-US" xml:lang="en-US"> | <head> | <link rel="preload" href="/blk-one02-c-assets/include/bundles/minified-49f85825345381711e96b5a0b7b9e69c.css" as="style" /> | <link rel="preload" href="/blk-one02-c-assets/inc
 GET 200 1518 text/html; charset=utf-8 https://comp.fnguide.com/SVO2/ASP/SVD_Main.asp?pGB=1&gicode=A005930&cID=&MenuYn=Y&ReportGB=&NewMenuID=101&stkGb=701
+  fnguide body:  |  | <!DOCTYPE html> | <html lang="ko"> | <head> |     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"> |     <meta charset="utf-8"> |     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" /> |     <meta name="author" content=""> |     <meta name="description" content=""> |     <title>페이지 없음</title> |      |     <link href="https://wcompcdn.fnguide.com/bundles/jquery/css?ver=20261117125055" rel="stylesheet"/> |  |     <link href="https://wcompcdn.fnguide.com/bundles/css?ver=20261117125055" rel="stylesheet"/> |  |     <script src="https:/
+GET 200 91276 text/html; charset=utf-8 https://navercomp.wisereport.co.kr/v2/company/c1010001.aspx?cmp_cd=005930
    유동주식수 → 없음
-   외국인 보유비중 → 없음
-   발행주식수 → 없음
-   최대주주 → 없음
-GET 200 1518 text/html; charset=utf-8 https://comp.fnguide.com/SVO2/ASP/SVD_Main.asp?pGB=1&gicode=A015760&cID=&MenuYn=Y&ReportGB=&NewMenuID=101&stkGb=701
+   발행주식수 → 발행주식수/유동비율 5,846,278,608주 / 74.97% 외국인지분율 46.06% 수익률 (1M/3M/6M/1Y) -13.39% / -26.11% / -46.29% / +79.64% * 수정주가(차트포함), 보통주 기준, * 52주베타: 주간수익
+   외국인지분율 → 외국인지분율 46.06% 수익률 (1M/3M/6M/1Y) -13.39% / -26.11% / -46.29% / +79.64% * 수정주가(차트포함), 보통주 기준, * 52주베타: 주간수익률 기준 주가/상대수익률 주가/상대수익률 주가/거래대금 외국인지
+   최대주주 → 최대주주등 19 1,151,149,857 19.69 10%이상주주 5%이상주주 17 759,028,728 12.98 기타주주 1,367 5,733,168 0.10 [기준: 2026.12.04] 주요주주명, 보유주식수(보통주), 보유지분(%) 목록 주요
+GET 200 89361 text/html; charset=utf-8 https://navercomp.wisereport.co.kr/v2/company/c1010001.aspx?cmp_cd=015760
    유동주식수 → 없음
-   외국인 보유비중 → 없음
-   발행주식수 → 없음
-   최대주주 → 없음
-GET 200 93424 text/html; charset=utf-8 https://finance.naver.com/item/main.naver?code=005930
-   상장주식수 → 없음
-   외국인한도주식수 → 없음
-   외국인보유주식수 → 없음
-   외국인소진율 → 없음
+   발행주식수 → 발행주식수/유동비율 641,964,077주 / 45.05% 외국인지분율 20.13% 수익률 (1M/3M/6M/1Y) -16.26% / -20.68% / -34.11% / -49.60% * 수정주가(차트포함), 보통주 기준, * 52주베타: 주간수익률 
+   외국인지분율 → 외국인지분율 20.13% 수익률 (1M/3M/6M/1Y) -16.26% / -20.68% / -34.11% / -49.60% * 수정주가(차트포함), 보통주 기준, * 52주베타: 주간수익률 기준 주가/상대수익률 주가/상대수익률 주가/거래대금 외국인지
+   최대주주 → 최대주주등 2 328,077,058 51.11 10%이상주주 5%이상주주 1 44,185,346 6.88 기타주주 20 9,053,956 1.41 [기준: 2026.12.04] 주요주주명, 보유주식수(보통주), 보유지분(%) 목록 주요주주 보유주식수 
 GET 200 93424 text/html; charset=utf-8 https://finance.naver.com/item/main.naver?code=015760
    상장주식수 → 없음
    외국인한도주식수 → 없음
    외국인보유주식수 → 없음
    외국인소진율 → 없음
-GET 200 93422 text/html; charset=utf-8 https://finance.naver.com/item/main.naver?code=017670
-   상장주식수 → 없음
-   외국인한도주식수 → 없음
-   외국인보유주식수 → 없음
-   외국인소진율 → 없음
-      Symbol                       Name
-30    310970        TIGER MSCI Korea TR
-41    278540        KODEX MSCI Korea TR
-166   251350              KODEX MSCI선진국
-434   182480       TIGER 미국MSCI리츠(합성 H)
-462   332940       HANARO MSCI Korea TR
-469   195980         PLUS 신흥국MSCI(합성 H)
-693   256440          ACE MSCI인도네시아(합성)
-744   156080           KODEX MSCI Korea
-758   195970         PLUS 선진국MSCI(합성 H)
-842   419430      KODEX 차이나2차전지MSCI(합성)
-858   265690            ACE 러시아MSCI(합성)
-863   289040   KODEX MSCI KOREA ESG유니버설
-886   289250   TIGER MSCI KOREA ESG유니버설
-915   225060  TIGER 이머징마켓MSCI레버리지(합성 H)
-916   289260    TIGER MSCI KOREA ESG리더스
-1026  310080       RISE 중국MSCI China(H)
-1054  189400         PLUS 글로벌MSCI(합성 H)
-1108  291890         KODEX MSCI EM선물(H)
-1177  291130            ACE MSCI멕시코(합성)
+KIS token True
+ETF 278540 0 정상처리 되었습니다. output1 {'stck_prpr': '29700', 'prdy_vrss': '475', 'prdy_vrss_sign': '2', 'prdy_ctrt': '1.63', 'etf_cnfg_issu_avls': '296759', 'nav': '29704.37', 'nav_prdy_vrss_sign': '2', 'nav_prdy_vrss': '528.29', 'nav_prdy_ctrt': '1.81', 'etf_ntas_ttam': '17855', 'prdy_clpr_nav': '29176.08', 'oprc_nav': '29465.03', 'hpr n 30 first [{'stck_shrn_iscd': '005930', 'hts_kor_isnm': '삼성전자', 'stck_prpr': '192400', 'prdy_vrss': '3600', 'prdy_vrss_sign': '2', 'prdy_ctrt': '1.91', 'acml_vol': '459414', 'acml_tr_pbmn': '88699821550', 'etf_cu_unit_scrt_cnt': '5123', 'tday_rsfl_rate': '0.69', 'prdy_vrss_vol': '-25751174', 'tr_pbmn_tnrt': '0.01', 'hts_avls': '11248240', 'etf_cnfg_issu_avls': '985665200', 'etf_cnfg_issu_rlim': '33.21', 'etf_vltn_amt': '967222400'}, {'stck_shrn_iscd': '000660', 'hts_kor_isnm': 'SK하이닉스', 'stck_prpr': '1275
+ETF 310970 0 정상처리 되었습니다. output1 {'stck_prpr': '37255', 'prdy_vrss': '550', 'prdy_vrss_sign': '2', 'prdy_ctrt': '1.50', 'etf_cnfg_issu_avls': '372810', 'nav': '37292.69', 'nav_prdy_vrss_sign': '2', 'nav_prdy_vrss': '647.30', 'nav_prdy_ctrt': '1.77', 'etf_ntas_ttam': '28033', 'prdy_clpr_nav': '36645.39', 'oprc_nav': '37007.71', 'hpr n 30 first [{'stck_shrn_iscd': '005930', 'hts_kor_isnm': '삼성전자', 'stck_prpr': '192300', 'prdy_vrss': '3500', 'prdy_vrss_sign': '2', 'prdy_ctrt': '1.85', 'acml_vol': '470207', 'acml_tr_pbmn': '90775232200', 'etf_cu_unit_scrt_cnt': '6441', 'tday_rsfl_rate': '0.79', 'prdy_vrss_vol': '-25740381', 'tr_pbmn_tnrt': '0.01', 'hts_avls': '11242394', 'etf_cnfg_issu_avls': '1238604300', 'etf_cnfg_issu_rlim': '33.22', 'etf_vltn_amt': '1216060800'}, {'stck_shrn_iscd': '000660', 'hts_kor_isnm': 'SK하이닉스', 'stck_prpr': '12
+ETF 156080 0 정상처리 되었습니다. output1 {'stck_prpr': '38890', 'prdy_vrss': '0', 'prdy_vrss_sign': '3', 'prdy_ctrt': '0.00', 'etf_cnfg_issu_avls': '396155', 'nav': '39796.91', 'nav_prdy_vrss_sign': '2', 'nav_prdy_vrss': '688.09', 'nav_prdy_ctrt': '1.76', 'etf_ntas_ttam': '234', 'prdy_clpr_nav': '39108.82', 'oprc_nav': '39494.81', 'hprc_na n 30 first [{'stck_shrn_iscd': '005930', 'hts_kor_isnm': '삼성전자', 'stck_prpr': '192100', 'prdy_vrss': '3300', 'prdy_vrss_sign': '2', 'prdy_ctrt': '1.75', 'acml_vol': '471040', 'acml_tr_pbmn': '90935332100', 'etf_cu_unit_scrt_cnt': '6844', 'tday_rsfl_rate': '0.85', 'prdy_vrss_vol': '-25739548', 'tr_pbmn_tnrt': '0.01', 'hts_avls': '11230701', 'etf_cnfg_issu_avls': '1314732400', 'etf_cnfg_issu_rlim': '33.19', 'etf_vltn_amt': '1292147200'}, {'stck_shrn_iscd': '000660', 'hts_kor_isnm': 'SK하이닉스', 'stck_prpr': '12
+PRICE 005930 {'hts_frgn_ehrt': '46.02', 'frgn_hldn_qty': '2690288004', 'lstn_stcn': '5846278608', 'hts_avls': '11248240', 'stck_prpr': '192400', 'frgn_ntby_qty': '4290'}
+PRICE 015760 {'hts_frgn_ehrt': '50.10', 'frgn_hldn_qty': '128637023', 'lstn_stcn': '641964077', 'hts_avls': '163701', 'stck_prpr': '25500', 'frgn_ntby_qty': '-25432'}
+PRICE 017670 {'hts_frgn_ehrt': '70.99', 'frgn_hldn_qty': '74718341', 'lstn_stcn': '214790053', 'hts_avls': '154649', 'stck_prpr': '72000', 'frgn_ntby_qty': '79863'}
