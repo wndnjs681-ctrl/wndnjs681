@@ -26,9 +26,12 @@ def tryget(s, u, **kw):
 
 
 s = requests.Session()
-r = tryget(s, "https://www.samsungfund.com/api/v1/kodex/product/2ETFA9.do")
-if r is not None and r.ok:
-    open(os.path.join(OUT, "kodex_2ETFA9.json"), "w").write(r.text)
+for nm, u in [("sa", "https://stockanalysis.com/quote/krx/278540/holdings/"), ("funetf", "https://www.funetf.co.kr/product/etf/view/KR7278540000")]:
+    r = tryget(s, u)
+    if r is not None and r.ok:
+        open(os.path.join(OUT, "probe_" + nm + ".html"), "w").write(r.text)
+        t = re.sub(r"<[^>]+>", " ", r.text); t = re.sub(r"\s+", " ", t)
+        log("  ", nm, "codes", len(set(re.findall(r"\b\d{6}\b", r.text))), t[:200])
 open(os.path.join(OUT, "probe.txt"), "w").write("\n".join(L))
 raise SystemExit
 # 1) pykrx ETF PDF
