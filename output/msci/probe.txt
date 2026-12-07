@@ -1,17 +1,1 @@
-pykrx 20261204 0 [] 
-pykrx 20261203 0 [] 
-GET 200 407 text/html;charset=utf-8 https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201030108
-KRX 400 LOGOUT
-GET 200 74743 text/html;charset=UTF-8 https://www.samsungfund.com/etf/product/view.do?id=2ETFA9
-   <!DOCTYPE html>  <html lang="ko" id="top-of-site"> <head> 	     <script> 	var lang			= "ko"; 	var langUri         = ""; 	var resourceDomain	= "/assets"; </script>  	    	 	         <script> 	(function() { 		const hostname	= location.hostname; 		const isLocal	= hostname.
-GET 200 155632 application/json https://www.samsungfund.com/api/v1/kodex/product/2ETFA9.do
-   {"suik":{"standardList":[{"BM_IDX":27610.99,"TAX_F_P_DIFF":270.69,"SEC_CLOSE_P":29485,"F_P_DIFF":272.19,"BM_IDX_DIFF":243.43,"BM_IDX_RATIO_RAW":0.00889483753758099004807151240373639448,"SEC_CLOSE_P_RATIO_RAW":-0.0184753661784287616511318242343541944075,"F_P_RATIO":0.91,"F_P":30191.04,"EVAL_D":"20261
-GET 403 882 text/html https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7310970000
-GET 200 4475 application/json;charset=UTF-8 https://m.stock.naver.com/api/stock/278540/etfAnalysis
-  naver keys ['itemCode', 'itemName', 'etfSummary', 'listedDate', 'issuerName', 'etfBaseIndex', 'marketValue', 'totalNav', 'nav', 'etfChaseEarningRateSymbol', 'etfChaseEarningRate', 'deviationSign', 'deviationRate', 'totalFee', 'chaseErrorRate', 'taxationTypeCode', 'themeReturns', 'returnPerformanceReferenceDate', 'returnPerformanceList', 'navPerformanceReferenceDate', 'navPerformanceList', 'cumulativeNetInflowList', 'assetPortfolioTotalWeight', 'assetPortfolioList', 'countryPortfolioTotalWeight', 'countryPortfolioList', 'sectorPortfolioTotalWeight', 'sectorPortfolioList', 'etfTop10MajorConstituentAssets', 'dividend', 'marketValueRaw']
-   returnPerformanceList 9 [{'periodTypeCode': 'D1', 'value': -4.82}, {'periodTypeCode': 'W1', 'value': 8.0}]
-   navPerformanceList 9 [{'periodTypeCode': 'D1', 'value': -5.38}, {'periodTypeCode': 'W1', 'value': 7.5}]
-   assetPortfolioList 5 [{'detailTypeCode': 'EQUITY', 'weight': 99.56}, {'detailTypeCode': 'CASH', 'weight': 0.05}]
-   countryPortfolioList 6 [{'detailTypeCode': 'KR', 'weight': 99.61}, {'detailTypeCode': 'US', 'weight': 0.0}]
-   sectorPortfolioList 12 [{'detailTypeCode': 'IT', 'weight': 68.25}, {'detailTypeCode': 'INDUSTRIALS', 'weight': 12.08}]
-   etfTop10MajorConstituentAssets 10 [{'seq': 1, 'itemCode': '005930', 'itemName': '삼성전자', 'stockCount': '5,123', 'etfWeight': '33.15%'}, {'seq': 2, 'itemCode': '000660', 'itemName': 'SK하이닉스', 'stockCount': '620', 'etfWeight': '26.63%'}]
+GET 200 155634 application/json https://www.samsungfund.com/api/v1/kodex/product/2ETFA9.do
