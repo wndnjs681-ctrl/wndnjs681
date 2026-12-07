@@ -22,7 +22,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: sudo apt-get install -y -qq poppler-utils >/dev/null && pip install --quiet requests finance-datareader
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null && pip install --quiet requests finance-datareader pykrx
       - run: python msci_fetch.py
         if: ${{ github.event.inputs.full == 'yes' }}
       - name: Probe

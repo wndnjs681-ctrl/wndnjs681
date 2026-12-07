@@ -26,50 +26,43 @@ def tryget(s, u, **kw):
 
 
 s = requests.Session()
-# DWS Xtrackers MSCI Korea
-for u in ["https://etf.dws.com/etfdata/export/GBR/ENG/excel/product/constituent/LU0292100190/",
-          "https://etf.dws.com/etfdata/export/DEU/DEU/excel/product/constituent/LU0292100190/"]:
-    r = tryget(s, u)
-    if r is not None and r.ok:
-        log("  head", r.content[:120])
-        open(os.path.join(OUT, "dws_korea.xlsx"), "wb").write(r.content)
-        break
-# iShares UK IKOR (UCITS)
-r = tryget(s, "https://www.ishares.com/uk/individual/en/products/251852/ishares-msci-korea-ucits-etf-inc-fund/1506575576011.ajax?fileType=csv&fileName=IKOR_holdings&dataType=fund",
-           headers={"Cookie": "investorType=professional; userType=professional"})
-if r is not None:
-    log("  head", r.text[:200].replace("\n", " | "))
-# iShares US with cookie
-r = tryget(s, "https://www.ishares.com/us/products/239681/ishares-msci-south-korea-capped-etf/1467271812596.ajax?fileType=csv&fileName=EWY_holdings&dataType=fund",
-           headers={"Referer": "https://www.ishares.com/us/products/239681/ishares-msci-south-korea-capped-etf", "Accept": "text/csv,*/*"})
-if r is not None:
-    log("  head", r.text[:200].replace("\n", " | "))
-# 네이버 모바일 ETF
-for u in ["https://m.stock.naver.com/api/stock/278540/etfAnalysis", "https://m.stock.naver.com/api/etf/278540/portfolio",
-          "https://m.stock.naver.com/api/stock/278540/integration"]:
-    r = tryget(s, u)
-    if r is not None and r.ok:
-        log("  head", r.text[:400].replace("\n", " "))
-# KIS 페이지 넘기기
-BASE = os.getenv("KIS_BASE", "https://openapi.koreainvestment.com:9443")
-KEY, SECRET = os.getenv("KIS_APP_KEY", "").strip(), os.getenv("KIS_APP_SECRET", "").strip()
-if KEY:
-    j = requests.post(BASE + "/oauth2/tokenP", json={"grant_type": "client_credentials", "appkey": KEY, "appsecret": SECRET}, timeout=20).json()
-    tok = j.get("access_token")
-    if tok:
-        h = {"authorization": "Bearer " + tok, "appkey": KEY, "appsecret": SECRET, "tr_id": "FHKST121600C0", "custtype": "P"}
-        allc, cont = [], ""
-        for page in range(6):
-            hh = dict(h); hh["tr_cont"] = cont
-            r = requests.get(BASE + "/uapi/etfetn/v1/quotations/inquire-component-stock-price", headers=hh,
-                             params={"FID_COND_MRKT_DIV_CODE": "J", "FID_INPUT_ISCD": "278540", "FID_COND_SCR_DIV_CODE": "11216"}, timeout=20)
-            j = r.json(); o2 = j.get("output2") or []
-            log("KIS page", page, "tr_cont", r.headers.get("tr_cont"), "n", len(o2), "o1 keys", list((j.get("output1") or {}).keys()))
-            allc += [x.get("stck_shrn_iscd") for x in o2]
-            if r.headers.get("tr_cont") in ("M", "F"):
-                cont = "N"; time.sleep(0.5)
-            else:
+# 1) pykrx ETF PDF
+try:
+    from pykrx import stock
+    for d in ["20261204", "20261203"]:
+        try:
+            df = stock.get_etf_portfolio_deposit_file("278540", d)
+            log("pykrx", d, len(df), list(df.columns)[:6], df.head(3).to_string()[:300] if len(df) else "")
+            if len(df):
                 break
-        log("KIS total", len(allc), len(set(allc)), allc[-5:])
-        log("KIS o1", json.dumps(j.get("output1"), ensure_ascii=False)[:800])
+        except Exception as e:
+            log("pykrx err", d, type(e).__name__, str(e)[:200])
+except Exception as e:
+    log("pykrx import", e)
+# 2) KRX 직접
+try:
+    s2 = requests.Session()
+    tryget(s2, "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201030108")
+    r = s2.post("https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd", headers={**UA, "Referer": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201030108"},
+                data={"bld": "dbms/MDC/STAT/standard/MDCSTAT05001", "locale": "ko_KR", "trdDd": "20261204", "isuCd": "KR7278540003", "share": "1", "money": "1", "csvxls_isNo": "false"}, timeout=30)
+    log("KRX", r.status_code, r.text[:400])
+except Exception as e:
+    log("KRX err", e)
+# 3) 삼성 KODEX 사이트
+for u in ["https://www.samsungfund.com/etf/product/view.do?id=2ETFA9", "https://www.samsungfund.com/api/v1/kodex/product/2ETFA9.do"]:
+    r = tryget(s, u)
+    if r is not None and r.ok:
+        log("  ", r.text[:300].replace("\n", " "))
+# 4) 미래 TIGER
+r = tryget(s, "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7310970000")
+if r is not None and r.ok:
+    m = re.findall(r'[^"\']*(?:pdf|PDF|excel|Excel)[^"\']*', r.text)
+    log("  tiger links", m[:20])
+# 5) 네이버 etfAnalysis 안의 구성 종목 수
+r = tryget(s, "https://m.stock.naver.com/api/stock/278540/etfAnalysis")
+if r is not None and r.ok:
+    j = r.json(); log("  naver keys", list(j.keys()))
+    for k, v in j.items():
+        if isinstance(v, list):
+            log("  ", k, len(v), str(v[:2])[:300])
 open(os.path.join(OUT, "probe.txt"), "w").write("\n".join(L))
