@@ -1,7 +1,514 @@
 {
- "asof": "2026-12-10 13:40",
+ "asof": "2026-12-10 13:42",
  "kr": {
-  "err": "HTTPError: HTTP Error 404: Not Found"
+  "d": "2026-12-09",
+  "rows": [
+   {
+    "code": "004310",
+    "name": "현대약품",
+    "mkt": "",
+    "px": 8380.0,
+    "chg": 29.72,
+    "amt_eok": 1779,
+    "mcap_eok": 2682,
+    "sec": "의약품 제조업",
+    "dart": [
+     {
+      "t": "투자판단관련주요경영사항",
+      "d": "12-09",
+      "by": "현대약품",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800193"
+     }
+    ],
+    "news": [
+     {
+      "t": "[고래사냥] '인탑스·비아트론·현대약품'! 내일장 고래 종목은?!",
+      "src": "MTN 머니투데이방송",
+      "d": "12-10 06:44",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oZl9KUU80aG1zNDBkdVlyREZWNDF0amJydEdzYTlTeFA2R2FDZjUwREI4bV96ZVlWajdyR0daalFWN0JUTU5CWGFtUl91TFgtQ2FJMnlDd1VWT2Judm84?oc=5"
+     },
+     {
+      "t": "[여의도 투자본부 1부] '현대약품, 에스투더블유' 명예의 전당 갈 종목은?",
+      "src": "머니투데이",
+      "d": "12-10 07:04",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwREgtS3pHX2padDItNUdRZ2Exd19iY2NEUVcwdHpvVXFUMFNyWlNVS295dkV2eTlLNzZjdkluNEEzZTFRT2RObVBxSFhkdk1CbWxlTkliR0JPODlkQjJpbWtUOG5sQzM40gFuQVVfeXFMTUxhVlZQX2t6dlZfT0FVTHRTb1lPcnk4ZUJRc09xa2d2Z05PU1JuTFJ5ZHhTRENqMGtFVmpkLWJybHF3VXRYTUFmVzQ3b0hrQ1diMWVWUlY5ZnpMdkhBOGIwN2pPTXYwbG5yUzhXWHc?oc=5"
+     },
+     {
+      "t": "현대약품 임신중지약 국내 첫 허가…입법 공백 속 논란 여전",
+      "src": "대한데일리",
+      "d": "12-10 09:22",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EZ2hVZDhyWGhJQU5qeTMxa3RjaDVLdzdneVNKSFlLLS1KOUdRU1RMeDFYOXMzSlpzY0d5aWFxMjdhd3lrNjNqQzZnbGJaWmpVb25lRVVVcWtoTjJ0dVNlazA0aEJ2am54RzNJ?oc=5"
+     },
+     {
+      "t": "임신중지약 독점권 쥔 현대약품…처방 확산 물음표 속 암시장 변수도",
+      "src": "아시아경제",
+      "d": "12-10 09:09",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TOTVaT0JsNFQ0enRnNG5ORnBhaUpHa0tmSmlwVzdiY3NpVERSSGhnenRGOHZQSjgzNm9oemFDQnJhcV9aa3ZwRDVXWENyOW5vZC1HTVpQRks1TXFVMHBOcg?oc=5"
+     },
+     {
+      "t": "현대약품, 임신중지 독점 확보…산부인과 영향력 확대 주목",
+      "src": "메디파나뉴스",
+      "d": "12-10 06:02",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2M1g0eW5vbXhKajJ3RzVGV2RodWVCNE83VzhqYngtTDFaN0JxZjFJLU9JOVl4VXR3NVpZajJzSjE5VG9pY181R3RWRm9FelBKSl9UeE05U2VpZWIwbHI3UEVrTEc0dWRKRDJV?oc=5"
+     },
+     {
+      "t": "[주식] 국내 첫 임신중지약 내년 시판…현대약품 상한가 직행",
+      "src": "히트뉴스",
+      "d": "12-09 17:50",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMLURlS0JHX3ZKY1FOQ3QySVBjRlI3a19XYXFiRU5xV0w3elVwZ014NnBxemVXLVJUMk5weUJCMThHMzVjVmItTWN2OTdySlhzY2lnQVNiUGtrUkRSYzMwanNCSjYxSGVONk04?oc=5"
+     }
+    ]
+   },
+   {
+    "code": "004540",
+    "name": "깨끗한나라",
+    "mkt": "",
+    "px": 1717.0,
+    "chg": 29.1,
+    "amt_eok": 135,
+    "mcap_eok": 639,
+    "sec": "기타",
+    "dart": [],
+    "news": [
+     {
+      "t": "깨끗한나라 주가, 급등세... 이유는?",
+      "src": "금강일보",
+      "d": "12-10 09:49",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IT2FXdHJJUjRCYU5kQ1djN0NOUE9ObXM0SnRUSHhHRnpsYjBWbEZLQXExcllYX1J4Qk5XQmhnZGtrUFN5cnlMMGRYQU9jT2UtNDZyejNRQWNkMUJOajRSanYzbExEeF9IV3c?oc=5"
+     },
+     {
+      "t": "[특징주] 깨끗한나라, 단기 매수세 유입에 장중 2000원 선 터치...이틀째 급등",
+      "src": "와이드경제",
+      "d": "12-10 10:50",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfVTZkQ0hSazVvNGg1TXRINWZramNhc2NjUXZ6SkUtUE9jWHk4T3NORW96NEd2bFlOdGdVbEk1c05pRFc3R3NweXhpV0lIc1RRZ3J3QUtHRGlub3dHa0QyeDQ3X3dOeldVcUJYMw?oc=5"
+     },
+     {
+      "t": "특징주, 깨끗한나라-제지 테마 상승세에 28.39% ↑",
+      "src": "매일경제 마켓",
+      "d": "12-09 14:43",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PcDFZN1ZpSGFVekRfd0pBYk1UNi1TYXhoYkVWTkJwNmxGWXJyQUdGTmR0UkIyYnBxTndFR2ZrN3VCSVZVcXpoTTNqZkxmcEQwcWc?oc=5"
+     },
+     {
+      "t": "[서울데이터랩]코스피, 장 초반 3%대 급등…반도체 대형주 강세에 5,435.38 기록",
+      "src": "서울신문",
+      "d": "12-10 09:15",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10NmxUSVVSaHZxeUJIMjltdXpScEYtU3dIcnRXU05fTjZJSzFlcWRGWlpKZmpOU2NCT0oxYkRQcUM1c3lRdXlEYk9XbG1MdjR1SklpdFRCZw?oc=5"
+     },
+     {
+      "t": "정책 모멘텀에 매수세 번지나…깨끗한나라·핑크퐁 등 저출산 관련주 '점프'",
+      "src": "핀포인트뉴스",
+      "d": "12-09 15:35",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mVVRRT1pVZWh2U0ZqVFNGN0k2blQ1MzJtNkJvOFIxUlB0Qkp2NnBFTGxKWFJnblU1WjdMTjFLMzE4ZjV4bDJ1SjBJNEJVbVhGQTZqQ2J3aGExU05LV0tIX3EtUWZxM0pTUHVvNFg0bDRlcW40VEFv0gF3QVVfeXFMT2ZVVFFPWlVlaHZTRmpUU0Y3STZuVDUzMm02Qm84UjFSUHRCSnY2cEVMbEpYUmduVTVaN0xOMUszMThmNXhsMnVKMEk0QlVtWEZBNmpDYndoYTFTTktXS0hfcS1RZnEzSlNQdW80WDRsNGVxbjRUQW8?oc=5"
+     },
+     {
+      "t": "[특징주] 깨끗한나라, 뚜렷한 공시 없이 장중 13%대 급등세",
+      "src": "재경일보",
+      "d": "12-10 10:23",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxNDI0WGZwaVptdGt5blF1Y1RSb3NJQzVma29Iazc1N3VYSVN6R2VmeHVNRzF1aWUta2Mzckx3TnV2YTV1MkU2aWN5aw?oc=5"
+     }
+    ]
+   },
+   {
+    "code": "212560",
+    "name": "네오오토",
+    "mkt": "",
+    "px": 11950.0,
+    "chg": 26.32,
+    "amt_eok": 202,
+    "mcap_eok": 1609,
+    "sec": "자동차 신품 부품 제조업",
+    "dart": [],
+    "news": [
+     {
+      "t": "[단독] 기어 강자의 공격적 투자…네오오토, 국내 최대 로봇 감속기 양산라인 구축",
+      "src": "한국경제",
+      "d": "12-09 14:05",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYTDU1QzdDNGFIclVMWk1uRW5iWlpwZldiVE5rQmNYMEZSREJpWmo1V3prclJrb19QeEtaYkozdVNJQ1ZuMnZxSG9vMXYtdnNBZWI4QTJOdE5wZw?oc=5"
+     },
+     {
+      "t": "[리포트 브리핑]네오오토, '로보틱스, 이제는 2027년을 준비할 때' Not Rated - KB증권",
+      "src": "뉴스핌",
+      "d": "12-10 08:30",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZbDdHcWswUHFfb2cxWmdhTXVmaWNyd2Y2TkF1UU8xZ3lZVjFobHU2S05wWi1HeVZTc0gzZW1XZm5hQkVzZm9aYWQ1SGFjYVlRWjZoV1k5U2Zvc3Ny?oc=5"
+     },
+     {
+      "t": "KB證 \"휴머노이드 양산에 부품주 수혜…디케이티·네오오토 주목\"",
+      "src": "뉴스1",
+      "d": "12-10 09:27",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqTW5UNVV5aWlqY2ZrYml4RkdyOTY1dDVSV1dscmVQYmpTeGpZaHA1U3kyd25pcnYybEptUlUyUW9MOTFrRzdGeEhWOEFwSmlGZldXZTl6b1FCQjJkMUlB?oc=5"
+     },
+     {
+      "t": "네오오토, 휴머노이드 기어 사업 진출…내년 실적 급증 기대-KB",
+      "src": "이데일리",
+      "d": "12-10 07:39",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObEM3bEhIbDZ1WkJ5azhLaWp1dFVRUmZQZEZsZGprSDJkQVdtR0ZmX3hEQTI3WGRuV3loVUhFbHFINFMwQXdRTFJUTWlGd0Q0cWNMSFo3QV9iTjJNMHFzWXlQeVFDRVhpSGFJLVFTQWJDT0xtUEdxSlFwMWNHNGdMWA?oc=5"
+     },
+     {
+      "t": "네오오토 9일 26.91% 올라 1만1930원 마감",
+      "src": "비건뉴스",
+      "d": "12-10 01:22",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvMTV2RGFpV3Z6bHplTjJaRks2bl9KZC1xeGU2Y2J4cUF5akMzV2NUMUp3UUxUdUNMV2VDZVBNcnZVc0VyVGUwQ2x4WWx2c1ZtUkJTeG9fSGw2V3dFeWdiUmc3blpEUQ?oc=5"
+     },
+     {
+      "t": "네오오토 주가, 급등세... 이유는?",
+      "src": "금강일보",
+      "d": "12-09 11:01",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwNTE3MWhja1NXbk9lMVRGVDFSRGVWZi1YeUZMWGhRWHhLRTA5djR5R2pMQnNmVEwzREZvSWlDc0pnWTNvREJwbW1oV0tuSkhqZ1ZrdmRieW1vQTZxcGd5YWVyQm41WkRFN2c?oc=5"
+     }
+    ]
+   },
+   {
+    "code": "010280",
+    "name": "아이티센엔텍",
+    "mkt": "",
+    "px": 9020.0,
+    "chg": 26.15,
+    "amt_eok": 223,
+    "mcap_eok": 1167,
+    "sec": "컴퓨터 프로그래밍, 시스템 통합 및 관리업",
+    "dart": [],
+    "news": [
+     {
+      "t": "[장중수급포착] 아이티센엔텍, 외국인 5일 연속 순매수행진... 주가 +18.64%",
+      "src": "뉴스핌",
+      "d": "12-10 10:16",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pNDA1dF9QeTJ6MUVBUkVhWWJuLTJPNFdMZGVwNU5LNWk5RjBBMVA3aXVmNklQQlAzRk1OTFJMX2h5SjRNUjRONlhZRmQ1b0VrODd6NjZZY1BLOXV6?oc=5"
+     },
+     {
+      "t": "[특징주] 아이티센엔텍, 뚜렷한 공시 없이 장중 22%대 급등세",
+      "src": "재경일보",
+      "d": "12-10 10:22",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1PTllIY0VwbXdybDZvX1EtNWpfWU1yN0xkSlkwVWx0MTBxQVk1Zk5fSlJaU2wyak5uUUNEM3A0SW1KcmEtdnc5MjB3UQ?oc=5"
+     },
+     {
+      "t": "“공장 멈춘 해킹 사태에 보안 수요 급증”...삼성에스디에스·아이티센엔텍 관련주 매수 온기 확산",
+      "src": "핀포인트뉴스",
+      "d": "12-10 09:48",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NZWt1TnFtdUZiN1V6cGZLMnBvZ1FtRFRZZGF1RXFMR0NidEhMdXNXd1Y2QmFzWnRfTWg5S2RkRjQ4Q2lmUWkteVBLS1RJeDZvTUVrVTkzTmxIVzN2aDQyeW4wN1N5bGhLcDR0MFNJRmRKTknSAXdBVV95cUxOT1NZZmp3cUxUT19xdkY5Q2ltV0FSc1ZLaHNlY2QzT095X2dfemRlZGNlbzdQamFPaE9ESXNvVTdJTTJCakZEQl9LaXZxNGtZNGlpcVlZSlA3Q0xyNllyNV9zLWlsbV8xbG1XR1NUSWR6ZkZrWi0zUQ?oc=5"
+     },
+     {
+      "t": "아이티센엔텍 주가, 급등세... 어떤 회사길래?",
+      "src": "금강일보",
+      "d": "12-09 10:18",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1ZVh1ajJXa1ZCdHFVd3pqVV8tVk9XNVdhUmV5VmhQQWVERTJ0eFhvRDhWZjNvUXFtMEFweDBPZnNjRjdrcml2bW92aHhvekNUcXZ5cmFMeVd5aWtxSXJDQThFRGtLOVREeWc?oc=5"
+     },
+     {
+      "t": "KOSA, AI·SW기업 ESG 경영대상에 아이티센엔텍·인젠트·제로퀘스트 선정",
+      "src": "아이티데일리",
+      "d": "12-09 11:28",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oaHd2MVh1SkVTLUtWNFZQa1d6RVAwWEQ3YXg4ZWJ1eVktUzVlQUl1TmdGdlVMS1BkQWl5NmNzT2x5Y2p0YXhwdnNwendrM1ZJb0JjZEFPVGFLbDNWN3NKME5BOXh1Y05T?oc=5"
+     },
+     {
+      "t": "아이티센엔텍·인젠트·제로퀘스트, 'AI·SW기업 ESG 경영대상'",
+      "src": "뉴시스",
+      "d": "12-09 11:22",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IZEdDeTBaa1Y4U1VPWG5QODVQS0J4Z0I1SzhWM3VxcTI3VzFWa1hSdzJ2YVNhak1HSTFXUGUwOEg5WTEzOHA4Z1Y1TkxUYkZHaHNZdkVKb0NiOGRmRUVjQtIBeEFVX3lxTE9XWV8tdGVCelltanQzbVhYSVQ3NVB1WTlmRUR1dXpIYU44UnRiUm1GS2dmOGZtWElBZ2ZCdnRrc0w5Uk5lQXdDUUIzV0hIanRTSWdGamVwNHA1M0VtSGF3OHdKSGdOb1Fja2UtWFRCeHc4bWh6WEc1aA?oc=5"
+     }
+    ]
+   },
+   {
+    "code": "488280",
+    "name": "에스투더블유",
+    "mkt": "",
+    "px": 15830.0,
+    "chg": 22.9,
+    "amt_eok": 1063,
+    "mcap_eok": 1745,
+    "sec": "소프트웨어 개발 및 공급업",
+    "dart": [],
+    "news": [
+     {
+      "t": "에스투더블유, AI 모의해킹 플랫폼 ‘아트라(ARTRA)’ 출시",
+      "src": "스포츠경향",
+      "d": "12-10 02:48",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zeWx3LUZXZjZMc3dkUXF6ZFhYOEVxR2xCZXJpdUdsdHB4VDFNNTdxUjB0VUptdXhubmlqck05TnI2UkhfbVVaUy14OEd3T3BPTjkyb3pzV1YwQS1Ec3fSAWNBVV95cUxORWFYMUNzdGgtbG9sLUszbGhJNTZOaExXUXNwR3Q4OXphdmVtZHVWX0dLYkRvb1VWajhfU2JFT0NxSW1NcDZ2V2VVYzRmTGw2M1ZBUjVpV1B2NVplN0xPS0g1RlU?oc=5"
+     },
+     {
+      "t": "[장중수급포착] 에스투더블유, 외국인/기관 동시 순매수… 주가 +5.84%",
+      "src": "뉴스핌",
+      "d": "12-10 11:30",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QYzFsdkd5c0Z4Sk1IdVBoZ2RpTFlQQkFrNjZ0Uzhxb1hCeG1XdWlfYnN5TXRTSEE0TENtRFRTSDQ2cTF2YTNfeWVDUjl6dURFNmZ0cTFLWU5HSDNI?oc=5"
+     },
+     {
+      "t": "[여의도 투자본부 1부] '현대약품, 에스투더블유' 명예의 전당 갈 종목은?",
+      "src": "머니투데이",
+      "d": "12-10 07:04",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwREgtS3pHX2padDItNUdRZ2Exd19iY2NEUVcwdHpvVXFUMFNyWlNVS295dkV2eTlLNzZjdkluNEEzZTFRT2RObVBxSFhkdk1CbWxlTkliR0JPODlkQjJpbWtUOG5sQzM40gFuQVVfeXFMTUxhVlZQX2t6dlZfT0FVTHRTb1lPcnk4ZUJRc09xa2d2Z05PU1JuTFJ5ZHhTRENqMGtFVmpkLWJybHF3VXRYTUFmVzQ3b0hrQ1diMWVWUlY5ZnpMdkhBOGIwN2pPTXYwbG5yUzhXWHc?oc=5"
+     },
+     {
+      "t": "[여의도 투자본부 1부] '현대약품, 에스투더블유' 명예의 전당 갈 종목은?",
+      "src": "MTN 머니투데이방송",
+      "d": "12-10 06:49",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxcmhVUHRSTXdFYkpfRHh0Y3hZMkVsWnF2T3FuWU5zUkRPSk9hZjJMUGNpTkkzOXh6OThpM3RldThvZnlwNy1vWUhzY29XVWdHdzNheTQteGNPRWJn?oc=5"
+     },
+     {
+      "t": "에스투더블유 ‘아트라’, AI 에이전트 3종으로 모의해킹 자동화",
+      "src": "IT조선",
+      "d": "12-09 16:38",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QYW9ST2otWVN0Q0RlTjRIVGVKWFJLMko1RWgyekhCbFNYWTRfRFQyOFJjZkRLbnVQYUxJemY2NVhPYzFOUnFINGRZejZGT2JTaGVoMHh0TUhvZi1iUk8yMm9DYmRDTmlJaFZlTmJJM2ZFUmZs0gF0QVVfeXFMT1Bhb1JPai1ZU3RDRGVONEhUZUpYUksySjVFaDJ6SEJsU1hZNF9EVDI4UmNmREtudVBhTEl6ZjY1WE9jMU5ScUg0ZFl6NkZPYlNoZWgweHRNSG9mLWJSTzIyb0NiZENOaUloVmVOYkkzZkVSZmw?oc=5"
+     },
+     {
+      "t": "에스투더블유, AI 해커 3종 담은 '아트라' 출시··日 시장 공략",
+      "src": "데이터투자",
+      "d": "12-10 09:53",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwQzM2Vm5yMDh5UEZtRDl0T09WeXVDQTdnak9JMTlTQ3BWOXN3MnF2bXFiR2VtOVZXS0lCNVI5VDR0TC1OQVhBazBHZndkNTd4bk9YWUJDdHBvUGRZcHdKbUk3a0FBQXdQMFFGQ0hLU2hrNjQ?oc=5"
+     }
+    ]
+   },
+   {
+    "code": "264850",
+    "name": "이랜시스",
+    "mkt": "",
+    "px": 7080.0,
+    "chg": 20.61,
+    "amt_eok": 1337,
+    "mcap_eok": 2178,
+    "sec": "전자부품 제조업",
+    "dart": [],
+    "news": [
+     {
+      "t": "이랜시스 주가, 급등세... 무슨 회사길래?",
+      "src": "금강일보",
+      "d": "12-09 10:04",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12NjJScllhZEdsWEdWU0tVNGJCcUxBZVI5TXd1YjVpTFNNY3VORDFPVzNTdGNoZ1pTak5PMXBMR0hibW5YVHFoMlVhVFhjdENGam9YVFBpcHMtNUxqcVlOeEdvRzUyVUNrcHc?oc=5"
+     },
+     {
+      "t": "이랜시스 26.81% 올라 7,190원",
+      "src": "잡포스트",
+      "d": "12-09 16:02",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lNWYwWlpiM2JPMEJOOF9hdnhhdXA5WTNVeWNsbE01WU9TeUtGclNFcl9DWGFsVW9XclBMTjBLeTA5V0RBU2FqSHJIU2dRMkdqdnhjWVZjRDJyTjFDRFFlTVpKa1p4NXBWVTFaVThoRW1tQdIBckFVX3lxTE9lNWYwWlpiM2JPMEJOOF9hdnhhdXA5WTNVeWNsbE01WU9TeUtGclNFcl9DWGFsVW9XclBMTjBLeTA5V0RBU2FqSHJIU2dRMkdqdnhjWVZjRDJyTjFDRFFlTVpKa1p4NXBWVTFaVThoRW1tQQ?oc=5"
+     },
+     {
+      "t": "[특징주] 외국인 'HMM·이랜시스', 기관 '팬오션·에스투더블유' 러브콜",
+      "src": "뉴스티앤티",
+      "d": "12-09 11:59",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CTmE4aHpGNUp3RHBpRm9WcTVzaXpWMEtOTkxobkVGbExndzk4d2hUbWZyNEVCUDM3ZzEwMm45TFZQX04tY3hVR2NsaUlWZV9NcUxZaUpmUnZqbFpmaEh3M21Yd25VNmhJWFE?oc=5"
+     },
+     {
+      "t": "반도체 조정 직격탄 맞은 전자장비주…뉴프렉스·이랜시스 반등 힘은 어디서?",
+      "src": "핀포인트뉴스",
+      "d": "12-09 14:47",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mdUlNT0FDNV9NaF9DSGJhLXNLeFNMQnpBNFU1QkZSS0Ztalc3VTBTVk0xQmt0TExURUVCek1oeXNaREJ5TlJfRWtPQWdYNXBhd3VGNjV4VnlkUEppQV95ZTNTUFphZWw5SXNoelVhZE9uVWZQV1hN0gF3QVVfeXFMTWZ1SU1PQUM1X01oX0NIYmEtc0t4U0xCekE0VTVCRlJLRm1qVzdVMFNWTTFCa3RMTFRFRUJ6TWh5c1pEQnlOUl9Fa09BZ1g1cGF3dUY2NXhWeWRQSmlBX3llM1NQWmFlbDlJc2h6VWFkT25VZlBXWE0?oc=5"
+     },
+     {
+      "t": "[특징주] 이랜시스, 삼성 휴머노이드 공급망 접촉 소식에 26%대 급등",
+      "src": "와이드경제",
+      "d": "12-09 10:53",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwZ1EwMDRCcHZ6LTNocnNlTFI3WTY5YjNzV1lqOWZtRTJCeEIwRzRQQnJQMkt1djN5ZWNHV2JaN3loRHg1cG9OMnQ4SWdjcEVxRW5DUU5la1lOR25tLWZqcVdrQTNNaGtnaXlsSw?oc=5"
+     },
+     {
+      "t": "피지컬 AI 관련주 일부 급등세 유지…이랜시스 27%↑·우림피티에스·에이엘로봇도 강세",
+      "src": "CBC뉴스",
+      "d": "12-09 11:19",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvNFNGbkFDRHZMZjNHcUhEOXBvaktEcGdQcV9fSmg5MmgyQkJxNjRIdGhKbUlpcDZmajBrbzB5UDVtZzNPNmZib3ZidHNVNG1tdDFIQWw0aE05VmpqZXZTakdLTmR3STd0?oc=5"
+     }
+    ]
+   },
+   {
+    "code": "950160",
+    "name": "코오롱티슈진",
+    "mkt": "",
+    "px": 10190.0,
+    "chg": 16.72,
+    "amt_eok": 1921,
+    "mcap_eok": 8667,
+    "sec": "기초 의약물질 제조업",
+    "dart": [
+     {
+      "t": "주요사항보고서(유상증자결정)",
+      "d": "12-09",
+      "by": "코오롱티슈진",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000047"
+     }
+    ],
+    "news": [
+     {
+      "t": "코오롱티슈진, 이틀 연속 반등…\"TG-C 임상 재도전 성공할 것\"",
+      "src": "연합뉴스TV",
+      "d": "12-10 09:53",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TSjhncVIxTEVXWGpJMWFhVEhOX1ExdlhDOWxrUkYwX2tzTWsyRDk0c19RZ29hckJscXR4SUxTYkFsR1Y0UFNVaFBtTUE3SFZMVjR5SlVmODV1RUw0NjJldWdfVThRUWc?oc=5"
+     },
+     {
+      "t": "\"관절염약, 반전 실마리 있다\"…코오롱티슈진, 美 임상 재도전",
+      "src": "한국경제",
+      "d": "12-09 18:04",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xcENvak9nOEhJTlUyRUFvd1ZzQXZSNnlMNkpqMGNiX1VWajM3c1l0amRZdGhla1JvQ1EwY3RpWlZwZnBmeG84ZTViZXVGclNBcWtaNEZxc0Fidw?oc=5"
+     },
+     {
+      "t": "미국 임상 3상 두차례 실패 코오롱티슈진 카드는",
+      "src": "데일리메디",
+      "d": "12-10 05:57",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ub0J1cVAyd1lFTDhmaDMxYWdMZ2JNMERVWDh5M09DdnluS1hUaUVIZTZRcHROVl9ZZzRjWDlzb25oeWxSelNyeVpMU1g1c0NLX1RvZU9nbVRYX2dHamFpN19Lbw?oc=5"
+     },
+     {
+      "t": "코오롱티슈진, TG-C '임상3상 재도전'···1차 평가변수 검토",
+      "src": "메디칼업저버",
+      "d": "12-10 06:01",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JS2pvOVM1TGJ4N2FKSFB3dlFaR2lqc2ZkemdUaUt5a2FTR2tMbW9CNzFYbU9hQzhIWENORmVONkt4dU1rNTJGV0MwRHFubG5RRzRyTkdWZmZTaDdJVzN0eUxyMm5kMEVDMkxn?oc=5"
+     },
+     {
+      "t": "코오롱, 티슈진에 1천억 투입…\"골관절염 치료제 추가 3상 준비\"",
+      "src": "연합뉴스",
+      "d": "12-09 11:08",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uMExXLWduNHJiYndQbk15aklDc1N5R3c1UEhMUDlkZTB2bXE0U3h6azdBX3pnOFYzTWhLcmJnd2lSSzhQYzlsdVFRSUtDc3ZucXU5TzdVcGZKMzDSAWBBVV95cUxQMWZmRW0xck5SaGFBMVRoMjNvTk95NDg1QzRBdkFwOTB0TDBrRHYyWlZBLTlQSjRrZHdUYk1aN25kYi1WOTlscUlKLUY1eGhTYnV0bzNCdVk2NFh5R3JTTGI?oc=5"
+     },
+     {
+      "t": "코오롱티슈진, 1000억 자금 수혈에도…여전히 빈 곳간",
+      "src": "톱데일리",
+      "d": "12-10 11:33",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FTGQxX3hocjlIZ1FVX0hmdF83TGNaZGZIaXJ0ZE9DTm5DRExBTmFVU2pQOG1ZM3A1MFF5bnFUdk5McWJqdmhvc3BlXzBKa3pO?oc=5"
+     }
+    ]
+   },
+   {
+    "code": "0039P0",
+    "name": "매드업",
+    "mkt": "",
+    "px": 10780.0,
+    "chg": 15.91,
+    "amt_eok": 710,
+    "mcap_eok": 2043,
+    "sec": "광고업",
+    "dart": [],
+    "news": [
+     {
+      "t": "매드업, ‘메타 에이전시 퍼스트 어워즈 2026’서 ‘에이전시 오브 더 이어’ 선정",
+      "src": "동아일보",
+      "d": "12-10 10:00",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hRU1mNXhLenVwSVhtbUgwWkJ5QVdQeG1kZGcyaVA3X21PbFpNS2wyY2lLZ0phVVlxbDVGeXNqdEtZRzJORldfbC11NW5SOHlrQzk1eFVUQnp2SXRZZFFQNGdIU2FQMVZJcUlsTDZ2cUFlZHdzQVHSAWZBVV95cUxPMDItOGFUb2NwZWh0UFhqWldFZDdqUXRTZkJoSF9odjYyeEtxVEw3cklBcWItb08wRXl5V09TcU1iTTJKMnVISGJjWlhGVl9ObHU4b0RoTHpMT3BfVWozMC1DNDhwaXc?oc=5"
+     },
+     {
+      "t": "매드업, 메타 에이전시 퍼스트 어워즈 2026 '에이전시 오브 더 이어' 수상",
+      "src": "한국경제",
+      "d": "12-10 10:00",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3VHBUN2pobktxNmRwWE40clpUV1VWQ25vdTY2TFh3SlJsNkduc2IwX3hTeTZDVjlIcTZlbTNaQTdGMXRGVEFSN0NGZDNnNUFDRE16djBURGFwZw?oc=5"
+     },
+     {
+      "t": "[리포트 브리핑]매드업, '광고와 자체 브랜드의 동반 성장 ' Not Rated - 미래에셋증권",
+      "src": "뉴스핌",
+      "d": "12-10 08:30",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3Q1VZQ2dWb1luWk03eTFZWk82alVrVXVVdUVwMC1DX3RUSjc1R2tJZHFpcHRQNHYyR3ZkcXdqUU5tT3F4YzJoYjFWdVM2S1puRndGdkgxOWxDcER5?oc=5"
+     },
+     {
+      "t": "[N2 증시 풍향계] 매드업·에스피지, 실적 성장 기대에 급등…SK케미칼·자이언트스텝도 강세",
+      "src": "뉴스투데이",
+      "d": "12-10 10:13",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zdC1KNm4wc3RCNFZSWXRQOG1QWWdHblJPY0JtM0dBWW5zX3VsRHRvaml5RnR3a2Z3OFMyRi1xMElZcElrOVpRYkppWDhGOEtQSEtZMWNzY05zVjROYmc?oc=5"
+     },
+     {
+      "t": "매드업 주가, 급등세... 이유는?",
+      "src": "금강일보",
+      "d": "12-10 10:13",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsbU5yWGpTYndmaE9ENHc1Si1VUjc3blBXdFlSZHBUamtEU1lNUkhHZ0RrZXFvNDlqNElTcW5yRm9IYTRSUHFjUTB2Q3RYbUFXdWJrMWtfZDJHMG96MDJhamlaUkNaeXZpWmc?oc=5"
+     },
+     {
+      "t": "매드업 16.43% 상승 마감…거래량 전날의 3.2배",
+      "src": "비건뉴스",
+      "d": "12-10 02:08",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54VzI3enRWOGtjcVNwSHdTa19qTGJfamM1WVRnZkhXWFpkaHVpeUNKTnFhcHU3UWVkSXNRc0YxZVlkVDBaSkhqbC1kb1VKTkYtZ0U5Q2duSzdTdXZ5SEtXV2dtMHZ0dw?oc=5"
+     }
+    ]
+   },
+   {
+    "code": "041460",
+    "name": "한국전자인증",
+    "mkt": "",
+    "px": 5120.0,
+    "chg": 15.45,
+    "amt_eok": 1306,
+    "mcap_eok": 977,
+    "sec": "소프트웨어 개발 및 공급업",
+    "dart": [],
+    "news": [
+     {
+      "t": "한국전자인증 주가, 상한가... 무슨 회사길래?",
+      "src": "금강일보",
+      "d": "12-09 09:17",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GOE9scUdINWdCT0Z4M0xXaVd3U19XdG02NmF2UFR1dXJ4V0VlUnNGZm1MQS02MzByaVZLdUpxU1dSZVF0MDQ1Tl95cVUzVkY2WmN6VzBiMjRoUXctN1NpNV9RblduMU1IMXc?oc=5"
+     },
+     {
+      "t": "한국전자인증 거래량 3배 늘어…5300원 마감",
+      "src": "비건뉴스",
+      "d": "12-10 01:44",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XbE1UN083Q2tQWTRJY1JuU0Q3bDhMbmI3ZU50eV9rSUgwb0RXajdKLWtXSlg2ME5sb19KWDBTRDlsMGpFV2hQMFFobVJfRUJGM0EzV01aTExXRy0tQ2w3OENlVU9yUQ?oc=5"
+     },
+     {
+      "t": "[특징주]한국전자인증, 페이코 606만명 정보 유출 여파에 29.87% 올라…가격제한폭 도달",
+      "src": "남도일보",
+      "d": "12-09 10:08",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMZjlLd09BbzR0SWNsa3M5YkxVS2drQnFlNGI3blU5b3ZENnZnUE5JZm45aVF2d05GU19LU0lEeFRyV2FQMjNDVndHX05aeFYySGhsNWdmZzlUVzQ3QkI2MFJGYjFBRkFuX0QyTnN6bFfSAXBBVV95cUxQTGY5S3dPQW80dEljbGtzOWJMVUtna0JxZTRiN25VOW92RDZ2Z1BOSWZuOWlRdndORlNfS1NJRHhUcldhUDIzQ1Z3R19OWnhWMkhobDVnZmc5VFc0N0JCNjBSRmIxQUZBbl9EMk5zemxX?oc=5"
+     },
+     {
+      "t": "특징주, 한국전자인증-토스(toss) 테마 상승세에 29.88% ↑",
+      "src": "매일경제 마켓",
+      "d": "12-09 10:13",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93QUZaN2ZydzI1cXVFWFplbThldVBJdjlQTVpNUWZpbVo0STBERU0tVUpHckp6b3Fyc1luRjdSdkRIYzFqX01CSV92MFdwTGRwTkE?oc=5"
+     },
+     {
+      "t": "한국전자인증 5,300원, 거래량 2,364만주 넘어",
+      "src": "잡포스트",
+      "d": "12-09 16:04",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RdVlsdlJxaXNUWWFkZ0R6UlktTEppaXoxTDVqLUlJem50ekJTNTN1REdDU21xbUxmSE03aktfT0l3cDFfejk0T1ZZb1ZQWnczNlltZFZpbGl6MDVtd0FldEdndjE5QW5faXhab1pTS2lHZ9IBckFVX3lxTE1RdVlsdlJxaXNUWWFkZ0R6UlktTEppaXoxTDVqLUlJem50ekJTNTN1REdDU21xbUxmSE03aktfT0l3cDFfejk0T1ZZb1ZQWnczNlltZFZpbGl6MDVtd0FldEdndjE5QW5faXhab1pTS2lHZw?oc=5"
+     },
+     {
+      "t": "[특징주] NHN페이코 개인정보 유출 여파에 보안株 강세…한국전자인증 상한가",
+      "src": "뉴스핌",
+      "d": "12-09 09:38",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Ocm9OMlZPaEFwOGlzOWlzTTBfa0ZIcnZMSVViUElYZkZZSXNYbW9DWTFIRWQ5VDVYTjliTmhJbHg0THg4MFNhMmJrRXFYenJMUkJkREd3cFJlS1Va?oc=5"
+     }
+    ]
+   },
+   {
+    "code": "053080",
+    "name": "케이엔솔",
+    "mkt": "",
+    "px": 9190.0,
+    "chg": 14.88,
+    "amt_eok": 175,
+    "mcap_eok": 1165,
+    "sec": "일반 목적용 기계 제조업",
+    "dart": [],
+    "news": [
+     {
+      "t": "케이엔솔 장중 상한가 기록 후 13.27% 상승 마감",
+      "src": "비건뉴스",
+      "d": "12-10 01:54",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RRTRFRmpONG1nM0tJdndhRmhDNXVveGxqLVVld0FwM2xuRGRrSm5MZlZ2Q2lYT0Y0NDM5X0MxMk5QblBRZ3FtR0gyQnJwWjNTU3ZZYnZLUHNGOWdrb2RBeXhZTWxnZw?oc=5"
+     },
+     {
+      "t": "케이엔솔 주가, 급등세... 어떤회사길래?",
+      "src": "금강일보",
+      "d": "12-09 09:23",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9icG9KTnh4aTh1Y0hULVVfUnhVNE5KcUlwcEI3OGRiem1tSWs4aVdxZlMtVFgydWxuZ2NMU0FUUnByNVRjY3hKN3hSYmQ3VXdVanhacDZ0LUowX1RQVFpNeU9McnhjaTBhWmc?oc=5"
+     },
+     {
+      "t": "삼성전자 19조 빅딜 소식에…3분 만에 상한가 찍은 '이 회사' [종목+]",
+      "src": "한국경제",
+      "d": "12-10 06:30",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhRS11LXNuZEIxQ1ZPM3Y1S3ZteDFaMl9ZVUJ4TS1VcjJOQk9La0pobEhyNWJ1SjMteU5tWFY2V1VVZkVjMGhlbDZvRnduNC13RjlPY2NtdlZPUQ?oc=5"
+     },
+     {
+      "t": "삼성SDS·케이엔솔·GST…AI 냉각 인프라주 들썩",
+      "src": "TradingView",
+      "d": "12-09 17:42",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FaHZMc3F1N0xKeGc3czhiejBabm9teHFzZ1FMZ0huX05JaHY2LTJhdG1neXBHSVdGdm14ZUMwME9rS1hOMW9VVzUxVUh2bEVnanRPenZ6QXdRaXI2WHppb1lPRE10X2FK?oc=5"
+     },
+     {
+      "t": "특징주, 케이엔솔-코로나19(음압병실/음압구급차) 테마 상승세에 8.02% ↑",
+      "src": "매일경제 마켓",
+      "d": "12-09 09:13",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1waWpKWlVEUzlvY3BHb29rQnBIcndIYTdSNGFkd3JrekhxeW9hYkNoOVgxVHByN1duU1ZkWGNfaTBnVzR5VzZjREFUcVloM2lSVlE?oc=5"
+     },
+     {
+      "t": "케이엔솔 8,960원, 장중 한때 1만원 넘어",
+      "src": "잡포스트",
+      "d": "12-09 16:07",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fX0pLMGhiTzdSZ3J1c2s5aUcxbWtJdlRaQ2hPYkJTTERlVTRaMER0WEVDRnhDd05DNHJ4dHdVNTQ4SHNDcUdrbUUxUG01RUsyeUtIZ2hsWFRLUlo3Uk9talZWd0M4N280MHdwcGZ30gFyQVVfeXFMUFFiYldGQkV2VDdHckJ2b1pBOTRmZGxUb1I3V0hiV3pZQkdSMkpJU3VFdmRnczBTX2RMMHRWQ21CaDFRTXRJVlBWTWdzdHhrWjg1RTlrcGpvVnNSTk56NEpyWDhTbzNfbEJmM0pORFZGY3p3?oc=5"
+     }
+    ]
+   }
+  ],
+  "src": "스크리너 국내 종목(시총 상위 약 1,300개) — KRX 전 종목 목록을 받지 못해 대신 사용"
  },
  "us": {
   "d": "2026-12-09",
@@ -215,10 +722,10 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVjZqR1dTZnVRcEpZbnhodlNsVFE4WXJfMmQyNzJBaUdkN0pzRnZ2TmU4dVVCcFRiQmdWSzM5LWI3NWFFbS1SM2lnT1lISFBYaGZRekNlU05ESEFRTWFkSFRyc3lGLWNrT2h5dHdtcl9udHl3eEVVZFdNcWZGNF9JZGlFcmdzRFJFMDRHaGs5TU5SS0ROQ093aUUyMA?oc=5"
      },
      {
-      "t": "Update: Modexus Solutions Shares Rise After Agreeing to $14.5 Billion Takeover by Samsung Electronics",
-      "src": "Moomoo",
-      "d": "12-10 05:13",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPazFiZHMwZmlPeTFwNVFvUktHX0k4YXpHaHpiZk5GNENSRW85YXVERy1YbzFKQjdZZHZBbUo2Q0tpd1VjZmVkcmxUMVBKSDJydjhvbFhZQUZpR0R2WUI4VGEzMzNZbmp6X2F0aHQwaDVsM2c1OWw1UzEwak42NE5nMlRYRkFZdFJDNnJMX3RfZVhjZDZsaEIweDZweEZoQ0JOZHV4T3FB?oc=5"
+      "t": "MOD Stock Alert: Halper Sadeh LLC is Investigating Whether Modexus Solutions, Inc. is Obtaining a Fair Price for its Shareholders",
+      "src": "TMCnet",
+      "d": "12-10 00:26",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUFYQk9BZHFvODZoMmtBdHVaWmVoN3lVdGZfRlJqRTVFbFVvMFBtLWphN2pXTkw5dGZ5b1lXV19EMVRtTkNGUDlwUU1fUFhYeXFxdHk1bXl5aVBwMjlqRUQtaEtBR3Y2S1lvSHNXVGdZZXJacVFZTVJHMjBzWEd3VGdOZjJlTHR3WUdqMTdEYnd4ZlBUY0FmcWh1dTV2bEROVWh4c2dPZFdlX3hIc1RSRQ?oc=5"
      },
      {
       "t": "Why Modexus Solutions Stock Is Soaring Today",
@@ -227,22 +734,22 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Yd0JBSHNsVy1oM1JUS0t4ZnozRXZGSko1REtDYW0zYVFMS1hvYllVUWZob2VWWV94ZGY1cUJFYVVxNndGMnZnb0VZZnVsUjV1VS1EXzVEWkhrQTJSY2h0WkIyUE1MM09zcFlQOXVtVVVtejNiVWJKSk1yZTZKZw?oc=5"
      },
      {
-      "t": "MOD Stock Alert: Halper Sadeh LLC is Investigating Whether Modexus Solutions, Inc. is Obtaining a Fair Price for its Shareholders",
-      "src": "TMCnet",
-      "d": "12-10 00:26",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUFYQk9BZHFvODZoMmtBdHVaWmVoN3lVdGZfRlJqRTVFbFVvMFBtLWphN2pXTkw5dGZ5b1lXV19EMVRtTkNGUDlwUU1fUFhYeXFxdHk1bXl5aVBwMjlqRUQtaEtBR3Y2S1lvSHNXVGdZZXJacVFZTVJHMjBzWEd3VGdOZjJlTHR3WUdqMTdEYnd4ZlBUY0FmcWh1dTV2bEROVWh4c2dPZFdlX3hIc1RSRQ?oc=5"
-     },
-     {
       "t": "Modexus Solutions (NYSE:MOD) Stock Surges 24% Pre-Market Today After Samsung Agrees to Buy It for $267.35 a Share in Cash",
       "src": "kalkine.com",
       "d": "12-10 00:46",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcTE4bkhGSW5rUmtDWWNJNEtoVXNkR0MtMEZxdTBjNHBfVDlOQ0l4SDFnU3l4SVljczZ6U2RiME8teGJjX2x3Rl9SWTZaY1NIZVVLdndFTkNhYlUzdlFYU0ttQWdQdXJqbWtnSTZ2NmNrd2JSc210VVNCbk02dU5GOEhPQTg0X2REcGhjYWNCUTBOR1V3TjZuQmFCdFltMWNRVFB2N0NZMS04WENOSEJuaHFVQ1VBQVkyR3Q4T21rY01qMGphMzZnNmVEQ1h0T1d0QWNVckZGSnVNUHhBekFpU2FQUkJHQzQ?oc=5"
      },
      {
-      "t": "Modexus Stock Soars on Samsung's $14.5B Data Center Cooling, HVAC Bet",
-      "src": "Benzinga",
-      "d": "12-09 22:41",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbWJCY3dIUVVNYW9OYWxpWkN3Q2l5VzNiYXFqQWNIRmdsVXd1aDhzeWZRNFBsNmZfZ2c2RHctQmNNSUd1eVFZUmhncGpPbHlveExoTEM0RGFncjI3WDlmZjJ1YURzZWZxbmZzMWNQbFNIZVlZc2kwMzcwcGN4NklvNGNjOGVQM0xGTFZWUW1HUWNSS19zbV9jSE5NWGNINU5HZnZvdmNiRXl6SVBYM2c4TlVhSVdsQ1luYjh3WERqdk5jWmpUN0E?oc=5"
+      "t": "Why Modexus Solutions Stock Is Soaring Today",
+      "src": "The Motley Fool",
+      "d": "12-08 01:13",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNU1aM0J0RVMySGt1Y2xOb252MU5jTlQxZlRpTlRPX1dzRmZsLXc5Mmc4VU90c2ZTQ19oemUyWjY4d3d5SzZySmVJaTFtcmZKZE0zMlhFbXJ6TV9oWkQ5aVF1Zk80YnpOVGFGYmV5a20xNnpJWWdnb3lhOVdoaWROV2tVb1BLc2IwYWxteWNCLWg?oc=5"
+     },
+     {
+      "t": "Why I Own Modexus Solutions (NYSE:MOD)",
+      "src": "Seeking Alpha",
+      "d": "12-10 05:40",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lTGVnUTJMNlBsbUpwOWJkSXk3M2xRWFlnOW15Q2lPSldsUlVMUWRrWTk5UXkxOE93ZE1CblNSakVQczEwTHdiMnMwdWNtU2dkN3ZrNlpYVWF4bldEWmZhUXhMZDFZaVdRN3ZrbDVfbkxsTVU1RnVv?oc=5"
      }
     ]
    },
@@ -269,10 +776,10 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNelI5RHNZa2l4UXJodlc4QTBpZGFiTXY4QmZHNXhtd1NRaDJZZGYtWlBjNjlkaVBBRmpzdmk3a2pZaEc5N2JlSDdfWU84cEVPcHlDS0pMV3JVbWFMUXFwMlY2ZXV6cjB4RXdMN0hCdDcyZzhhSllSeGZVVzVndTlJWlUtTmIza1B2SEtpXzQwXy03YllUM3NMbzVWamFuQWFLTjBSbzluNlg?oc=5"
      },
      {
-      "t": "BTDR Dec 2026 10.500 put (BTDR261231P00010500) Stock Price, News, Quote & History",
+      "t": "BTDR Dec 2026 6.500 call (BTDR261218C00006500) Stock Price, News, Quote & History",
       "src": "Yahoo! Finance Canada",
-      "d": "12-10 05:03",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBVFdNYldnWDNZbjFPUnhPeElybWx3OTVsOWZUamhBZWtXd1JxNVBaMXgybGFkcVhwOG41R2l0M0hIZ2wySUpaa1FsY3kwSW9vZHdCU041eElMSnBWN1NSODZiMWVyQQ?oc=5"
+      "d": "12-09 22:45",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jejZYOVVXR3dlUEdHZl91c2FUcEJuYm9TclgtamZWRXpDSUhNbkhKem50cndhVF9BdnNEUkE5SmY3TzhfNXcxX1BUS0l2YmhXUzNXcGFSejAtcjlNdTZNZnRQZ1lWQQ?oc=5"
      },
      {
       "t": "Bitdeer Technologies Group (NASDAQ:BTDR) Stock Jumps 18.3% - Here's What Happened",
@@ -329,16 +836,16 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOW9YYzFUT1ppVmRtWmxVdG1MRzRPWnNtRDF1NEpMTDhYa2VLVTlBY0VTa0EzbWNvWDhxWDVVVHMxakhPd19VYVNfWjVkRnE4SlhGalRYVGNjNlJlYVlwbF9EWDNyZ3hLUnNFV3JXbW1OaXpWdHp5ZXR2ZkJfV0lPSmM3bjlpUDhEOFRhbmZicXFlLTYtbmhLajBXbDNydw?oc=5"
      },
      {
-      "t": "Dianthus Therapeutics—MMN Data Sets Up (Another?) Battle Royale With argenx",
-      "src": "Seeking Alpha",
-      "d": "12-10 05:21",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTFZrOVZUTFVrZUdPenQ5ZVVQY29YTHJIT0VMc1gzTHlwaU04VlNEMzd1UGw4U3h3ZkFsbVVlc2NSdWtlRjBLTXQ3R0ktWlh3NmZ2UlQzOFR6eHY2M3hab2ZjOUpmdkRVZEtPaU1aNUlOcGhub0xEVXZGNmprVldJUWJ5bFFtRG9FeHdhZjVUQ2Jkd01EY0lTNWNlRm93QlVBd1VnRUtCZy1fSnFWN3I4Y19JOA?oc=5"
-     },
-     {
       "t": "Jefferies raises Dianthus Therapeutics stock price target to $146 on MMN trial data",
       "src": "Investing.com",
       "d": "12-10 04:55",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLXd1Q1ZqR2xEbkhjUDNzUnNOcGJxU0pQdEpMN2NHVzZDUlZpU0JWakxPNjA2U1lGZjRrbUhKckNQNm5IN3lwczhBN3h3UlJCZU9LMW1CamIzM01oOE5YdmU1eWJaeEZZQnI1ZTM5UnA1cVoyVnBVUVVTMEgtcUJ2aXJzYmVnUDdTQS1mUmR2TUtWVU9heXdFdEtzb0dSZFhoa3dLeHdIXzV5bVEydldsUGFucllkdW1CeWUyRkc3a0hYdWpNMzNRMjBOZ1JtcGU2RGlYLWVFU1l0Zw?oc=5"
+     },
+     {
+      "t": "Dianthus Therapeutics—MMN Data Sets Up (Another?) Battle Royale With argenx",
+      "src": "Seeking Alpha",
+      "d": "12-10 05:21",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTFZrOVZUTFVrZUdPenQ5ZVVQY29YTHJIT0VMc1gzTHlwaU04VlNEMzd1UGw4U3h3ZkFsbVVlc2NSdWtlRjBLTXQ3R0ktWlh3NmZ2UlQzOFR6eHY2M3hab2ZjOUpmdkRVZEtPaU1aNUlOcGhub0xEVXZGNmprVldJUWJ5bFFtRG9FeHdhZjVUQ2Jkd01EY0lTNWNlRm93QlVBd1VnRUtCZy1fSnFWN3I4Y19JOA?oc=5"
      }
     ]
    },
@@ -365,10 +872,10 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZWJ1dUY2d0dudENDaFg1ZUh2N0dfT3dmVDZQbXJheW1RT3B1bGxxdDU0Tk1KYTVpTzNodk1lcHY5RGxnWUZaaEcxMzdrOEh5Z0FOelJjVG5VaEFoTVZUX1Zva1RwMWFYSHdGM3FRVjZ2Nk1QN09rQ3NiV2lISDVxSzJWaUhGOGd2MnYxclA1NlNldVJ0UWcwbFhKZEtMVW5ZandtUjJhSTBKTUNrQ2F6d1B6NWZUX0diVGYzTDBLUGpyZHoxUE56Z3JPZXQ?oc=5"
      },
      {
-      "t": "PCT Dec 2026 6.000 call (PCT261211C00006000) Stock Price, News, Quote & History",
-      "src": "Yahoo! Finance Canada",
-      "d": "12-09 13:00",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XdlVWX0Viai1LTjBvOHcwTXZGZldycGlJMHYwenF1dFV3dkV1ZTBySUtyMlRyMkduTXprZFFuQnpjZ0wxdDRmZWstZnAweGprczBQRTRwaW1JYkdjWnJaYlFuOWQ?oc=5"
+      "t": "PCT Mar 2027 3.000 call (PCT270319C00003000) stock price, news, quote and history",
+      "src": "Yahoo Finance UK",
+      "d": "12-09 09:05",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MVDFUMUY2SFU5ZWhKN3FVTmxHRmdMNlpWTjFOWklUZllvbVp6bU1XbWhlTW5lbm5Rd2thU1hwcHM0MWpvaWNHUEowZ25Da2xUeW0xb010UXRJMlVlaDhBNWZ0Skg?oc=5"
      },
      {
       "t": "S. Korea's population projected to plunge 29 pct to 36.91 mln by 2075: data",
@@ -401,16 +908,16 @@
     "ind": "Computer Software: Prepackag",
     "news": [
      {
-      "t": "Why Navan Stock Surged Today",
-      "src": "Yahoo Finance",
-      "d": "12-10 11:53",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRm85cTVINU91czdsSWV1Y3VHSTFVNUpWVFBibDgybzR5el9VcDFQSHZlLVFaeDE5U3F6SFpHNExUMnN2YUhuY2VZM1Y5RUR5aEMxZ291T2NMWk9zbWo4MTdfMEROVTVxTUpYakxlM3VTaElpNGRnQ25yYklEc2Jva3RqempJelpvRlRWcWNyazV2Zk55SVpuZA?oc=5"
-     },
-     {
       "t": "symbol__ Stock Quote Price and Forecast",
       "src": "CNN",
       "d": "12-09 10:53",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hU1BkQWh1Uko4SjFCNGhkSV9jdzlKUmYzRXA0TUt2RDUyXzZIZ0hPOUM5c1luMUhMOExwX0RqQ2d5UWlIZWlQRFo0QWpqc2xv?oc=5"
+     },
+     {
+      "t": "Why Navan Stock Surged Today",
+      "src": "Yahoo Finance",
+      "d": "12-10 11:53",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRm85cTVINU91czdsSWV1Y3VHSTFVNUpWVFBibDgybzR5el9VcDFQSHZlLVFaeDE5U3F6SFpHNExUMnN2YUhuY2VZM1Y5RUR5aEMxZ291T2NMWk9zbWo4MTdfMEROVTVxTUpYakxlM3VTaElpNGRnQ25yYklEc2Jva3RqempJelpvRlRWcWNyazV2Zk55SVpuZA?oc=5"
      },
      {
       "t": "Why Navan Stock Surged Today",
@@ -488,5 +995,8 @@
    }
   ]
  },
- "log": {}
+ "log": {
+  "krx_err": "HTTPError: HTTP Error 404: Not Found",
+  "dart_pages": 9
+ }
 }
