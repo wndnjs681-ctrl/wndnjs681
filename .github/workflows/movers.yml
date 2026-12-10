@@ -1,0 +1,45 @@
+name: movers
+
+# 당일 급등주(국내·미국 각 10개) + 뉴스·공시 단서 — 한국 07:10(평일, 미국 장 마감·us-extra 갱신 뒤) + 수동
+# 결과 output/movers.json 은 07:40 아침 보고 작업이 읽어 정리함
+on:
+  schedule:
+    - cron: "10 22 * * 0-4"
+    - cron: "40 22 * * 0-4"   # 예비(위 실행이 밀리거나 빠졌을 때)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: screener-full
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install --quiet requests finance-datareader
+      - name: Movers
+        env:
+          PYTHONUNBUFFERED: "1"
+          DART_API_KEY: ${{ secrets.DART_API_KEY }}
+        run: |
+          # 예비 실행: 오늘 이미 만들어졌으면 건너뜀
+          if [ "${{ github.event.schedule }}" = "40 22 * * 0-4" ] && [ -f output/movers.json ] && grep -q "\"asof\": \"$(TZ=Asia/Seoul date +%Y-%m-%d)" output/movers.json; then echo skip; exit 0; fi
+          python movers.py
+      - name: Commit
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/movers.json
+          git diff --staged --quiet || git commit -m "movers: $(date -u +%Y-%m-%d\ %H:%M) UTC"
+          git pull --rebase --autostash || true
+          git push

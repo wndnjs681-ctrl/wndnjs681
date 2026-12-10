@@ -1,0 +1,136 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+당일(직전 거래일) 급등주 — 국내·미국 각 10개 + 급등 이유를 찾을 단서(뉴스 헤드라인 · 국내 공시)
+  국내: FinanceDataReader KRX 전 종목 시세(우선주·스팩·코넥스 제외, 거래대금 30억 이상)
+  미국: output/market_index.json 의 ussc(미국 전 종목, us-extra 가 06:35 KST 에 갱신)
+        시가총액 3억 달러 이상 · 주가 2달러 이상 · 거래대금 1천만 달러 이상 · 스팩 제외
+  뉴스: 구글 뉴스 RSS(종목명/티커 검색, 최근 3일) · 공시: OpenDART 공시 목록(거래일 당일~오늘)
+결과: output/movers.json (아침 보고 작업이 읽어 한국어로 정리)
+"""
+import json, os, re, time, html
+from datetime import datetime, timedelta, timezone
+import xml.etree.ElementTree as ET
+from urllib.parse import quote
+import requests
+
+OUT = os.getenv("OUT_DIR", "output")
+KST = timezone(timedelta(hours=9))
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
+DART_KEY = os.getenv("DART_API_KEY", "").strip()
+N = int(os.getenv("MOVERS_N", "10"))
+LOG = {}
+
+
+def news(q, lang):
+    hl = {"ko": "hl=ko&gl=KR&ceid=KR:ko", "en": "hl=en-US&gl=US&ceid=US:en"}[lang]
+    u = f"https://news.google.com/rss/search?q={quote(q + ' when:3d')}&{hl}"
+    try:
+        r = requests.get(u, headers=UA, timeout=20)
+        if r.status_code != 200:
+            LOG.setdefault("news_err", []).append(r.status_code); return []
+        out = []
+        for it in ET.fromstring(r.content).iter("item"):
+            t = html.unescape(it.findtext("title") or "").strip()
+            src = (it.findtext("source") or "").strip()
+            if src and t.endswith(" - " + src):
+                t = t[: -len(src) - 3]
+            pd = it.findtext("pubDate") or ""
+            try:
+                d = datetime.strptime(pd[:25], "%a, %d %b %Y %H:%M:%S").replace(tzinfo=timezone.utc).astimezone(KST).strftime("%m-%d %H:%M")
+            except Exception:
+                d = ""
+            out.append({"t": t, "src": src, "d": d, "url": it.findtext("link") or ""})
+            if len(out) >= 6:
+                break
+        return out
+    except Exception as e:
+        LOG.setdefault("news_err", []).append(type(e).__name__); return []
+
+
+def dart_by_code(bgn):
+    """bgn(YYYYMMDD)~오늘 국내 공시 전체 → {종목코드: [공시]}"""
+    m = {}
+    if not DART_KEY:
+        return m
+    end = datetime.now(KST).strftime("%Y%m%d")
+    pg, tot = 1, 1
+    while pg <= tot and pg <= 60:
+        try:
+            j = requests.get("https://opendart.fss.or.kr/api/list.json", timeout=25,
+                             params={"crtfc_key": DART_KEY, "bgn_de": bgn, "end_de": end, "page_no": pg, "page_count": 100}).json()
+        except Exception as e:
+            LOG["dart_err"] = type(e).__name__; break
+        if j.get("status") != "000":
+            LOG["dart_status"] = j.get("status"); break
+        tot = int(j.get("total_page") or 1)
+        for x in j.get("list") or []:
+            c = (x.get("stock_code") or "").strip()
+            if c:
+                rd = x.get("rcept_dt", "")
+                m.setdefault(c, []).append({"t": re.sub(r"\s+", " ", x.get("report_nm", "")).strip(), "d": f"{rd[4:6]}-{rd[6:]}",
+                                            "by": x.get("flr_nm", ""), "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=" + x.get("rcept_no", "")})
+        pg += 1
+        time.sleep(0.15)
+    LOG["dart_pages"] = pg - 1
+    return m
+
+
+def kr():
+    import FinanceDataReader as fdr
+    df = fdr.StockListing("KRX")
+    try:
+        d = fdr.DataReader("005930", (datetime.now(KST) - timedelta(days=10)).strftime("%Y-%m-%d")).index[-1].strftime("%Y-%m-%d")
+    except Exception:
+        d = ""
+    df = df[df["Market"].isin(["KOSPI", "KOSDAQ", "KOSDAQ GLOBAL"])]
+    df = df[df["Code"].str.endswith("0") & ~df["Name"].str.contains("스팩|제\\d+호", regex=True)]
+    df = df[(df["Amount"] >= 3e9) & (df["ChagesRatio"] > 0)]
+    df = df.sort_values("ChagesRatio", ascending=False).head(N)
+    dm = dart_by_code(d.replace("-", "") if d else (datetime.now(KST) - timedelta(days=3)).strftime("%Y%m%d"))
+    rows = []
+    for _, r in df.iterrows():
+        rows.append({"code": r["Code"], "name": r["Name"], "mkt": r["Market"], "px": float(r["Close"]), "chg": round(float(r["ChagesRatio"]), 2),
+                     "amt_eok": round(float(r["Amount"]) / 1e8), "mcap_eok": round(float(r["Marcap"]) / 1e8),
+                     "dart": dm.get(r["Code"], [])[:6], "news": news(f'"{r["Name"]}"', "ko")})
+        time.sleep(0.6)
+    return {"d": d, "rows": rows}
+
+
+def us():
+    mi = json.load(open(os.path.join(OUT, "market_index.json"), encoding="utf-8"))
+    u = mi["ussc"]; ix = {c: i for i, c in enumerate(u["cols"])}
+    g = lambda r, c: r[ix[c]]
+    R = [r for r in u["rows"] if (g(r, "chg") or 0) > 0 and (g(r, "mc") or 0) >= 3e8 and (g(r, "px") or 0) >= 2
+         and (g(r, "px") or 0) * (g(r, "vol") or 0) >= 1e7 and not g(r, "spac")]
+    R.sort(key=lambda r: -g(r, "chg"))
+    rows = []
+    for r in R[:N]:
+        nm = re.sub(r"\s+(Inc\.?|Corp\.?|Corporation|Holdings?|Ltd\.?|plc|Co\.?|Company|Group|Class [A-C].*|Common Stock.*|Ordinary Shares.*|American Depositary.*)$", "",
+                    g(r, "n") or "", flags=re.I).split(",")[0].strip()
+        rows.append({"t": g(r, "t"), "name": g(r, "n"), "px": g(r, "px"), "chg": round(g(r, "chg"), 2), "mcap_musd": round((g(r, "mc") or 0) / 1e6),
+                     "dvol_musd": round((g(r, "px") or 0) * (g(r, "vol") or 0) / 1e6, 1), "sec": g(r, "sec"), "ind": g(r, "ind"),
+                     "news": news(f'"{g(r, "t")}" OR "{nm}" stock', "en")})
+        time.sleep(0.6)
+    return {"d": u.get("close_d", ""), "rows": rows}
+
+
+def main():
+    res = {"asof": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "kr": {}, "us": {}}
+    for k, fn in (("kr", kr), ("us", us)):
+        try:
+            res[k] = fn()
+        except Exception as e:
+            import traceback; traceback.print_exc()
+            res[k] = {"err": f"{type(e).__name__}: {e}"}
+    res["log"] = LOG
+    json.dump(res, open(os.path.join(OUT, "movers.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    for k in ("kr", "us"):
+        print(k, res[k].get("d"), res[k].get("err", ""))
+        for r in res[k].get("rows", []):
+            print(f'  {r.get("name")} {r["chg"]:+.1f}%  뉴스 {len(r["news"])}  공시 {len(r.get("dart", []))}  | {(r["news"][0]["t"] if r["news"] else "")[:70]}')
+    print(LOG)
+
+
+if __name__ == "__main__":
+    main()
