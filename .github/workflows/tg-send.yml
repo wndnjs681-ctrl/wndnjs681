@@ -1,0 +1,37 @@
+name: tg-send
+
+# 받은 글을 텔레그램으로 보냄(아침 급등주 보고 등). 저장소 Secrets 에 TELEGRAM_BOT_TOKEN · TELEGRAM_CHAT_ID 가 있어야 함
+on:
+  workflow_dispatch:
+    inputs:
+      text:
+        description: "보낼 글"
+        required: true
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Send
+        env:
+          TOK: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TEXT: ${{ inputs.text }}
+        run: |
+          if [ -z "$TOK" ] || [ -z "$CHAT" ]; then echo "텔레그램 Secrets 없음"; exit 1; fi
+          python3 - <<'E'
+          import os, json, urllib.request
+          t, tok, chat = os.environ["TEXT"], os.environ["TOK"], os.environ["CHAT"]
+          parts, cur = [], ""
+          for line in t.split("\n"):              # 텔레그램 한 메시지 4096자 제한 → 줄 단위로 나눠 보냄
+              if len(cur) + len(line) + 1 > 3800:
+                  parts.append(cur); cur = ""
+              cur += line + "\n"
+          if cur.strip(): parts.append(cur)
+          for p in parts:
+              req = urllib.request.Request(f"https://api.telegram.org/bot{tok}/sendMessage",
+                    data=json.dumps({"chat_id": chat, "text": p, "disable_web_page_preview": True}).encode(),
+                    headers={"Content-Type": "application/json"})
+              print(urllib.request.urlopen(req, timeout=20).status)
+          E
