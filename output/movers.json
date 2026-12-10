@@ -1,0 +1,492 @@
+{
+ "asof": "2026-12-10 13:40",
+ "kr": {
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "us": {
+  "d": "2026-12-09",
+  "rows": [
+   {
+    "t": "XHG",
+    "name": "XChange TEC.INC",
+    "px": 7.92,
+    "chg": 146.73,
+    "mcap_musd": 408,
+    "dvol_musd": 343.1,
+    "sec": "Finance",
+    "ind": "Specialty Insurers",
+    "news": [
+     {
+      "t": "XChange TEC.INC Signs Non-Binding Term Sheet for Proposed $30 Million Investment in Longevity Technology Platform",
+      "src": "Yahoo Finance",
+      "d": "12-10 00:31",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMDI2cE5YMmh2ZkZKWGN1dE9JUk54RmJyNXhkR0Rla2g5LWQzR0o5d2F5MFFYS1JMb3FXMDlUN0RBVDVWeTFqLWliNjRraXlBQWl2MC1pVW4zMUh0QWNkclU2dENKZWlTVWF6emNibEJwMmFNMDVEMFZ4a2RwS251V1d6QkNWRXBaOW56eFlLdw?oc=5"
+     },
+     {
+      "t": "Why XChange TEC.INC (XHG) Stock Is Up Today",
+      "src": "Quiver Quantitative",
+      "d": "12-10 03:33",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcmQzNmFJOU1Pd0dkVDlzMFlfdkMzNThtejNZb2Q3T1Yyd2ZwWVN0YVV4VFFuMGhfTlVIM2xXQkcxLWdVZjZjMktDZXUwMmFPaHB2REg2bEpIdWJRY2R4OFNueXllclpRbG9aQkhQc1dWbGdjQmpmN29oV3dwQ29vdUMwdkdlMzA?oc=5"
+     },
+     {
+      "t": "Top US Market Movers for Dec. 9, 2026: XHG Gains 144.0% as WFF Falls 55.84%",
+      "src": "ChartMill",
+      "d": "12-10 05:00",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcVpGcFdHZG10V0RrZ3FYMUhGRXZnckZ4dUJIbTIwTHJUamltODFWdUlBeTEzaThiT0R1dVJCWE1EeGQ1aU1QbmdmNHUxVUZjVHMyV0RNMEJONFl4U1kzWjBFU0lWV244ckhIcnRxeTZZS01rQlVqZDlxSlhFY3V6bHpOQ3FBMmI2RExyaFBqVWhzY3RuVGtJRkhXdnZiZzNYdi1IQ0pwbGNPVTlIR0NtaWxUM1ZlZlFmVDdpSQ?oc=5"
+     },
+     {
+      "t": "XChange TEC.INC announced that it expects to receive $30 million in funding",
+      "src": "www.marketscreener.com",
+      "d": "12-10 06:25",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWnVZaTREYUMyRUpqT1hPbklERXZDYzFCcUdMdURDeGcwVWVDRy1XOVJhTXRQbXdIOFJXZG10Qnh3RV80STBYbldCcTRIZjhyNUNGQVNTbVFFV3B1eUxUaHZTbllKV2NZYWJ2LV9sZFpLdFh2eXVFSjUtLTlacEZ6VXNqMjhrdldsUzRxeTZDc0VpTThrajNTRUJQVTNyWE41TzNyeXg5dll4MlNBdUZvQzJaVDNkR283cEQ3WjRvc3g0dnlOalE?oc=5"
+     },
+     {
+      "t": "XChange TEC.INC (XHG) Announces Proposed $30.0M Investment for Longevity Platform",
+      "src": "TradingView",
+      "d": "12-09 22:00",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPODZwVG1ZU3VlSUxUM0JySzB3dloxVk1JU2Jhb0J0Y3RwYTNNaDVXakhjY0xKVWRXVWFaX2Zza3F2cDlhRDNWblhKZVJpdFVvbVFub0xNQjEyLWRJMHJibnl3OUNKVGZMc3NObWxlRHZUMVVPd1ZLUXB6MXV0eXNFQ2JPRmprSzI2NEJRbGtWcEpXdUUwblVpalJvMnRHMHVvQzNsMFhONGlJLUN4cmdGeE1tSGFfYWZ6N3VERDdJU0R4TnJMOGFxZHFMRzVteUY5YnQ0ekw2cw?oc=5"
+     },
+     {
+      "t": "Fed hikes a quarter point in a 12-0 vote, stocks end flat",
+      "src": "Quantisnow",
+      "d": "12-10 09:45",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xUjkxMmlYRGY4M09UX2Qzai1kX3FsMUQ3aFhKZHBOX0Fmbjhwb0RKUUhDemJCMGVLSVk0bTVaaDE0V2NFTFBYZEFDSllUc3c5Q1RZRnlCTHhXUk9mcmlCZXN4U1ZIS2F5?oc=5"
+     }
+    ]
+   },
+   {
+    "t": "MBX",
+    "name": "MBX Biosciences Inc.",
+    "px": 80.38,
+    "chg": 64.07,
+    "mcap_musd": 3991,
+    "dvol_musd": 623.5,
+    "sec": "Health Care",
+    "ind": "Biotechnology: Pharmaceutica",
+    "news": [
+     {
+      "t": "MBX Biosciences, Inc. (MBX) stock price, news, quote and history",
+      "src": "Yahoo Finance UK",
+      "d": "12-09 23:15",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZeWdlcjBlaUJBUVE2RVRxWWhFV2I3d19NZTNadlNYbUpnT2hQSjhVcURVV3lqVzB0RWZ4RlRTa0VyeTZyWW5qQTd6UXNOblFn?oc=5"
+     },
+     {
+      "t": "symbol__ Stock Quote Price and Forecast",
+      "src": "CNN",
+      "d": "12-09 17:21",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zZkRnRlpjcVVOQzd1SGZCSHYzXzR3NEdVdE95RExpdjMtbFZseEFXSVNZU21ZdERDMzk1dkV4bEctTm0xMk5TcDJKRnNnMmM?oc=5"
+     },
+     {
+      "t": "MBX Biosciences Stock Soars 59% as Its Weight-Loss Drug Rivals Zepbound",
+      "src": "Barron's",
+      "d": "12-10 01:52",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY3Z5LUY3Z1JNZ29yT2RUbkJZcG1udXhlVDVyNHRrM2RkTkdIWWZkck9YN3hqOUp3TzVaeTI1aFRYdF90VDczQzY3NUxycjA4b2Q4NW9NWmNrdDV4ZmZLQnQ4d3F4VVpGRnBQaUlOOVdNSXpKaXNQSlhDRHZSQUZJQ0NyempwLWFLdFJmLVFqeFNFN0It?oc=5"
+     },
+     {
+      "t": "Why is MBX Biosciences stock sliding in after-hours trading today?",
+      "src": "Investing.com",
+      "d": "12-10 07:33",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZXNNa2FkcUljbVYzSFREUWM0dng5OFFlLVhJVXh4bnlKM3JPYlNlQ0MtcEtjODkxaUZlSl9JdGpHUmVIQXM0QWFKajRTSWp5NWsxYk53bjZ1aEk1Z0VTM3FSQmd4dXpOVVE0UTdzRFpYNW5ISHNfNkEwWlZtaHowanJLX1lFSi0tZkRXNXFUODdzVm9zN0ZIZlhGek1ocVJBelh5Z2c0NGVaRHNnenpzMy1PLWYxUE5fUDBQNDJWMGozM1Zs?oc=5"
+     },
+     {
+      "t": "Why Shares in MBX Biosciences Surged More Than 60% on Weight-Loss Drug Trial Results",
+      "src": "Nasdaq",
+      "d": "12-10 04:40",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQb0p1cWlfNF9oTHVHeTRnYkhUUzI1alRDQ2gyVXUwQkRzS3FFeWI0VVh0a0pnMEtfdWtxZ0IxX0d4dWRlTE1reExRRF9xVkl4eUh6Y3gzWUdpTjlYYk5LdEp0bDYwQ1VPcExxZHdhRjFvelhMS3ROR3pKT3NMYVFVWUNNX3QzaXdvSkF6V1NWa25jRVhMU0ZZZENTUzMyTnYyVzZWNmdrWQ?oc=5"
+     },
+     {
+      "t": "MBX Biosciences, Inc. (MBX) Proposes $400M Stock Offering",
+      "src": "TradingView",
+      "d": "12-10 06:09",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2Y1c2tsQ1BKQXNWYkRYYTU3Z255b01ITzFqRGhPMFR2N1RNVnpmN1ZJVi1zc29pdVQ1ZDRaQmM2Q05PYlMtTkxBUkkzbVZITHRCSHFuWFJQUklIR0FRZm05QjU1a3FTeGVOV1VHZG90VE5mR0YtLWlQS1VWOEhLQ1B5YUc1NkljRUhZaU5QdEVoT3U5dDFUWWxOWnppSHpiVnE4Vlh5QmVyWVBFMHRCWlNpQ1I?oc=5"
+     }
+    ]
+   },
+   {
+    "t": "AVAV",
+    "name": "AeroVironment Inc.",
+    "px": 140.05,
+    "chg": 33.84,
+    "mcap_musd": 7117,
+    "dvol_musd": 1212.3,
+    "sec": "Industrials",
+    "ind": "Aerospace",
+    "news": [
+     {
+      "t": "Buy the Spike in AeroVironment (AVAV) Stock After Earnings?",
+      "src": "Yahoo Finance Singapore",
+      "d": "12-10 07:26",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNE1XSS13ZHB2T2hQcTV6SHVrTkY1SWdKemc4Zk04MEZma0JLbjNyVkt3eFBTMC1WSktKQ01ZbktKYm9raXc3Y19vcGRiVGhqanRjb295VWdRVXNGbmM4Wmh4MmdmQkt0M3FRN1JtRkwwVUN3WFBLWHVtcmlRWmZtRjh4eGQyZ0gxUW00?oc=5"
+     },
+     {
+      "t": "AeroVironment Stock Jumps After Earnings. The Military Still Needs New Technology.",
+      "src": "Barron's",
+      "d": "12-09 21:33",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOUpPNjIySEFlM2pWcHBaV3ZHY3hTc0hpYmg0aFZjRVowelR6djE5S1psTzFzWW44c0E1dW1DQmIzZVZTZDRxTHU3b0E3a1FTOXlXMHZvQ25VRGdnc0pnTHlKR2FZbHRNdFpzNlR2VTlZVy1sYWVjRmtCRnY3Rm5lTjVR?oc=5"
+     },
+     {
+      "t": "Buy the Spike in AeroVironment (AVAV) Stock After Earnings?",
+      "src": "Zacks Investment Research",
+      "d": "12-10 07:30",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX1pMcm9hMEZYNF9KcXFRbDl1c0JiaXJwb0FjYzhnVnNRbTFaTnE5NTRtTjF0cC1tejEtaHJOVUlxSzBFU3BrazYyM0MyVHJiV19LbWp0SHlldzIxWFlxTlVLNUgwY0EzOGJEVjVDRGY3eGRZYk84WFRoaWdYaUhNdWQyeXdyOEUza2dVR0FOeTdHa1BwdVhfY1pHM0dOQQ?oc=5"
+     },
+     {
+      "t": "Is AVAV Stock’s Guidance Raise As Strong As It Looks?",
+      "src": "Trefis",
+      "d": "12-09 22:59",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDd0OFdNcHVFSF9SYXZjd1Jad3EtTU4tV05LYnloTGVCdHFCV1BqbE94WmllODNNb2J4LXY0WktBaHVxOFhSLThZWGtaWUxqUFpmZUNPeFhxRThSYUVJLS04cmctYjlxZGFIVHhaN0dMdHU4ek9jVFlSOG9FNV9xdnlhcXRuWTdNdUlRc2VpeHpkdldNakx6dlNVQ0VmaXhicDJKNkJLdjgtMV8ySVlZWl9n?oc=5"
+     },
+     {
+      "t": "AeroVironment Stock In Focus After Q2 Results, Analysts Highlight Strong Demand Across Key Businesses",
+      "src": "TradingView",
+      "d": "12-10 01:14",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPekpqSERMNE9yTDF4NHdsLW1tZ0tTOHVja29qMVoyajExdXVVTnU3RnpxZjVSTnVJakotYURDV3Nnb3RwZHBsSFYtSzU5VnFyTlE2VzhLSzZJbjJYUjgzT0ZvLTRKZ1lSQVUzajdfemc0VUFIQWdBY3JCcVkyT3NyVUVFQ2Z4M1V1YVUyWVNCMktIRXYwUmFvcThaNFR5X0loRHR1UG9MQktVTHQ2M3VvSWFsX2NRN2lNZGhNNGVhaUVfSmVYdEtEMm9iV1ZuZmNsMzR0amhEZkJ5THc2blI5MzlhUW5OWmczdjNQUmU3NjlqUQ?oc=5"
+     },
+     {
+      "t": "Why Is AeroVironment Stock Soaring Wednesday? - AeroVironment (NASDAQ:AVAV)",
+      "src": "Benzinga",
+      "d": "12-09 19:39",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVDFOcU5uRG5NRFJhUU8xaDhhbjlpd2xJdG96aFBjVGVpV0hpVDhPRkV1MFF0a3c2NzFCX3k2MFFyUGNOU29fSG9jXzdXVWdocmVKa1RKdmx6U0tReDQyOUQxY1FSSUpVckQ3R0NfdGtRSDVzdmRZdGxCSGpobUx0cmlNcGZNWkpCVW5IY0VaQnVIX2Zib2JpTUl2djNUR2pqSmFxNm4td0t2eUFjY2pMcERvaTJDU0t5Vktzc2hWaw?oc=5"
+     }
+    ]
+   },
+   {
+    "t": "CHWY",
+    "name": "Chewy Inc.",
+    "px": 26.38,
+    "chg": 28.25,
+    "mcap_musd": 10603,
+    "dvol_musd": 1287.6,
+    "sec": "Consumer Discretionary",
+    "ind": "Catalog/Specialty Distributi",
+    "news": [
+     {
+      "t": "CHWY Stock Heads For Best Week Since April 2022: Analyst Questions If Chewy’s Earnings Rally Is Justified",
+      "src": "Yahoo Finance",
+      "d": "12-10 10:56",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFNFYkVaOGkyWm5oUG9ITXhCYTlVZHpDd25rWk9GeDZSay04WFFJUFAtaHdpakh5NkF1VjNOQ1pRVWFVVmNFQ2hlZ3NKYVJlT0NIbEtpREdnck9Ld0JyNGc3UG5pLW9acWtnMjJfdW4tSnF5dTZENEpEZ0hPNmwxNWdNNWdMTm1NVl9oSEl3b3lwME0xc0E?oc=5"
+     },
+     {
+      "t": "Stock Market Today, Dec. 9: Chewy Stock Surges 28% as Earnings Beat and $1.25 Billion Buyback Ignite a Rally",
+      "src": "The Motley Fool",
+      "d": "12-10 07:03",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQmp3eE1uVEMxVHJiWEwtR3VneGdHNEdST1lBblQzVjVHSmFxY3N2a0NaeXh0NE94LUZBMVJzLUpvQW1IQllzeHdGSG9tbmFzc2RQSXQtYmVabjFjUS1VLXpxWnQxaFNSYkV1M0t1VVhlanNyLWRpQ09Gajh6YXBFOHhPNWdNTkRhNW8yVU84Zk44VWZjQzRjUjloc2JjV1lXUVZheDg1ODNpbkpJckJEclZOMGw5QmZBLVc2YWlub0wxcjJBZXc3QUotYTZCS2dDcHplUnlGU0ZvYWpLZGhrYW9MM0YzbXlOcmVLbHBQQ2R4bEdCaW55V2NkQQ?oc=5"
+     },
+     {
+      "t": "What the Chewy-Petco Divide Reveals About the Stretched Pet Owner",
+      "src": "Barron's",
+      "d": "12-10 01:30",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEZHdpV19fbG5SajljdC0tdHNBbUxRaTA4RVhZYjNFV3RqeTVTUzl1Ujhha0JFSFZtdHZ5Q29qMEMxZ1RMQUNhdzBueTZ4dXNCR0NLNjlVQXhrV1E2M2NLb0Y2bE9FLWs2S2NsbDZsVnBXeC15R3l3?oc=5"
+     },
+     {
+      "t": "Why Is Chewy Stock Skyrocketing Wednesday? - Chewy (NYSE:CHWY)",
+      "src": "Benzinga",
+      "d": "12-10 01:40",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWTJKZnE1ZmdFNTk4WXgyREFITElCOTlHLU1fa2o1TDhVVk1KZWdyWk93dlVGcUZyLVA5LTNtWDBvdDM4akNSR3lVc0w2bmFQVTUzV0pnWkdfRDVGSHlzdXA4a092QWNWQUVfRkJrNUtvbnI4dTg2RDdoaUhtZk04bGppcTRzeS1QV3A1a3VUcjRQdDF1dUlDNU1OaXp2VU5TQlJYOTFORE44RTlDLVZXM2F3T3JrVEVW?oc=5"
+     },
+     {
+      "t": "Chewy stock on track for best day ever as autoship sales grow, e-commerce play wins the pet space",
+      "src": "Yahoo Finance",
+      "d": "12-10 03:05",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTmJHcy1NTWVvQm04bDI3c1ZIenJjV3lRT0F4R29aS2Q1eFJMTE5haGFiWExqbUo3WmxYcjRuRXQtWkpwcWNOZlRKODRia2hDNWdqWC1sVnNqTVA2RUFweWJ0SFBuMHFReFh1YmVTOTVaczZydEU2dWRGZ1Fzcy1RcHJpX2R1NTBUb0dSWTFFNU04TUE2ZzdZUWpHem1GbzRaLUwtV1h4bWp0bGhYMF9KSDJZbFh0WmFaRFBwSHZoOU5xMzkyMGN2ZWt1RmVWdHc3TzR0VmZ2SEN3UlJod08zMm9PM3VRSm4wUDZNYVpLbkx0QQ?oc=5"
+     },
+     {
+      "t": "A Tale Of Two Pet Stocks: Investors Howl For A Beat And Raise",
+      "src": "Investor's Business Daily",
+      "d": "12-10 03:49",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY09QY1o5R09GVFpEVFpBd25DVUZ6TlpnNVowczVLNHlXVVhXNHk2QTd3aTBNU3BTcUIyQUkzM2NQR3d3dl90SU5FbnJHZFNTcnR6SG9yT3M3emE3Y2NDMGxOVUFUM3VsVG1QRGlra2ZxS1JaS3pnY2NLN0tGTmsyTXQ5M2lNaFlPREUwUXdrbmowRFJQTnFN?oc=5"
+     }
+    ]
+   },
+   {
+    "t": "MOD",
+    "name": "Modexus Solutions Inc.",
+    "px": 251.0,
+    "chg": 22.7,
+    "mcap_musd": 13352,
+    "dvol_musd": 7758.2,
+    "sec": "Consumer Discretionary",
+    "ind": "Auto Parts:O.E.M.",
+    "news": [
+     {
+      "t": "Modexus Solutions (MOD) Soars 23%. This Tech Giant May Hold The reason",
+      "src": "Yahoo Finance",
+      "d": "12-10 09:38",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVjZqR1dTZnVRcEpZbnhodlNsVFE4WXJfMmQyNzJBaUdkN0pzRnZ2TmU4dVVCcFRiQmdWSzM5LWI3NWFFbS1SM2lnT1lISFBYaGZRekNlU05ESEFRTWFkSFRyc3lGLWNrT2h5dHdtcl9udHl3eEVVZFdNcWZGNF9JZGlFcmdzRFJFMDRHaGs5TU5SS0ROQ093aUUyMA?oc=5"
+     },
+     {
+      "t": "Update: Modexus Solutions Shares Rise After Agreeing to $14.5 Billion Takeover by Samsung Electronics",
+      "src": "Moomoo",
+      "d": "12-10 05:13",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPazFiZHMwZmlPeTFwNVFvUktHX0k4YXpHaHpiZk5GNENSRW85YXVERy1YbzFKQjdZZHZBbUo2Q0tpd1VjZmVkcmxUMVBKSDJydjhvbFhZQUZpR0R2WUI4VGEzMzNZbmp6X2F0aHQwaDVsM2c1OWw1UzEwak42NE5nMlRYRkFZdFJDNnJMX3RfZVhjZDZsaEIweDZweEZoQ0JOZHV4T3FB?oc=5"
+     },
+     {
+      "t": "Why Modexus Solutions Stock Is Soaring Today",
+      "src": "Nasdaq",
+      "d": "12-08 01:33",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Yd0JBSHNsVy1oM1JUS0t4ZnozRXZGSko1REtDYW0zYVFMS1hvYllVUWZob2VWWV94ZGY1cUJFYVVxNndGMnZnb0VZZnVsUjV1VS1EXzVEWkhrQTJSY2h0WkIyUE1MM09zcFlQOXVtVVVtejNiVWJKSk1yZTZKZw?oc=5"
+     },
+     {
+      "t": "MOD Stock Alert: Halper Sadeh LLC is Investigating Whether Modexus Solutions, Inc. is Obtaining a Fair Price for its Shareholders",
+      "src": "TMCnet",
+      "d": "12-10 00:26",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUFYQk9BZHFvODZoMmtBdHVaWmVoN3lVdGZfRlJqRTVFbFVvMFBtLWphN2pXTkw5dGZ5b1lXV19EMVRtTkNGUDlwUU1fUFhYeXFxdHk1bXl5aVBwMjlqRUQtaEtBR3Y2S1lvSHNXVGdZZXJacVFZTVJHMjBzWEd3VGdOZjJlTHR3WUdqMTdEYnd4ZlBUY0FmcWh1dTV2bEROVWh4c2dPZFdlX3hIc1RSRQ?oc=5"
+     },
+     {
+      "t": "Modexus Solutions (NYSE:MOD) Stock Surges 24% Pre-Market Today After Samsung Agrees to Buy It for $267.35 a Share in Cash",
+      "src": "kalkine.com",
+      "d": "12-10 00:46",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcTE4bkhGSW5rUmtDWWNJNEtoVXNkR0MtMEZxdTBjNHBfVDlOQ0l4SDFnU3l4SVljczZ6U2RiME8teGJjX2x3Rl9SWTZaY1NIZVVLdndFTkNhYlUzdlFYU0ttQWdQdXJqbWtnSTZ2NmNrd2JSc210VVNCbk02dU5GOEhPQTg0X2REcGhjYWNCUTBOR1V3TjZuQmFCdFltMWNRVFB2N0NZMS04WENOSEJuaHFVQ1VBQVkyR3Q4T21rY01qMGphMzZnNmVEQ1h0T1d0QWNVckZGSnVNUHhBekFpU2FQUkJHQzQ?oc=5"
+     },
+     {
+      "t": "Modexus Stock Soars on Samsung's $14.5B Data Center Cooling, HVAC Bet",
+      "src": "Benzinga",
+      "d": "12-09 22:41",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbWJCY3dIUVVNYW9OYWxpWkN3Q2l5VzNiYXFqQWNIRmdsVXd1aDhzeWZRNFBsNmZfZ2c2RHctQmNNSUd1eVFZUmhncGpPbHlveExoTEM0RGFncjI3WDlmZjJ1YURzZWZxbmZzMWNQbFNIZVlZc2kwMzcwcGN4NklvNGNjOGVQM0xGTFZWUW1HUWNSS19zbV9jSE5NWGNINU5HZnZvdmNiRXl6SVBYM2c4TlVhSVdsQ1luYjh3WERqdk5jWmpUN0E?oc=5"
+     }
+    ]
+   },
+   {
+    "t": "BTDR",
+    "name": "Bitdeer Technologies Group Class A",
+    "px": 3.71,
+    "chg": 22.04,
+    "mcap_musd": 1008,
+    "dvol_musd": 85.3,
+    "sec": "Finance",
+    "ind": "Finance: Consumer Services",
+    "news": [
+     {
+      "t": "Bitdeer (BTDR) Skyrockets 22%. Here’s What Boosted Investor Confidence",
+      "src": "Yahoo Finance",
+      "d": "12-10 09:37",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaDcxVE5FUGZBbmE4RDkxUnBxM19nbkZCM2EtQ0pPdUItUTlrTElrT3p5Y3VYdDNsMnY5Y0pKcEVTWUtzUUYxNU85akwtb014TzhaUF9BYmVpS1ZtRkJqdVhpb3RZRllJaFN5bEpleDJqRFFlYnBRT2ZtamZlQ3E1MlgtZVZBVVdUcFk0ZGdjbXlDSmJtcTEwUFpHbld4SHQ3?oc=5"
+     },
+     {
+      "t": "What Drove Bitdeer Technologies Group (NASDAQ:BTDR) Stock Up 17.93% Midweek?",
+      "src": "kalkine.ca",
+      "d": "12-10 01:57",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNelI5RHNZa2l4UXJodlc4QTBpZGFiTXY4QmZHNXhtd1NRaDJZZGYtWlBjNjlkaVBBRmpzdmk3a2pZaEc5N2JlSDdfWU84cEVPcHlDS0pMV3JVbWFMUXFwMlY2ZXV6cjB4RXdMN0hCdDcyZzhhSllSeGZVVzVndTlJWlUtTmIza1B2SEtpXzQwXy03YllUM3NMbzVWamFuQWFLTjBSbzluNlg?oc=5"
+     },
+     {
+      "t": "BTDR Dec 2026 10.500 put (BTDR261231P00010500) Stock Price, News, Quote & History",
+      "src": "Yahoo! Finance Canada",
+      "d": "12-10 05:03",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBVFdNYldnWDNZbjFPUnhPeElybWx3OTVsOWZUamhBZWtXd1JxNVBaMXgybGFkcVhwOG41R2l0M0hIZ2wySUpaa1FsY3kwSW9vZHdCU041eElMSnBWN1NSODZiMWVyQQ?oc=5"
+     },
+     {
+      "t": "Bitdeer Technologies Group (NASDAQ:BTDR) Stock Jumps 18.3% - Here's What Happened",
+      "src": "MarketBeat",
+      "d": "12-10 02:24",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNXzB4Mnh2eHdCTDdqNG14bTM3bE1SVndaOTBRM2J4d1FtMnNaMktDZ1duVXNFV2RFMHBtaXVBY2RfVjhDLVRxakltU0t5VHYzNTg3MVR1Z3VxQ2tsREZkWHRWZ2dSVzhzVFpNczRVamJ5QVl4OWk0M0d0NnhoYmo3SjJKVmdYaHFnSU1XM3NvN21ReVpxblo3cXhhdkE0dTlCTTd4TlhFWHZPbGdwWUZfalhueS10WGVYWlV5bExrRDRNMmIwTXkzaG9oamhYSEU?oc=5"
+     },
+     {
+      "t": "Weekly Recap: Revenue up 89%, losses widen and Tether buys 3.72M shares",
+      "src": "TradingView",
+      "d": "12-07 20:00",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS2hIQzJUOWU3Y2NRNl9MRlZkMXZFU3V6YzJmc3d2bVFrNEJUd2E5XzEwUWZEOG9tNnd1NHoxUGYwY3BDYUd1VHpJMExRTzVsa1cxdHdrVU1ZWDVhX29iZElqRVl1OXpvR0k3MVBTeEdCOXBnU0tCRnVDOEV3eGtEUWMtM3pJRzJhbF9vbGhER2F2NWhOdXdWSmN2eXg4SEVjSFdzR3VFR0V4U3RMUXFHUnJQNkFiS3N2V29vUVV2bmZqN2J0Y1NsTFhB?oc=5"
+     },
+     {
+      "t": "Bitdeer Technologies Group (BTDR) Stock Chart",
+      "src": "StockTitan",
+      "d": "12-07 16:51",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hMnpzU1FlLWZpLTdnTlRkbVM5aFlNbWtGU0EweWxhcHNlbml5Z0VpaFpXSFhIRTlBQzB0S1lJY2lwb0RzRnBtQ0U4MUlrT3Jn?oc=5"
+     }
+    ]
+   },
+   {
+    "t": "DNTH",
+    "name": "Dianthus Therapeutics Inc.",
+    "px": 98.09,
+    "chg": 20.96,
+    "mcap_musd": 5524,
+    "dvol_musd": 436.7,
+    "sec": "Health Care",
+    "ind": "Biotechnology: Pharmaceutica",
+    "news": [
+     {
+      "t": "Dianthus Therapeutics, Inc. Stock 12‑Month Price Target Raised to $146, Implies 80% Upside",
+      "src": "TradingView",
+      "d": "12-10 07:20",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWE0yY1dNMk5JWExENWJlM21ZWTJYMDZRekJJR1ZwNzhXZ3ZMcVlReFdyNjR0R3V6c2FySVdLZHlDYlhKYmdlVHV0QjREQXF3YzBuRHBmODFhRE51UUM4ZmxtNVk1N01OM0ZfSURIcS1FSzJmY1FQcEoyMktUVU5kdUJaSnlBZ29vUE96aXZacmp4UHJFeWo3LVA2cDctVWdaeXpScENuQVktTHFQeWxCYkN5dnFadVRCVHVVX3ozeUtsVnFuemREZ3JlNmFOMHhIaHFhTHJMZklKWGcwcWNDZg?oc=5"
+     },
+     {
+      "t": "Dianthus (DNTH) Commences $300 Mln Public Offering After Positive Phase 2 MoMeNtum Data",
+      "src": "Nasdaq",
+      "d": "12-10 11:48",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ3dJbjFySjB0VXhuRDZWSkVwS3pjR3RvS1gyS3p6VmpTRWpkeEtDTzZRVHJ3QzBmd0ZWeGR2ZWxvSW9iN0VteGZNdlk1cm1ybjQtX3NfbkVBcDFzWHdHNjVqWk50aGJxTzh1RTJXeTR3Z3hQWDdfWFN5c3ktTEI3eDFrRkVQd3pSQzFDTUZnZkpNa294X0lqOE9oSmM3ZTFwMjYtcC0wb1VmOVlaVVNoNkVlRWhSRmM?oc=5"
+     },
+     {
+      "t": "How Dianthus, Up 21%, Is Taking On Argenx's Second Big Act",
+      "src": "Investor's Business Daily",
+      "d": "12-10 06:22",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZkUyb3Z5aUVCSjU5b1RlV1ZhUGEzMHFhTlAwdFNkbnlNb1dwblRsYnFCaDV5dDMyMGxTQWFjN3QtWjQ4Ti1mNlk1cGV2OV90U09heVh3WVRpT2Rqbm1Mc0M5dWRlUWE5QTh6YzVoYWdDZlFWSUQxakFPYTZHZ0hFZVlYQ0VPNkpq?oc=5"
+     },
+     {
+      "t": "Dianthus Therapeutics Shares Rise 21% as Phase 2 Claseprubart Trial Meets Key Endpoints",
+      "src": "Yahoo Finance",
+      "d": "12-09 23:33",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOW9YYzFUT1ppVmRtWmxVdG1MRzRPWnNtRDF1NEpMTDhYa2VLVTlBY0VTa0EzbWNvWDhxWDVVVHMxakhPd19VYVNfWjVkRnE4SlhGalRYVGNjNlJlYVlwbF9EWDNyZ3hLUnNFV3JXbW1OaXpWdHp5ZXR2ZkJfV0lPSmM3bjlpUDhEOFRhbmZicXFlLTYtbmhLajBXbDNydw?oc=5"
+     },
+     {
+      "t": "Dianthus Therapeutics—MMN Data Sets Up (Another?) Battle Royale With argenx",
+      "src": "Seeking Alpha",
+      "d": "12-10 05:21",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTFZrOVZUTFVrZUdPenQ5ZVVQY29YTHJIT0VMc1gzTHlwaU04VlNEMzd1UGw4U3h3ZkFsbVVlc2NSdWtlRjBLTXQ3R0ktWlh3NmZ2UlQzOFR6eHY2M3hab2ZjOUpmdkRVZEtPaU1aNUlOcGhub0xEVXZGNmprVldJUWJ5bFFtRG9FeHdhZjVUQ2Jkd01EY0lTNWNlRm93QlVBd1VnRUtCZy1fSnFWN3I4Y19JOA?oc=5"
+     },
+     {
+      "t": "Jefferies raises Dianthus Therapeutics stock price target to $146 on MMN trial data",
+      "src": "Investing.com",
+      "d": "12-10 04:55",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLXd1Q1ZqR2xEbkhjUDNzUnNOcGJxU0pQdEpMN2NHVzZDUlZpU0JWakxPNjA2U1lGZjRrbUhKckNQNm5IN3lwczhBN3h3UlJCZU9LMW1CamIzM01oOE5YdmU1eWJaeEZZQnI1ZTM5UnA1cVoyVnBVUVVTMEgtcUJ2aXJzYmVnUDdTQS1mUmR2TUtWVU9heXdFdEtzb0dSZFhoa3dLeHdIXzV5bVEydldsUGFucllkdW1CeWUyRkc3a0hYdWpNMzNRMjBOZ1JtcGU2RGlYLWVFU1l0Zw?oc=5"
+     }
+    ]
+   },
+   {
+    "t": "PCT",
+    "name": "PureCycle Technologies Inc.",
+    "px": 2.23,
+    "chg": 17.99,
+    "mcap_musd": 448,
+    "dvol_musd": 11.0,
+    "sec": "Industrials",
+    "ind": "Major Chemicals",
+    "news": [
+     {
+      "t": "PureCycle Technologies, Inc. Common Stock (PCT) Stock Price and Data",
+      "src": "Business Insider",
+      "d": "12-08 20:16",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPSjA2RGJKZkJuU1I2WC12bjRsejQtVlREaUNfbWN2aEtybTEwc0ZPOUxJbFB2cjBRY3V4YXJTRWRuR01zblhGT21lZWJEQ1A5NW02VWJJb3E5NmctVHcwV2RSQ2lkTUU?oc=5"
+     },
+     {
+      "t": "Precinct Properties Acquires 430,000 Stapled Shares",
+      "src": "The Globe and Mail",
+      "d": "12-10 04:51",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZWJ1dUY2d0dudENDaFg1ZUh2N0dfT3dmVDZQbXJheW1RT3B1bGxxdDU0Tk1KYTVpTzNodk1lcHY5RGxnWUZaaEcxMzdrOEh5Z0FOelJjVG5VaEFoTVZUX1Zva1RwMWFYSHdGM3FRVjZ2Nk1QN09rQ3NiV2lISDVxSzJWaUhGOGd2MnYxclA1NlNldVJ0UWcwbFhKZEtMVW5ZandtUjJhSTBKTUNrQ2F6d1B6NWZUX0diVGYzTDBLUGpyZHoxUE56Z3JPZXQ?oc=5"
+     },
+     {
+      "t": "PCT Dec 2026 6.000 call (PCT261211C00006000) Stock Price, News, Quote & History",
+      "src": "Yahoo! Finance Canada",
+      "d": "12-09 13:00",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XdlVWX0Viai1LTjBvOHcwTXZGZldycGlJMHYwenF1dFV3dkV1ZTBySUtyMlRyMkduTXprZFFuQnpjZ0wxdDRmZWstZnAweGprczBQRTRwaW1JYkdjWnJaYlFuOWQ?oc=5"
+     },
+     {
+      "t": "S. Korea's population projected to plunge 29 pct to 36.91 mln by 2075: data",
+      "src": "Yonhap News Agency",
+      "d": "12-10 12:00",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VVld1dXVRcG5CV1V0QXF2alZ5V0l2R1J1YjktbkNjcFRvODh1VnhSOUI3QWY2OUZOU2dkazZpa2J1SlRINTNqNjQ3bWdHc2RsazJTUmFNb1lXQQ?oc=5"
+     },
+     {
+      "t": "The #5 Plastic Laundromat Gets Its Insiders Back at $1.70",
+      "src": "Quantisnow",
+      "d": "12-10 07:14",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZks4Uk5CT3JBd3piajhSNzBUWlFmN1lLcnExeXpCVFhvX1ZMQmI5VGxsd0J3eWZEaXVTTDRpNWhqRWVMa1pxbDdyajVGcDFuUnIzUkpwakNkNVF5QlpiblQzRG5mYWpnV3JCbGRMMmJ6VzlZVWIxOE5RWnNuMGFxdUU2dmQzQmlXaXctTTZTRTZ5SU14Ukw0NlVjSjU5bE0xY3Y0ZzYxdjdaQ1ZmLURLag?oc=5"
+     },
+     {
+      "t": "PCT LTD (PCTL) Stock Price and Data",
+      "src": "Business Insider",
+      "d": "12-08 21:09",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BeUU0RWNOa3RObktvamN5RWNDRHFrTnF5VmJEMGxqNFU2TE83Z181ektVTVdYcmJMWTBqMndncllyTmhoX1FMTk9CVElYTVNESmh4Q0J6bkRPdV83ZXk1UU9HT1B5MHhD?oc=5"
+     }
+    ]
+   },
+   {
+    "t": "NAVN",
+    "name": "Navan Inc.",
+    "px": 33.84,
+    "chg": 17.7,
+    "mcap_musd": 8812,
+    "dvol_musd": 421.9,
+    "sec": "Technology",
+    "ind": "Computer Software: Prepackag",
+    "news": [
+     {
+      "t": "Why Navan Stock Surged Today",
+      "src": "Yahoo Finance",
+      "d": "12-10 11:53",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRm85cTVINU91czdsSWV1Y3VHSTFVNUpWVFBibDgybzR5el9VcDFQSHZlLVFaeDE5U3F6SFpHNExUMnN2YUhuY2VZM1Y5RUR5aEMxZ291T2NMWk9zbWo4MTdfMEROVTVxTUpYakxlM3VTaElpNGRnQ25yYklEc2Jva3RqempJelpvRlRWcWNyazV2Zk55SVpuZA?oc=5"
+     },
+     {
+      "t": "symbol__ Stock Quote Price and Forecast",
+      "src": "CNN",
+      "d": "12-09 10:53",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hU1BkQWh1Uko4SjFCNGhkSV9jdzlKUmYzRXA0TUt2RDUyXzZIZ0hPOUM5c1luMUhMOExwX0RqQ2d5UWlIZWlQRFo0QWpqc2xv?oc=5"
+     },
+     {
+      "t": "Why Navan Stock Surged Today",
+      "src": "The Motley Fool",
+      "d": "12-10 11:33",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFRnRXb0k3MzZJNjVUVXlheTdEbzFYaUdGWGh1andTaDJzeEhoUVhOLXY5MjRrakQ1T2lWZWRCclNPck9kamxQSlEzRXY2WV9MMjA4bThWOHNEQlB3b3AzN3VNYkxIUjdxeDR6TW1MRHMtQTkzcEltcnZVdw?oc=5"
+     },
+     {
+      "t": "Why Navan Stock Surged Today",
+      "src": "The Globe and Mail",
+      "d": "12-10 12:08",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaEFYaXpkT2tFYXcxRE5ycjRrSV9hcERvRjRKN0ZzbklGS0lzTnRMYlREVms3ZV9YbU11ZVBZQ3lrWXpJUF9yUEQyWnU3VnBlN1RMeURWVnM0anNlNzI1YUxiZmR2OHk5S09MU3cta05YQ2I5OUd4bU1aRVQ1X2o2R1RXWDZYM1hqcUNTWmVYU2hHVVc1WEtOMTRIYXJ1TXVzSzZHRDFuZ3N5bW8?oc=5"
+     },
+     {
+      "t": "These Vertical Software Stocks Could Be AI’s Next Winners, Morgan Stanley Says",
+      "src": "Barron's",
+      "d": "12-09 21:59",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcGtManhfdklqY0dNcnlUUWM1TWt3MUhGSDZydEZ1Ull0Sl9KWDk5bHNlN3VaaXhLOFROUElaVFNidzY5TE56T2U5UVl0T2pZSF9KNG9IdEFOekRkWTJnbzRXUHo0T1BKOWVlS0dYYndQb2JxNTlMVHBWSC0wVUJhbEVidU12UV9rSEFkeENMdFQ4ejhiRzVDZHYwa0M?oc=5"
+     },
+     {
+      "t": "Navan Stock Hits 52-Week High - Here's Why - Navan (NASDAQ:NAVN)",
+      "src": "Benzinga",
+      "d": "12-09 20:55",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVUF2QUdMV2J6amM2WXlaNjc2TU5rbzJPNkI4cklvdkdYUDVrd0pYR0l6RWJzam45LTN0VG0zOUgtOWVYZkl2clhZanMxTWdFOGRabUhNRnBwaDhMa3lBZXVEbUtwQVZZbENyT2JiajRhcmZyNWRXc2xKeEViRHVGVnZWdl9XblR1ZWhLMjh6Y3ZiVDZDQkdLNG5jaTF0WEQ3T0FWWkNiWGZxN1ZpOV9oMVhfc2E4NXctVm5ZMjB2dklwVjRIYkE?oc=5"
+     }
+    ]
+   },
+   {
+    "t": "MARA",
+    "name": "MARA Holdings Inc.",
+    "px": 5.52,
+    "chg": 16.46,
+    "mcap_musd": 2138,
+    "dvol_musd": 332.0,
+    "sec": "Finance",
+    "ind": "Finance: Consumer Services",
+    "news": [
+     {
+      "t": "Marathon Patent Group, Inc. (MARA) stock price, news, quote and history",
+      "src": "Yahoo Finance UK",
+      "d": "12-09 21:03",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMa0IwbGprcFZJREFTN0hGZjFwcC04UjJzRlotUzFZMmN6T2lVc1JCTXRKNHZUQnZFeUY0Y0NZM0hxVjVTbVNEWjlYQ0s3U3E1b3c?oc=5"
+     },
+     {
+      "t": "MARA Holdings Stock Jumps as Bitcoin, Ethereum Rally",
+      "src": "Benzinga",
+      "d": "12-10 01:53",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaFBRLXc1dm4yQjVMTXY1dkl1RndkWHE0UmhiMFh2NWI0YzU4Z1A1RUkzRlZEV3QxNUF6UFRKZ2t0SFpDQ3RjT0hpbi1jTXhtQjdHbzZJOXEzQ21JMTF3OE1aUS0tU041QTRYZEJScWUyT2VCakFzU2thNEt0OFNOSTk0ZEtlUDQzUFZJMGx6U3RLVnB4UHRmb0hUVG85Nm9zYzZYcFloUzAyanZIc05NbmJ3?oc=5"
+     },
+     {
+      "t": "MARA Holdings, Inc. (MARA) stock price, news, quote and history",
+      "src": "Yahoo Finance Singapore",
+      "d": "12-09 19:15",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ualA1TkRLUXl1Vl90WUFrOUNCN3ctZUtjT0ZUNnBTWThZeTBEaXdUaGV3TVFpZWFNVWpFM3lJd1V4V1VENEc2R2Z3WVZIdzVUcEE?oc=5"
+     },
+     {
+      "t": "MARA Holdings advances 17% alongside gains in crypto-linked stocks (MARA:NASDAQ)",
+      "src": "Seeking Alpha",
+      "d": "12-10 00:22",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUmZ3UHpPeWZxQmdrNC11MXFXVnBwT3NrbkJNVW9FWW11ck9NeG5LSUxKbm5IZmNvVmV5dnQtNjRwUXRnNEJrMm1mbHBsUWlYME9MUkp3ZEV1SDBIWHlFRVFZZU42LTZvSVhHd09PYlRCZ1JKS3FtSVMzVS1YSGpUczJlTHlidmhRbTNiV080SHRwc0ZYUEt1X3EzX2hpUW9YQ2FOeHVRNDRqYTVqOHhOeQ?oc=5"
+     },
+     {
+      "t": "Why is MARA Holdings stock surging today?",
+      "src": "Investing.com",
+      "d": "12-10 00:19",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS0FzUEY3d2FLekpqOGVRTlNYZVh4VFdYTXpvbWFSOUw3aE1vSVBaQnJseGY1aTdPLU83bHN6Nll6WjNfVnBINWUzT2V2dkw1Y0wxbURzWHNNZWcxX3JBRkg1enJzV1FIOHFMU09nNExod0ZRajYwdWJ3cFpBSVBiWTlRV0VDS1JOUGdGOE9fdG5sN0ozbVc0RHNiOEg4Z3RVR05HZg?oc=5"
+     },
+     {
+      "t": "MARA Stock Price Prediction 2026, 2027, 2030 – 2040: Is MARA Holdings the Best Bitcoin Stock To Buy?",
+      "src": "Coinpedia",
+      "d": "12-08 01:30",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ2U1ekd0alRuVm9vTEt4UVk1MzR1TjJEU0dYMFJ2WkZUcVNrdWpLZ2VxQloxLVpWejdXbUNlZmh6OHIwd3pPZ3p2Z2tLbmt6V3VuV0JXbi11WENfaEhRNXFoVzBhNzliYkw2VDlORDZoVGt3b2RtQjhhZGNvamxSMHFnR09yY3pzRW9IdVpQMFLSAZYBQVVfeXFMUDVFQ0ZleTVNVFVWa2I2VWVrR0YxTWY0LWxjWG5Cd29YV2hpSW1PNFlNV3lxbzdWZ2ljVThmUDI0Tld3dlFTNFBSdE80ajlSbDJCMFI5TXFkZWo4VVc5UHRLUWEzZWVscVlZZEI3MEdRalozWGkyS3p1b3Vvay1xMlJTV2N6SU8xaFdoZV9TMGZnZER6TFpR?oc=5"
+     }
+    ]
+   }
+  ]
+ },
+ "log": {}
+}
