@@ -78,7 +78,14 @@ def dart_by_code(bgn):
 
 def kr():
     import FinanceDataReader as fdr
-    df = fdr.StockListing("KRX")
+    df = None
+    for _ in range(3):
+        try:
+            df = fdr.StockListing("KRX"); break
+        except Exception as e:
+            LOG["krx_err"] = f"{type(e).__name__}: {e}"[:120]; time.sleep(20)
+    if df is None:
+        return kr_fallback()
     try:
         d = fdr.DataReader("005930", (datetime.now(KST) - timedelta(days=10)).strftime("%Y-%m-%d")).index[-1].strftime("%Y-%m-%d")
     except Exception:
@@ -95,6 +102,23 @@ def kr():
                      "dart": dm.get(r["Code"], [])[:6], "news": news(f'"{r["Name"]}"', "ko")})
         time.sleep(0.6)
     return {"d": d, "rows": rows}
+
+
+def kr_fallback():
+    """KRX 목록을 못 받을 때: 스크리너의 국내 종목(output/universe_kr.json, 시총 상위 약 1,300개)으로"""
+    u = json.load(open(os.path.join(OUT, "universe_kr.json"), encoding="utf-8"))
+    R = [r for r in u["rows"] if not r.get("is_etf") and str(r.get("ticker", "")).endswith("0") and "스팩" not in (r.get("name") or "")
+         and (r.get("value") or 0) >= 30 and (r.get("chg1d") or 0) > 0]
+    R.sort(key=lambda r: -r["chg1d"])
+    d = u.get("date", "")
+    dm = dart_by_code(d.replace("-", "") if d else (datetime.now(KST) - timedelta(days=3)).strftime("%Y%m%d"))
+    rows = []
+    for r in R[:N]:
+        rows.append({"code": r["ticker"], "name": r["name"], "mkt": "", "px": r.get("price"), "chg": round(r["chg1d"], 2),
+                     "amt_eok": round(r.get("value") or 0), "mcap_eok": round(r.get("mcap") or 0), "sec": r.get("sector", ""),
+                     "dart": dm.get(r["ticker"], [])[:6], "news": news(f'"{r["name"]}"', "ko")})
+        time.sleep(0.6)
+    return {"d": d, "rows": rows, "src": "스크리너 국내 종목(시총 상위 약 1,300개) — KRX 전 종목 목록을 받지 못해 대신 사용"}
 
 
 def us():
