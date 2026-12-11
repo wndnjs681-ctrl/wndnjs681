@@ -140,8 +140,9 @@ def build(rp):
         rep += [f"- {l}" for l in L]; tg += L
     open("report.md", "w", encoding="utf-8").write("\n".join(rep))
     open("tg.txt", "w", encoding="utf-8").write("\n".join(tg))
+    doc["tg"] = "\n".join(tg)
     json.dump(doc, open("doc.json", "w", encoding="utf-8"), ensure_ascii=False)
-    tgs = send("\n".join(tg))
+    tgs = send(doc["tg"]) if "--send" in sys.argv else "텔레그램: 대시보드 문서의 tg 칸에 저장 → 전달 작업(평일 07:58)이 보냄"
     print("\n".join(rep))
     print("\n---\n" + tgs + "\n대시보드 문서: doc.json (" + os.path.abspath("doc.json") + ")")
 
@@ -165,6 +166,16 @@ if __name__ == "__main__":
         prep()
     elif len(sys.argv) >= 3 and sys.argv[1] == "build":
         build(sys.argv[2])
+    elif len(sys.argv) >= 3 and sys.argv[1] == "relay":
+        # 대시보드 DB 에서 받은 오늘 문서(JSON)의 tg 칸을 텔레그램으로 보낸다. 내용은 출력하지 않는다.
+        import datetime
+        d = json.load(open(sys.argv[2], encoding="utf-8"))
+        d = d.get("data", d) if isinstance(d.get("data"), dict) else d
+        today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).strftime("%Y-%m-%d")
+        if d.get("day") != today or not d.get("tg"):
+            print(f"전달 안 함: 오늘({today}) 보고가 아직 없음(day={d.get('day')}, tg={'있음' if d.get('tg') else '없음'})")
+        else:
+            print(send(d["tg"]))
     elif len(sys.argv) >= 2 and sys.argv[1] == "send":
         print(send(open("tg.txt", encoding="utf-8").read()))
     else:
