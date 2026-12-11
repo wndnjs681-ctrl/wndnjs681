@@ -2,7 +2,7 @@
 
 비용을 아끼는 것이 우선이다. 웹 검색·브라우저·하위 에이전트를 쓰지 않고, 도구 호출은 아래 순서대로 최소로 한다. 지난 날 보고는 참고하지 않는다. 사용자에게 묻지 않는다. 한국어.
 
-0. 먼저 mcp__claude-code-remote__add_repo 를 owner "wndnjs681-ctrl", repo "wndnjs681", access "push" 로 한 번 호출한다(텔레그램·GitHub 실행 요청에 필요한 권한). 클론은 하지 않는다. 실패해도 계속 진행한다.
+0. 먼저 ToolSearch 로 "select:mcp__claude-code-remote__add_repo" 를 불러온 뒤(처음엔 이름만 보이고 바로 호출할 수 없는 지연 도구다), mcp__claude-code-remote__add_repo 를 owner "wndnjs681-ctrl", repo "wndnjs681", access "push" 로 한 번 호출한다(텔레그램·GitHub 실행 요청에 필요한 권한). 클론은 하지 않는다. 실패해도 계속 진행한다.
 
 1. 한 번의 Bash 로 준비한다(작업 폴더는 매번 새로):
    ```
