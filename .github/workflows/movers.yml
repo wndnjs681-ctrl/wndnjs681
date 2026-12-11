@@ -5,7 +5,10 @@ name: movers
 on:
   schedule:
     - cron: "10 22 * * 0-4"
-    - cron: "40 22 * * 0-4"   # 예비(위 실행이 밀리거나 빠졌을 때)
+    - cron: "40 22 * * 0-4"   # 예비 — GitHub 예약 실행은 몇 시간씩 밀리거나 빠지기도 해서 여러 번 둠(오늘 자료가 있으면 건너뜀)
+    - cron: "5 23 * * 0-4"
+    - cron: "35 23 * * 0-4"
+    - cron: "10 0 * * 1-5"
   workflow_dispatch:
 
 permissions:
@@ -26,14 +29,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install --quiet requests finance-datareader
+      - run: pip install --quiet requests finance-datareader yfinance
       - name: Movers
         env:
           PYTHONUNBUFFERED: "1"
           DART_API_KEY: ${{ secrets.DART_API_KEY }}
         run: |
           # 예비 실행: 오늘 이미 만들어졌으면 건너뜀
-          if [ "${{ github.event.schedule }}" = "40 22 * * 0-4" ] && [ -f output/movers.json ] && grep -q "\"asof\": \"$(TZ=Asia/Seoul date +%Y-%m-%d)" output/movers.json; then echo skip; exit 0; fi
+          if [ -n "${{ github.event.schedule }}" ] && [ "${{ github.event.schedule }}" != "10 22 * * 0-4" ] && [ -f output/movers.json ] && grep -q "\"asof\": \"$(TZ=Asia/Seoul date +%Y-%m-%d)" output/movers.json; then echo skip; exit 0; fi
           python movers.py
       - name: Commit
         run: |

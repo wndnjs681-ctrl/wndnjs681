@@ -123,7 +123,20 @@ def kr_fallback():
 
 def us():
     mi = json.load(open(os.path.join(OUT, "market_index.json"), encoding="utf-8"))
-    u = mi["ussc"]; ix = {c: i for i, c in enumerate(u["cols"])}
+    u = mi["ussc"]
+    # 직전 미국 거래일(한국 아침 기준 어제, 주말 건너뜀)보다 오래된 자료면 us-extra 가 밀린 것 → 직접 새로 받음
+    exp = datetime.now(KST).date() - timedelta(days=1)
+    while exp.weekday() >= 5:
+        exp -= timedelta(days=1)
+    if (u.get("close_d") or "") < exp.isoformat():
+        try:
+            import us_extra
+            v = us_extra.us_all()
+            if v and v.get("rows"):
+                u = v; LOG["us_refetch"] = v.get("close_d")
+        except Exception as e:
+            LOG["us_refetch_err"] = f"{type(e).__name__}: {e}"[:120]
+    ix = {c: i for i, c in enumerate(u["cols"])}
     g = lambda r, c: r[ix[c]]
     R = [r for r in u["rows"] if (g(r, "chg") or 0) > 0 and (g(r, "mc") or 0) >= 3e8 and (g(r, "px") or 0) >= 2
          and (g(r, "px") or 0) * (g(r, "vol") or 0) >= 1e7 and not g(r, "spac")]
