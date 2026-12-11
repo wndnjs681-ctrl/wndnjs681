@@ -141,16 +141,23 @@ def build(rp):
     open("report.md", "w", encoding="utf-8").write("\n".join(rep))
     open("tg.txt", "w", encoding="utf-8").write("\n".join(tg))
     json.dump(doc, open("doc.json", "w", encoding="utf-8"), ensure_ascii=False)
+    tgs = send("\n".join(tg))
+    print("\n".join(rep))
+    print("\n---\n" + tgs + "\n대시보드 문서: doc.json (" + os.path.abspath("doc.json") + ")")
+
+
+def send(text):
+    if os.environ.get("MOVERS_DRY"):
+        return "텔레그램 전송 생략(MOVERS_DRY 점검 모드)"
     # 텔레그램 전송 요청(GitHub Actions tg-send 워크플로 — 토큰은 저장소 Secrets 에만 있음)
     try:
-        body = json.dumps({"ref": "main", "inputs": {"text": "\n".join(tg)}}, ensure_ascii=False)
+        body = json.dumps({"ref": "main", "inputs": {"text": text}}, ensure_ascii=False)
         p = subprocess.run(["gh", "api", "-X", "POST", "repos/wndnjs681-ctrl/wndnjs681/actions/workflows/tg-send.yml/dispatches", "--input", "-"],
                            input=body, text=True, capture_output=True, timeout=60)
         tgs = "텔레그램 전송 요청함" if p.returncode == 0 else f"텔레그램 전송 요청 실패({(p.stderr or p.stdout).strip()[:120]})"
     except Exception as e:
         tgs = f"텔레그램 전송 요청 실패({type(e).__name__})"
-    print("\n".join(rep))
-    print("\n---\n" + tgs + "\n대시보드 문서: doc.json (" + os.path.abspath("doc.json") + ")")
+    return tgs
 
 
 if __name__ == "__main__":
@@ -158,5 +165,7 @@ if __name__ == "__main__":
         prep()
     elif len(sys.argv) >= 3 and sys.argv[1] == "build":
         build(sys.argv[2])
+    elif len(sys.argv) >= 2 and sys.argv[1] == "send":
+        print(send(open("tg.txt", encoding="utf-8").read()))
     else:
         print(__doc__)

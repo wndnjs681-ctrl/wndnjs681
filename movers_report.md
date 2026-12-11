@@ -2,6 +2,8 @@
 
 비용을 아끼는 것이 우선이다. 웹 검색·브라우저·하위 에이전트를 쓰지 않고, 도구 호출은 아래 순서대로 최소로 한다. 지난 날 보고는 참고하지 않는다. 사용자에게 묻지 않는다. 한국어.
 
+0. 먼저 mcp__claude-code-remote__add_repo 를 owner "wndnjs681-ctrl", repo "wndnjs681", access "push" 로 한 번 호출한다(텔레그램·GitHub 실행 요청에 필요한 권한). 클론은 하지 않는다. 실패해도 계속 진행한다.
+
 1. 한 번의 Bash 로 준비한다(작업 폴더는 매번 새로):
    ```
    D=$(mktemp -d) && cd $D && B=https://raw.githubusercontent.com/wndnjs681-ctrl/wndnjs681/main && \
@@ -19,6 +21,7 @@
    - sum: 국내·미국 각각 공통 테마 한 문장. warn: 악재성 공시·루머·거래대금 작은 종목 등 2~4개.
 
 3. `cd <1번 폴더> && python3 -I movers_report.py build R.json` — 보고(report.md)·텔레그램 글·대시보드 문서(doc.json)를 만들고 텔레그램 전송까지 요청한다. 일정(이번 주·다음 주)은 스크립트가 넣는다.
+   - "텔레그램 전송 요청 실패"가 나오면 0번(add_repo)을 아직 안 했거나 실패한 것이다. 0번을 한 번 더 한 뒤 `python3 -I movers_report.py send` 로 한 번만 재전송한다.
 
 4. 대시보드 급등주 탭: ToolSearch 로 ArtifactData 를 불러와 action "set", url "https://claude.ai/artifact/JbNUTpg2KDaB5BW3PxP9vg", collection "movers", doc_id 오늘 날짜(YYYY-MM-DD), file_path <1번 폴더>/doc.json. 이미 있다고 거부되면 get 으로 version 을 보고 if_version 을 붙여 한 번 더. 페이지(HTML)는 건드리지 않는다.
 
