@@ -145,15 +145,43 @@ def us():
     for r in R[:N]:
         nm = re.sub(r"\s+(Inc\.?|Corp\.?|Corporation|Holdings?|Ltd\.?|plc|Co\.?|Company|Group|Class [A-C].*|Common Stock.*|Ordinary Shares.*|American Depositary.*)$", "",
                     g(r, "n") or "", flags=re.I).split(",")[0].strip()
-        rows.append({"t": g(r, "t"), "name": g(r, "n"), "px": g(r, "px"), "chg": round(g(r, "chg"), 2), "mcap_musd": round((g(r, "mc") or 0) / 1e6),
+        sh = nm
+        for x, y in (("Pharmaceuticals", "Pharma"), ("Technologies", "Tech"), ("Technology", "Tech"), ("International", "Intl"),
+                     ("Therapeutics", "Tx"), ("Biosciences", "Bio"), ("Communications", "Comm"), ("Semiconductor", "Semi"),
+                     ("Financial", "Fin."), ("Corporation", ""), ("Incorporated", "")):
+            if len(sh) > 18:
+                sh = re.sub(r"\b" + x + r"\b", y, sh).strip()
+        rows.append({"t": g(r, "t"), "name": g(r, "n"), "short": re.sub(r"\s{2,}", " ", sh).strip(" ,.") or g(r, "t"), "px": g(r, "px"), "chg": round(g(r, "chg"), 2), "mcap_musd": round((g(r, "mc") or 0) / 1e6),
                      "dvol_musd": round((g(r, "px") or 0) * (g(r, "vol") or 0) / 1e6, 1), "sec": g(r, "sec"), "ind": g(r, "ind"),
                      "news": news(f'"{g(r, "t")}" OR "{nm}" stock', "en")})
         time.sleep(0.6)
     return {"d": u.get("close_d", ""), "rows": rows}
 
 
+def sched():
+    """스크리너 일정 탭(market_index.json cal.ev)에서 이번 주·다음 주(월~일) 중요도 2 이상"""
+    ev = json.load(open(os.path.join(OUT, "market_index.json"), encoding="utf-8"))["cal"]["ev"]
+    t = datetime.now(KST).date()
+    if t.weekday() >= 5:                       # 주말에 돌면 다음 주부터
+        t += timedelta(days=7 - t.weekday())
+    w1 = t - timedelta(days=t.weekday())
+    out = []
+    for i in range(2):
+        a, b = w1 + timedelta(days=7 * i), w1 + timedelta(days=7 * i + 6)
+        E = [{"d": e["d"], "kst": e.get("kst", ""), "mk": e.get("mk", ""), "cat": e.get("cat", ""), "n": e.get("n", ""),
+              "imp": e.get("imp", 1), "x": (e.get("x") or "")[:90], "past": e["d"] < datetime.now(KST).date().isoformat()}
+             for e in ev if a.isoformat() <= e["d"] <= b.isoformat() and (e.get("imp") or 1) >= 2]
+        E.sort(key=lambda e: (e["d"], e["kst"], -e["imp"]))
+        out.append({"from": a.isoformat(), "to": b.isoformat(), "ev": E})
+    return {"asof": ev and json.load(open(os.path.join(OUT, "market_index.json"), encoding="utf-8"))["cal"].get("asof", ""), "weeks": out}
+
+
 def main():
     res = {"asof": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "kr": {}, "us": {}}
+    try:
+        res["sched"] = sched()
+    except Exception as e:
+        res["sched"] = {"err": f"{type(e).__name__}: {e}"}
     for k, fn in (("kr", kr), ("us", us)):
         try:
             res[k] = fn()
