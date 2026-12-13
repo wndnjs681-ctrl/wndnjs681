@@ -171,9 +171,54 @@ def msci_fif(ffr, fol):
     return round(ff, 3)
 
 
+UFB = False                                               # KRX 목록 대신 참조 파일을 썼는지
+
+
+def universe_fallback():
+    """KRX 전 종목 목록을 못 받을 때: 스크리너가 매일 남기는 시총·종가 참조(output/kr_mcap_ref.json, 우선주 포함)로.
+    이름은 스크리너 국내 종목 → 직전 MSCI 자료 순으로 채운다."""
+    ref = json.load(open(os.path.join(OUT, "kr_mcap_ref.json")))["m"]
+    names, mkts = {}, {}
+    try:
+        mi = json.load(open(os.path.join(OUT, "market_index.json")))
+        for o in (mi.get("msci") or {}).get("co", []):
+            for x in o.get("s", []):
+                names[x["c"]] = x["n"]; mkts[x["c"]] = o.get("mkt", "")
+    except Exception:
+        pass
+    try:
+        for r in json.load(open(os.path.join(OUT, "universe_kr.json"), encoding="utf-8"))["rows"]:
+            names[str(r["ticker"])] = r.get("name") or names.get(str(r["ticker"]))
+    except Exception:
+        pass
+    rows = [{"code": c, "name": names.get(c) or names.get(c[:5] + "0", c) + ("우" if c[-1] != "0" and c not in names else ""),
+             "mkt": mkts.get(c) or mkts.get(c[:5] + "0", ""), "mcap": (v[0] or 0) * 1e8, "close": v[1] or 0}
+            for c, v in ref.items() if v and v[0]]
+    u = pd.DataFrame(rows)
+    u["shares"] = u["mcap"] / u["close"].where(u["close"] > 0)
+    print(f"KRX 목록 실패 → 참조 파일로 대체: {len(u)}종목", flush=True)
+    return u
+
+
 def universe():
     import FinanceDataReader as fdr
-    df = fdr.StockListing("KRX")
+    df = None
+    for i in range(3):
+        try:
+            df = fdr.StockListing("KRX")
+            if df is not None and len(df) > 500:
+                break
+        except Exception as e:
+            print(f"KRX 목록 실패({i + 1}/3): {type(e).__name__}", flush=True)
+        time.sleep(10)
+    if df is None or len(df) <= 500:
+        global UFB
+        UFB = True
+        u = universe_fallback()
+        u = u[u["mcap"] > 0]
+        commons = set(u["code"][u["code"].str[-1] == "0"])
+        u["co"] = u["code"].map(lambda c: c if c[-1] == "0" else (c[:5] + "0" if c[:5] + "0" in commons else c))
+        return u
     cols = {c.lower(): c for c in df.columns}
     g = lambda *n: next((df[cols[x.lower()]] for x in n if x.lower() in cols), None)
     u = pd.DataFrame({"code": g("Code", "Symbol").astype(str).str.zfill(6), "name": g("Name").astype(str)})
@@ -295,7 +340,7 @@ def main():
             hist.append([d_, e[N - 1]])
     mi["msci"] = {"asof": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "etf": ETF, "ncnt": ncnt, "nconf": len(conf),
                   "known": KNOWN, "N": N, "npref": npref, "cut": cut, "co": out, "hist": hist,
-                  "src": "시총·주식 수 KRX(FinanceDataReader) · 유동비율 네이버 기업정보(위즈리포트) · 외국인 보유/한도 한국투자증권 API · 구성 종목 KODEX MSCI Korea TR(상위 30 확인)"}
+                  "src": ("시총·주식 수 스크리너 참조 파일(KRX 목록 실패로 대체)" if UFB else "시총·주식 수 KRX(FinanceDataReader)") + " · 유동비율 네이버 기업정보(위즈리포트) · 외국인 보유/한도 한국투자증권 API · 구성 종목 KODEX MSCI Korea TR(상위 30 확인)"}
     json.dump(mi, open(p, "w"), ensure_ascii=False, separators=(",", ":"))
     print(f"→ msci 구간 종목 수 N={N} · 잠정 컷오프 {(cut or 0) / 1e4:.1f}조 · {len(out)}개 회사 · 확인 구성 {sum(o['conf'] for o in out)} · 크기 {len(json.dumps(mi['msci'])) // 1024}KB", flush=True)
 

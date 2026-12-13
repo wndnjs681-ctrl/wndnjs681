@@ -1,9 +1,7 @@
 name: msci-kr
 
-# MSCI 코리아 편입·편출 예측 자료 — 국내 장 마감 뒤(한국 16:40) 평일 + 수동
+# MSCI 코리아 편입·편출 예측 자료 — 평소엔 screener-full 의 국내 수집 때 함께 돈다. 이 워크플로는 수동 실행용.
 on:
-  schedule:
-    - cron: "40 7 * * 1-5"
   workflow_dispatch:
 
 permissions:
