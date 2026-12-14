@@ -76,6 +76,11 @@ def dart_by_code(bgn):
     return m
 
 
+def kr_chg(c):
+    """국내 가격제한폭은 ±30%(기준가 대비). 스크리너 시세의 전일 종가가 공식 기준가와 조금 달라 30%를 넘게 계산되는 경우가 있어 30%로 맞춘다."""
+    return round(max(-30.0, min(30.0, c)), 2)
+
+
 def kr():
     try:
         return kr_krx()
@@ -108,7 +113,7 @@ def kr_krx():
     dm = dart_by_code(d.replace("-", "") if d else (datetime.now(KST) - timedelta(days=3)).strftime("%Y%m%d"))
     rows = []
     for _, r in df.iterrows():
-        rows.append({"code": r["Code"], "name": r["Name"], "mkt": r["Market"], "px": float(r["Close"]), "chg": round(float(r["ChagesRatio"]), 2),
+        rows.append({"code": r["Code"], "name": r["Name"], "mkt": r["Market"], "px": float(r["Close"]), "chg": kr_chg(float(r["ChagesRatio"])), "up": float(r["ChagesRatio"]) >= 29.5,
                      "amt_eok": round(float(r["Amount"]) / 1e8), "mcap_eok": round(float(r["Marcap"]) / 1e8),
                      "dart": dm.get(r["Code"], [])[:6], "news": news(f'"{r["Name"]}"', "ko")})
         time.sleep(0.6)
@@ -125,7 +130,7 @@ def kr_fallback():
     dm = dart_by_code(d.replace("-", "") if d else (datetime.now(KST) - timedelta(days=3)).strftime("%Y%m%d"))
     rows = []
     for r in R[:N]:
-        rows.append({"code": r["ticker"], "name": r["name"], "mkt": "", "px": r.get("price"), "chg": round(r["chg1d"], 2),
+        rows.append({"code": r["ticker"], "name": r["name"], "mkt": "", "px": r.get("price"), "chg": kr_chg(r["chg1d"]), "up": r["chg1d"] >= 29.5,
                      "amt_eok": round(r.get("value") or 0), "mcap_eok": round(r.get("mcap") or 0), "sec": r.get("sector", ""),
                      "dart": dm.get(r["ticker"], [])[:6], "news": news(f'"{r["name"]}"', "ko")})
         time.sleep(0.6)

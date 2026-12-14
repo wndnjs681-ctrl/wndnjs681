@@ -91,7 +91,7 @@ def prep():
             key = r.get("code") or r.get("t")
             nm = r.get("name") if k == "kr" else f"{r.get('short')} ({r.get('name')})"
             amt = f"{r.get('amt_eok')}억" if k == "kr" else f"${r.get('dvol_musd')}M"
-            P.append(f"[{key}] {i}. {nm} {r['chg']:+.1f}% 거래대금 {amt} {r.get('sec') or r.get('ind') or ''}")
+            P.append(f"[{key}] {i}. {nm} {r['chg']:+.1f}%{'(상한가)' if r.get('up') else ''} 거래대금 {amt} {r.get('sec') or r.get('ind') or ''}")
             for d in (r.get("dart") or [])[:4]:
                 P.append(f"   공시 {d.get('d')} {d.get('t')}")
             for n in (r.get("news") or [])[:5]:
@@ -131,11 +131,12 @@ def build(rp):
             why = (x.get("why") or "뚜렷한 재료 기사 없음(수급·테마 추정)").strip()
             amt = f"{r.get('amt_eok'):,}억" if k == "kr" else f"${r.get('dvol_musd')}M"
             fl = f" ⚠{x['flag']}" if x.get("flag") else ""
-            rep.append(f"| {i} | {nm} | {r['chg']:+.1f}% | {amt} | {why}{fl} |")
-            tg.append(f"{i}. {nm} {r['chg']:+.1f}% — {why}{fl}")
+            pc = f"{r['chg']:+.1f}%" + ("(상한가)" if r.get("up") else "")
+            rep.append(f"| {i} | {nm} | {pc} | {amt} | {why}{fl} |")
+            tg.append(f"{i}. {nm} {pc} — {why}{fl}")
             for t in x.get("th") or []:
                 th[t] += 1
-            rows.append({"r": i, "t": key, "n": nm, "chg": r["chg"], "amt": r.get("amt_eok") if k == "kr" else r.get("dvol_musd"),
+            rows.append({"r": i, "t": key, "n": nm, "chg": r["chg"], "up": bool(r.get("up")), "amt": r.get("amt_eok") if k == "kr" else r.get("dvol_musd"),
                          "mcap": r.get("mcap_eok") if k == "kr" else r.get("mcap_musd"), "sec": (r.get("sec") or "") if k == "kr" else (r.get("ind") or r.get("sec") or ""),
                          "why": why, "th": x.get("th") or [], "flag": x.get("flag") or "", "weak": bool(x.get("weak")),
                          "dart": r.get("dart") or [], "news": [{"t": n.get("t"), "src": n.get("src"), "d": n.get("d"), "u": n.get("url")} for n in (r.get("news") or [])[:3]]})
