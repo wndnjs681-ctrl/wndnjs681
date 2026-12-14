@@ -61,6 +61,8 @@ def sched_lines(M):
             x = re.sub(r"\s*·\s*Trade Balance.*$", "", x)
             ex = ""
             m2 = re.search(r"예상\s*([^,)·]+)", x)
+            if e.get("cat") == "earn" and e.get("mk") == "us" and x:
+                ex = f" ({x})"
             if e.get("cat") == "macro" and m2:
                 ex = f" (예상 {m2.group(1).strip()})"
             L.append(f"{'⭐ ' if (e.get('imp') or 0) >= 3 else ''}{mdw(e['d'])} {flag.get(e.get('mk'), '🌐')} {e.get('n', '')}{tm}{ex}")
@@ -69,10 +71,19 @@ def sched_lines(M):
     return out
 
 
+def stale(M):
+    """자료가 직전 거래일(평일) 것이 아니면 경고 문구. 공휴일엔 잘못 경고할 수 있음."""
+    t = datetime.now(KST).date() - timedelta(days=1)
+    while t.weekday() >= 5:
+        t -= timedelta(days=1)
+    bad = [n for k, n in (("kr", "국내"), ("us", "미국")) if ((M.get(k) or {}).get("d") or "") < t.isoformat()]
+    return f"⚠ {'·'.join(bad)} 자료가 최신이 아님(직전 거래일 {md(t.isoformat())} 기대)" if bad else ""
+
+
 def prep():
     M = json.load(open(SRC, encoding="utf-8"))
     today = datetime.now(KST).date().isoformat()
-    P = [f"오늘 {today} · 자료 asof {M.get('asof')}" + ("" if str(M.get("asof", "")).startswith(today) else "  ⚠ 오늘 자료 아님")]
+    P = [f"오늘 {today} · 자료 asof {M.get('asof')}  {stale(M)}"]
     for k in ("kr", "us"):
         B = M.get(k) or {}
         P.append(f"\n## {k} 거래일 {B.get('d')}" + (f" · 대체출처: {B['src']}" if B.get("src") else "") + (f" · 오류: {B['err']}" if B.get("err") else ""))
@@ -97,8 +108,8 @@ def build(rp):
     doc = {"day": today, "asof": M.get("asof", ""), "v": 1}
     rep = [f"# 🚀 아침 급등주 보고 ({md(today)})"]
     tg = [f"🚀 아침 급등주 보고 ({md(today)})"]
-    if not str(M.get("asof", "")).startswith(today):
-        w = f"⚠ 오늘 자료가 아직 안 만들어짐(기준 {M.get('asof')})"
+    w = stale(M)
+    if w:
         rep.append(w); tg.append(w)
     for k in ("kr", "us"):
         B = M.get(k) or {}

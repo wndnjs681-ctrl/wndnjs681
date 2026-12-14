@@ -10,6 +10,10 @@ on:
     - cron: "35 23 * * 0-4"
     - cron: "10 0 * * 1-5"
   workflow_dispatch:
+  # GitHub 예약이 자주 빠져서, 원자료(미국 us-extra · 국내 screener-full)가 갱신될 때마다 이어서 돈다(이미 최신이면 바로 끝남)
+  workflow_run:
+    workflows: [us-extra, screener-full]
+    types: [completed]
 
 permissions:
   contents: write
@@ -35,8 +39,19 @@ jobs:
           PYTHONUNBUFFERED: "1"
           DART_API_KEY: ${{ secrets.DART_API_KEY }}
         run: |
-          # 예비 실행: 오늘 이미 만들어졌으면 건너뜀
-          if [ -n "${{ github.event.schedule }}" ] && [ "${{ github.event.schedule }}" != "10 22 * * 0-4" ] && [ -f output/movers.json ] && grep -q "\"asof\": \"$(TZ=Asia/Seoul date +%Y-%m-%d)" output/movers.json; then echo skip; exit 0; fi
+          # 수동 실행이 아니면: 급등주 자료의 거래일이 원자료(국내 universe_kr · 미국 ussc)의 최신 거래일과 같고 오류가 없으면 건너뜀
+          if [ "${{ github.event_name }}" != "workflow_dispatch" ] && python3 - <<'PY'
+          import json, sys
+          try:
+              M = json.load(open("output/movers.json")); U = json.load(open("output/universe_kr.json")); I = json.load(open("output/market_index.json"))
+              kr_ok = not M["kr"].get("err") and M["kr"].get("d", "") >= (U.get("date") or "9")
+              us_ok = not M["us"].get("err") and M["us"].get("d", "") >= ((I.get("ussc") or {}).get("close_d") or "9")
+              print("kr", M["kr"].get("d"), U.get("date"), "us", M["us"].get("d"), (I.get("ussc") or {}).get("close_d"))
+              sys.exit(0 if kr_ok and us_ok else 1)
+          except Exception as e:
+              print(e); sys.exit(1)
+          PY
+          then echo "이미 최신 — 건너뜀"; exit 0; fi
           python movers.py
       - name: Commit
         run: |

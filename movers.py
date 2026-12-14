@@ -77,6 +77,14 @@ def dart_by_code(bgn):
 
 
 def kr():
+    try:
+        return kr_krx()
+    except Exception as e:
+        LOG["krx_err"] = f"{type(e).__name__}: {e}"[:120]
+        return kr_fallback()
+
+
+def kr_krx():
     import FinanceDataReader as fdr
     df = None
     for _ in range(3):
@@ -85,7 +93,10 @@ def kr():
         except Exception as e:
             LOG["krx_err"] = f"{type(e).__name__}: {e}"[:120]; time.sleep(20)
     if df is None:
-        return kr_fallback()
+        raise RuntimeError("KRX 목록 없음")
+    miss = {"Code", "Name", "Market", "Amount", "ChagesRatio", "Close", "Marcap"} - set(df.columns)
+    if miss:
+        raise RuntimeError(f"KRX 목록 칸 없음: {sorted(miss)}")
     try:
         d = fdr.DataReader("005930", (datetime.now(KST) - timedelta(days=10)).strftime("%Y-%m-%d")).index[-1].strftime("%Y-%m-%d")
     except Exception:
@@ -158,6 +169,35 @@ def us():
     return {"d": u.get("close_d", ""), "rows": rows}
 
 
+KO_NAME = {"MU": "마이크론", "ORCL": "오라클", "NKE": "나이키", "ACN": "액센츄어", "FDX": "페덱스", "NVDA": "엔비디아", "AVGO": "브로드컴",
+           "ADBE": "어도비", "COST": "코스트코", "CCL": "카니발", "PAYX": "페이첵스", "CTAS": "신타스", "GIS": "제너럴밀스", "BHP": "BHP",
+           "AAPL": "애플", "MSFT": "마이크로소프트", "GOOGL": "알파벳", "AMZN": "아마존", "META": "메타", "TSLA": "테슬라", "AMD": "AMD",
+           "TSM": "TSMC", "INTC": "인텔", "QCOM": "퀄컴", "NFLX": "넷플릭스", "JPM": "JP모건", "WMT": "월마트", "LULU": "룰루레몬",
+           "MRVL": "마벨", "CRM": "세일즈포스", "SNOW": "스노우플레이크", "KMX": "카맥스", "CAG": "코나그라", "LEN": "레나"}
+EARN_MC = float(os.getenv("MOVERS_EARN_MC", "4e10"))      # 일정에 넣을 미국 실적 발표 기업 최소 시총(달러)
+
+
+def us_earn(a, b):
+    """스크리너 실적 일정(market_index.json earn.days)에서 이번 주·다음 주 미국 대형주 실적 발표 — 시총 400억달러 이상, 2000억달러 이상은 ⭐"""
+    D = (json.load(open(os.path.join(OUT, "market_index.json"), encoding="utf-8")).get("earn") or {}).get("days") or {}
+    today = datetime.now(KST).date().isoformat()
+    out = []
+    for d, L in D.items():
+        if not (a.isoformat() <= d <= b.isoformat()):
+            continue
+        for x in L:
+            mc = x.get("mc") or 0
+            if mc < EARN_MC or "." in (x.get("t") or ""):
+                continue
+            tm = x.get("tm") or ""
+            when = "美 장마감 후·한국 다음날 새벽" if tm == "after" else "美 개장 전·한국 당일 밤" if tm == "pre" else ""
+            nm = KO_NAME.get(x["t"]) or re.sub(r",?\s+(Inc\.?|Corporation|Corp\.?|Company|Co\.|Ltd\.?|plc|Limited|Holdings?|Group)\b.*$", "", x.get("n") or x["t"]).strip()
+            est = f"EPS 예상 {x['est']}" if x.get("est") is not None else ""
+            out.append({"d": d, "kst": "", "mk": "us", "cat": "earn", "n": f"{nm} 실적" + (f"({when})" if when else ""),
+                        "imp": 3 if mc >= 2e11 else 2, "x": est, "past": d < today, "mc": mc})
+    return out
+
+
 def sched():
     """스크리너 일정 탭(market_index.json cal.ev)에서 이번 주·다음 주(월~일) 중요도 2 이상"""
     ev = json.load(open(os.path.join(OUT, "market_index.json"), encoding="utf-8"))["cal"]["ev"]
@@ -171,6 +211,7 @@ def sched():
         E = [{"d": e["d"], "kst": e.get("kst", ""), "mk": e.get("mk", ""), "cat": e.get("cat", ""), "n": e.get("n", ""),
               "imp": e.get("imp", 1), "x": (e.get("x") or "")[:90], "past": e["d"] < datetime.now(KST).date().isoformat()}
              for e in ev if a.isoformat() <= e["d"] <= b.isoformat() and (e.get("imp") or 1) >= 2]
+        E += us_earn(a, b)
         E.sort(key=lambda e: (e["d"], e["kst"], -e["imp"]))
         out.append({"from": a.isoformat(), "to": b.isoformat(), "ev": E})
     return {"asof": ev and json.load(open(os.path.join(OUT, "market_index.json"), encoding="utf-8"))["cal"].get("asof", ""), "weeks": out}

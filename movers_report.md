@@ -8,7 +8,7 @@
    curl -sL "$B/output/movers.json?t=$(date +%s)" -o movers.json && curl -sL "$B/movers_report.py?t=$(date +%s)" -o movers_report.py && \
    python3 -I movers_report.py prep && pwd
    ```
-   - 첫 줄에 "⚠ 오늘 자료 아님"이 보이면 GitHub 예약 실행이 밀린 것이다. `gh api -X POST repos/wndnjs681-ctrl/wndnjs681/actions/workflows/movers.yml/dispatches -f ref=main` 로 실행시키고, Bash run_in_background 로 `until curl -sL "$B/output/movers.json?t=$(date +%s)" | grep -q "\"asof\": \"$(TZ=Asia/Seoul date +%F)"; do sleep 30; done` 를 최대 20분 기다린 뒤 1번을 다시 한다. 그래도 아니면 그대로 진행한다(보고에 자동으로 경고가 붙는다).
+   - 첫 줄에 "⚠ … 최신이 아님" 경고가 있어도 그대로 진행한다(보고에 경고가 자동으로 붙는다). GitHub 실행은 시키지 않는다(권한 없음).
 
 2. 출력만 보고 같은 폴더에 R.json 을 Write 로 쓴다(한 번에). 형식:
    `{"kr":{"<[ ] 안의 코드>":{"why":"","th":[""],"flag":"","weak":false}}, "us":{"<티커>":{"n":"기업명","why":"","th":[""],"flag":"","weak":false}}, "sum":["국내 한 문장","미국 한 문장"], "warn":["주의 한 문장", "..."]}`
