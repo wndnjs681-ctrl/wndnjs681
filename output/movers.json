@@ -1,339 +1,350 @@
 {
- "asof": "2026-12-15 05:15",
+ "asof": "2026-12-15 06:43",
  "kr": {
-  "d": "2026-12-11",
+  "d": "2026-12-14",
   "rows": [
    {
-    "code": "420610",
-    "name": "인텔리빅스",
+    "code": "290270",
+    "name": "휴네시온",
     "mkt": "",
-    "px": 10280.0,
+    "px": 5460.0,
     "chg": 30.0,
     "up": true,
-    "amt_eok": 240,
-    "mcap_eok": 1165,
-    "sec": "KOSDAQ",
+    "amt_eok": 191,
+    "mcap_eok": 525,
+    "sec": "소프트웨어 개발 및 공급업",
     "dart": [],
     "news": [
      {
-      "t": "특징주, 인텔리빅스-지능형로봇/인공지능(AI) 테마 상승세에 7.39% ↑",
-      "src": "매일경제 마켓",
-      "d": "12-14 09:16",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wQ21Pa0s2ejFtem1SdnplT3BPdXZzRzhQbG11T3FjUHFjc3JlaG9WUll3MTBnWTF4TDhmY29pcnVYdTRKdVVEaXhZMkVGUHhJdGc?oc=5"
-     },
-     {
-      "t": "[리포트 브리핑]인텔리빅스, '영상분석을 넘어 안전 AI 플랫폼으로' Not Rated - 미래에셋증권",
-      "src": "뉴스핌",
-      "d": "12-14 08:30",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MZ21HcWtncV9QT05wMnl0UUZTc3NRX1VzMHVNU1BmUjY1MHdjYmNpbEtKLUUwdzlyb05LSjdJOG51Z1FxaElpT182VkZxdEJQQzFhNmk4Y2JObzNS?oc=5"
-     },
-     {
-      "t": "이선민, 연말 미담 적립→외출 나온 군인들 밥값 대신 결제",
-      "src": "Chosunbiz",
-      "d": "12-15 01:33",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaG9ELXNzZzRrbnVDbWRsZkIyTWd0TEIycGhCU0poT0RwVkpvQU9uNzBBTFp6UEpvQ3BMSTRLTEVlN2NSRkY3LXdQV3ZzTjJiVEJZelJmejBBSTV6WW45RDY0TjVfRU5OdUJOWUQ2LVlfVW5uU1lYZEZmdnNyenhaaE1IZHk0Qk1NandXTjMwWWR1MUHSAacBQVVfeXFMTVlEbk1qQ2xxVXdEaUdmWWNOV1FPV081UkdBRWNGcXdjb2d6a2xkaThiOUR6VUtfOXQ2WmNRcGV1WWNpdWU2Z3pjdUE5T0FmZFJoRy1JMFY4NElRcS1vYXM0ZDNod2U1YzhVdHVNU0JlY1QtX1lxS183ZnIyX3g2bkRORXJuYjUyOHRvdUxVVmVKTEhCMk9US3dDVUE0T2Rhd0hBa0I2Mm8?oc=5"
-     },
-     {
-      "t": "[마감영상] 12/15(화) 관심종목 11선 — 엔키화이트햇 박스권 돌파 22,000원 매수",
-      "src": "네이버 프리미엄콘텐츠",
-      "d": "12-14 20:37",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd0g1TGVybWVZZTE3VlFLRUV3UzdBUnNDLUltLUVBNXV1UEdndTRrRVQ5cV9sRnlsV3lWV0Rhc29ielBkMG9XY3QyNFVKLXpmSG5XOWRrZGg1SWxRekxLbWV0Z0s2bUhIQ19PajNMeFA3Qy1QdC1xX3pRcUYzOFdHNVFRMVNvVEJYMF9UcnlBdEw?oc=5"
-     },
-     {
-      "t": "[코스닥 기관] 알테오젠 가장 많이 샀다…바이오·2차전지주 폭풍매수",
-      "src": "핀포인트뉴스",
-      "d": "12-14 15:59",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaZ3FtRlNRS1dSSmJ3d1JrOE8xdnNHZW1KRzVHb0xXZURXbjB4Z2FtSVRfcDZ2dVRyQ2RLTkhrQUEzWTNBMWZraGVnb1NfNkVzbGlNWE81NXRHRVNSSWhkanFaNW9YWEFqQ0taQmQxY25MRnZJdnJB0gF3QVVfeXFMUFpncW1GU1FLV1JKYnd3Ums4TzF2c0dlbUpHNUdvTFdlRFduMHhnYW1JVF9wNnZ1VHJDZEtOSGtBQTNZM0ExZmtoZWdvU182RXNsaU1YTzU1dEdFU1JJaGRqcVo1b1hYQWpDS1pCZDFjbkxGdkl2ckE?oc=5"
-     },
-     {
-      "t": "[증시 오늘(14일) 주요 특징주] 반도체 대형주부터 온디바이스 AI·로봇·우주항공 테마까지 강세 확산",
-      "src": "더페어",
-      "d": "12-14 11:08",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DX3RVanEzaVlYaXhqbGlpNWlFU1pWX09YVUVycDRuYkwwTThSZWVxaktFM3RFd21RY25JZDB3ODhrakFodkF5LVdRTURpZllCWC0zRnNHVUMxa21XSW5jc0gzS3NFbGQtMEFibFd2UmlLSHhF0gF0QVVfeXFMTkNfdFVqcTNpWVhpeGpsaWk1aUVTWlZfT1hVRXJwNG5iTDBNOFJlZXFqS0UzdEV3bVFjbklkMHc4OGtqQWh2QXktV1FNRGlmWUJYLTNGc0dVQzFrbVdJbmNzSDNLc0VsZC0wQWJsV3ZSaUtIeEU?oc=5"
-     }
-    ]
-   },
-   {
-    "code": "468670",
-    "name": "브릴스",
-    "mkt": "",
-    "px": 16790.0,
-    "chg": 30.0,
-    "up": true,
-    "amt_eok": 691,
-    "mcap_eok": 1889,
-    "sec": "KOSDAQ",
-    "dart": [],
-    "news": [
-     {
-      "t": "브릴스, 카타르 제조 AI·로봇 시장 진출 추진",
-      "src": "더스탁(The Stock)",
-      "d": "12-14 13:38",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hUXNEems5YzlKWVhheTdvbzFSdTZCR2FNMHFBcFFlMVo0dHVxZ212NjlUOHdTRkNQUTZXYVM3MEJvTDRFNWxTNlNFNFpGYVE3T2h5TEk1bGFLTVVGUTBLVjNvUEtXTVVQaUE?oc=5"
-     },
-     {
-      "t": "브릴스, 카타르서 ‘제조AI·로봇’ 출사표… 중동 시장 사업 확장",
+      "t": "휴네시온, 과천시 취약계층 위해 성금 200만원 기탁",
       "src": "경기일보",
-      "d": "12-14 14:52",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Dc1lnUl8tVmlWQ3ZZOEhnYTBORkZ3aEJsUUU2SDN5Qks3RmhfMDRfTGlobEZxbWdQa2IxYlA0SVdVTFUyRW1XQkdmaFJoOUhPRTBtTmY3OVpBVUE?oc=5"
+      "d": "12-14 14:57",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmdEg1Mmo1V0V3eG1Wa25xdjZ1YnlDQ2FHZHkzaThwbjZJbHdfSzFuUnlVY0NsUkUyaHpRRGQ5Y3h4UDRUcDRPRjVmdHZGRGhFcXZBUGxFaHE2THM?oc=5"
      },
      {
-      "t": "브릴스, 카타르 제조 AI 시장 공략…중동 로봇 사업 확대",
-      "src": "헬로티",
-      "d": "12-14 09:31",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CTWYtSHZBYVZjSy1ZRkdHcFJkZERfREJmdWpWNndhUTZTUkFFZFpfaklVVkVoZjI3R19VOUloUms3OTlYMkx1VnhaMjM0SXVlbElxV2x2c3duSVhiUUc0?oc=5"
-     },
-     {
-      "t": "브릴스, 카타르 제조 AI 전환 시장 공략… 현지 제조업체와 자동화 협력 통해 중동 로봇 사업 확대",
-      "src": "로봇신문",
-      "d": "12-14 10:40",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00cVktSF8yMmpJZE5wWUNuZnZyRDJWNGNyWFRsV3ZnZWhaZEN5TUNsdUt4emtNblYyazNnNGc2SE5tLVdHVTlUdVlhUGFlSVg1b3U4dlNSdjVkbllqVWdBdHN6SDU5RExKeHJHag?oc=5"
-     },
-     {
-      "t": "브릴스, 카타르 기업 14곳과 자동화 협의…중동 진출 추진",
-      "src": "매일일보",
-      "d": "12-14 11:49",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ma0Q5Szh5MTd3QU5DTUNYTDJJNHBVVmc1b19FVkNvcjF4S1lJWmxXM2t1UlVlZi1mLWlDTmJTQnptOVRkWFNRR0x0Nzg5UmY0cjJpekJZVFh5MXBYOWZadlJNbmQ?oc=5"
-     },
-     {
-      "t": "브릴스, 카타르 거점으로 중동 로봇·제조 AI 시장 공략",
-      "src": "워크투데이",
-      "d": "12-14 13:35",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TWGs2MFBEOVRQbUlPV2Zsc3R4aF9PUlBCajdjRlVqUmdsZW1zMWJ3UVZCUGRRYnh1OW1BOTBERDRDZjJQdWpkbHNpWF9OOTVhYWY5U3RzR1N1ZHJsY3VENy1KaVVXc3YtRFpkZQ?oc=5"
-     }
-    ]
-   },
-   {
-    "code": "199430",
-    "name": "케이엔알시스템",
-    "mkt": "",
-    "px": 21450.0,
-    "chg": 21.39,
-    "up": false,
-    "amt_eok": 183,
-    "mcap_eok": 2300,
-    "sec": "측정, 시험, 항해, 제어 및 기타 정밀기기 제조업; 광학기기 제외",
-    "dart": [],
-    "news": [
-     {
-      "t": "로봇주 강세 이어져…케이엔알시스템 등 상승 [애프터마켓 리뷰]",
-      "src": "SBS Biz",
-      "d": "12-14 07:00",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lUjdRenhpMkFyTmw2ckFLeTE3c3Vsd0oydkkxM1ZmLThMeWJQXzdpa0pNeUxrMGhZbk9XZTlHSVhiMUxqajZrZGJxbnc1VmNLeXJR0gFYQVVfeXFMTVlldk5lR1UwYXdCRXBQQjZ0aXlGQVlTa0R1Qk1XRy04X215aWNOeEJmZWVtYWpJdGhSMlJLLUVmU3JsRlJkY0s1TlNreHNTZmR0YUZoUmcwVg?oc=5"
-     },
-     {
-      "t": "아이엘, 스텔란티스 램프 수주…2027년 자동차·로봇 '쌍끌이 성장' 본격화",
-      "src": "뉴스핌",
-      "d": "12-14 09:45",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVSG50QW45MHo3Vkd3UGhqZE5TRFlrMEFSd01HdWlzU0VzOEFieWdMWjJ3TnB5NGVwMGgxR3cxaW02bVk3RmZqOXhWMmEyT3Zvc3FMRThGVm5kSzdI?oc=5"
-     },
-     {
-      "t": "단조·피팅부터 로봇·원전 설비까지…디케이락·포메탈·레인보우로보틱스 '시선 집중'",
-      "src": "핀포인트뉴스",
-      "d": "12-14 17:25",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54aUM0U1E3N0Jpb3dTR01haWFQeTcwckhPbVk1c0piYzRCZjRpRmdoYVZtZ1BBTjlKOUFyckNDRm5TY3RnMjVtajlzb2ozQ2hzMTdkTldGZ25sLUVoaWZMVVpDdkNBQnNkMDN3RUJMTzVyb085RURJ0gF3QVVfeXFMTnhpQzRTUTc3Qmlvd1NHTWFpYVB5NzBySE9tWTVzSmJjNEJmNGlGZ2hhVm1nUEFOOUo5QXJyQ0NGblNjdGcyNW1qOXNvajNDaHMxN2ROV0ZnbmwtRWhpZkxVWkN2Q0FCc2QwM3dFQkxPNXJvTzlFREk?oc=5"
-     },
-     {
-      "t": "[MK 골든크로스 돌파종목 : 팅크웨어(084730) & 대명에너지(389260)]",
-      "src": "매일경제",
-      "d": "12-14 10:01",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IU292LTc0ZVZ2bXpIaWZHTm93RUhoajVYMXZFYmYtcVR6eHVLMUFsRENmTlRpMHdJN2FxRncyMWxqLTZubVZUSDBkb0xGQkFYOWc?oc=5"
-     },
-     {
-      "t": "코스피·코스닥 동반 반등…반도체·로봇주 ‘들썩’",
-      "src": "센트럴경제",
-      "d": "12-14 09:29",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDOERKVG1CTVRfdGVpOVoyU2lKdGNCUDJxcFZrRWZhZDhSOF9YWi14TXlIVmQxM2R4U1UwbUZzWUZhN3NNcmoxVjJ0NjZtYjdqSVhpNlNxSEdNZEc4UDd2enpkWExRQdIBakFVX3lxTFB3bkRBWlpzZ09jcm8xN09nYkNoeWJmZWxtUUZ4UnpJVUgzbDJGZDN3UVhEdnF5aUNFQXdhQkItSXdjdjJqQ2xlb3lSVzJsY0pCZjNCYkRtWmxLOWNfTWw3NTcwRW55SUpNWkE?oc=5"
-     },
-     {
-      "t": "[오프로]12월 13일 상한가 및 상승종목",
-      "src": "네이버 프리미엄콘텐츠",
-      "d": "12-13 17:48",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdGxKQ2xzaUZZTjZLTWc2bTlpYXVzakMycmdTM3NIendyXzNtVzY4dU55NWJ0bFlYZGhMZWJWSHpzYUFTWllqVDV6dmZWUGprblkxSlRZYi1IUXE3OW5fdlRDWUtmMjhBUjBKWW5BbFpmNEZ0MmNyV2hYd3lhNnY0RG9BNmo?oc=5"
-     }
-    ]
-   },
-   {
-    "code": "448900",
-    "name": "한국피아이엠",
-    "mkt": "",
-    "px": 84500.0,
-    "chg": 21.06,
-    "up": false,
-    "amt_eok": 1360,
-    "mcap_eok": 5127,
-    "sec": "자동차 신품 부품 제조업",
-    "dart": [
-     {
-      "t": "주주명부폐쇄기간또는기준일설정",
-      "d": "12-14",
-      "by": "한국피아이엠",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900678"
-     }
-    ],
-    "news": [
-     {
-      "t": "삼현 8만원선 지켰다…한국피아이엠 19.21% 상승, 시장 관심사는?",
-      "src": "CBC뉴스",
-      "d": "12-12 21:35",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxQlQ2ak4xS0MxcldpSEhTemRsWUhRU0prWXlfTGozMl9ZMEVFeEVVaFI2QzJrdXJEdlc2RmJsemVhUmhnRGFYMkFKMkFFcGFxUzBMTUFINlZSb2pjaEY4cVRwXy1qeng3?oc=5"
-     },
-     {
-      "t": "한국피아이엠 11일 8만4400원 마감…주간 57.17% 상승",
+      "t": "휴네시온, 14일 장중 4000원 찍고 5460원 상한가",
       "src": "비건뉴스",
-      "d": "12-14 05:02",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LSi1pTmNUV3VxdTNsS1o2RnU0ZzNTcGtOLVk5R1ZtdzRlMjhsdThlYnVRdzkzWlUyRjI4cGlQQVg2dnNLM1lkS3NSaDB5MkMycVBkRmZGOWNhT00xWE9FcnhxbDNWQQ?oc=5"
+      "d": "12-15 02:26",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hcWhLWmRIemN0bmEyd0sxZ3lFdng4dUlTSmRKdTkxVnBwUnpDQTJNQ3FSZTZaYUdQdlA5UktWSWNQWUx5QkMyLWdqM1paSG1UUG81cVRfQlFST2UwQkhRVkFydUNrdw?oc=5"
      },
      {
-      "t": "에스엘 : 램프 회사가 현대차그룹 로봇을 '조립'하기 시작했다.",
-      "src": "네이버 프리미엄콘텐츠",
-      "d": "12-14 17:32",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOVg0cG4zdnpHQUhQU2Y4WkU2eW5TUF9vZF9LTXhFLUFUcngwM0RhSzM4UlJBVGRsTGpfRE9iRHZRSzlSLUp1dkpIZGtDNmVkcEl6azVwSlJMcF9helZqRmhXT2VNR2xnMUQ1WnotbTk2Zks3Z3d6cFRKZVVZMDREdkNISQ?oc=5"
+      "t": "과천시 협력 기업 ㈜핌·휴네시온, 지역사회에 ‘나눔 온기’ 전파",
+      "src": "중부일보",
+      "d": "12-14 17:21",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtQkhWYndWajJCcnVtaHBPRGJsems2Q0oxbHFnY0FJZFU3Vjl4Y3JfQk00ZURNOXcxY1laSHBNa0RwV2ZiQkFLdjUxNFBLN09IR2oxNnV3ZFJadzJndk9PblJEYURNNkFIRTJKQ0tkZw?oc=5"
      },
      {
-      "t": "[나혼자쩜상] 12월 11일 (금)",
-      "src": "DealSite경제TV",
-      "d": "12-14 09:00",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wWWFqdEpPVEVHY2ZwVHljYXlkT3M3WVQ0QmlaYVprRGhKY0E3VGtyOFlvUWpwX1hqcEkwdXZ2cVg2YUU1c1VaVWtaYlRqU1JOYkp6UUxn?oc=5"
+      "t": "[속보] 휴네시온 주가 상한가 '껑충'…정보보안주 강세 속 이목",
+      "src": "CBC뉴스",
+      "d": "12-14 13:46",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54dllZdEJNQ082WHFELXBKZnN0RC1meXBhVHRtc01lMjhEcVplRUpLeDRtYy1fcm1YSl8tQmV0Tlk1UG9XZTIyN1NWNEhtT3dQUGo5dkJZbDZvclpHU1h4UnBldmZFel9X?oc=5"
      },
      {
-      "t": "삼성 참전·미중 ‘탈중국’ 맞물린 K로봇 부품주, 2027년 양산 빅뱅",
-      "src": "이투데이",
-      "d": "12-12 07:00",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81cDU4TElVUEdOQW9lNEttVi0yRGlyelJ6NjdEY01PeDlSNGJuQ1o0MExKcWRfWWFIRTYxYnlERFU0d0duUmJUbWUzdTRUaFJTby11Nw?oc=5"
+      "t": "[주식마감] AI 보안 위협 부각에 '보안주' 급등... 엔키화이트햇, 휴네시온, 한국전자인증, 샌즈랩 등 상한가",
+      "src": "금강일보",
+      "d": "12-14 19:40",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2NGxUeFltVTRQQndVRngzZE0ySVd6cUgtamljbEg2cVh2ejhSbGdhZHFNNTdGdk50OFloTW5SNXhvTUc4Vkc2dVZNRGlPNU5wRXVrVFhiN1dxazhtYkxVWU1Nck1uMi1HekE?oc=5"
      },
      {
-      "t": "\"손가락 하나하나가 돈입니다\"…'삼성표 로봇' 나온다니 들썩, 벌써 수혜주 찾는 증권가[주末머니]",
-      "src": "아시아경제",
-      "d": "12-12 07:16",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95TXlkSUlXTG5IY2xndFlXbU9tLTEwUlF4ai1BRDAzNHp5S1oxMFJmVjVZeGRYamFfak9iT3VaZi1JYWFxS0NwRFczZ3llamV3bGFjN3BvZWxpYW9xU3RESQ?oc=5"
+      "t": "과천시, 휴네시온으로부터 이웃돕기 성금 200만 원 기탁받아",
+      "src": "웹이코노미",
+      "d": "12-14 19:27",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PTEs3aXBUWlF4SGFnejFJT3c0N0h4bHlYTHZOSHBPdUVxeW1DLTNybFJRYmoydHVoVFpESWluTFhXa05zck5WNnlRYXZBdkIwb3VLVTB4M3ZFU1lWQW13aEI1dEp5YVRIY2Jacks5ZXNfUQ?oc=5"
      }
     ]
    },
    {
-    "code": "160190",
-    "name": "하이젠알앤엠",
+    "code": "041460",
+    "name": "한국전자인증",
     "mkt": "",
-    "px": 30600.0,
-    "chg": 20.0,
+    "px": 6150.0,
+    "chg": 29.47,
     "up": false,
-    "amt_eok": 537,
-    "mcap_eok": 9359,
-    "sec": "전동기, 발전기 및 전기 변환 · 공급 · 제어 장치 제조업",
-    "dart": [],
-    "news": [
-     {
-      "t": "레인보우로보틱스·두산로보틱스 등 로봇주 혼조…하이젠알앤엠 20%대 강세",
-      "src": "CBC뉴스",
-      "d": "12-12 08:41",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DLUFDNkJsY2ViSVBhbEIzY05JaEhfRE5TMWxmRHBFcHNwUXlmM1VaRlJfSjBSaDRKZC1PTF82MzNBaUIyVjBLS0pYVXQ2YzN2cllzX1JaTTVfUzU3QlJ0QTNSY3dneFho?oc=5"
-     },
-     {
-      "t": "사법부서 연달아 '조희대 탄핵 유감'…서울가정법원 \"재판·사법 독립 침해\"",
-      "src": "뉴스핌",
-      "d": "12-14 17:49",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yZTNwaHIzdHpzdU82LUo4TGdlaTZtbXhzRHVwZmN4TkVYSVpwNERVTy1XaTRXRzNXR2twTFZkSm0yZEZLcnQtWGlSY0hXQnhhSm9tQ2puOGdJM29V?oc=5"
-     },
-     {
-      "t": "코스닥 '급등'...알테오젠·에이비엘바이오·안랩 '껑충'",
-      "src": "초이스경제",
-      "d": "12-14 16:25",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51NkhUVnJteDl3MnNYWlhrM3JXZDhDLUpOaTV5RjZmM21mWGZBLWVRUExueklERUIyWFZTMHZseGU4ajBDLUVHN1dNd0g4dUxnR3Y1VTdOcnVTODNhUXdiN1NqOHBpaXJIeFlqa3dPX2rSAXNBVV95cUxPck8zcHNGQlNnWkxBUXhtQzNtaGR5ME5uWXlBTDI4aTZVeTF4aS1FNmo4V2VoMmtCMzRISjl3d3d0cXhpQW43WEN6RnhxZVBuN0pGWnRLSnAzY0UyWlVfQ056X0dDeHAzZFAybW5FNk9kdEZz?oc=5"
-     },
-     {
-      "t": "2026.12.14.(월) Signal Report",
-      "src": "네이버 프리미엄콘텐츠",
-      "d": "12-14 06:01",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVWhobXhXMF9CaDItSnp0THBsVTJ1WklqWkhGWnU0SWFlRGNCNEZ0Q0RkNlFjOVMxY2JYd0FBYXd4LWZDLV9sUXZYUGktTExIdzRvdVprbXhuNVBkTi0wLUtDTWtmeVV0TGdteHN5M2trMWM1azR5S3FzRlVPTnpjcTFn?oc=5"
-     },
-     {
-      "t": "[인사] 전국매일신문",
-      "src": "핀포인트뉴스",
-      "d": "12-14 05:20",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyOFY5SWJ1QWRYZ2tPNkNUbDV0ZmRILXI4T3Q2Ynp0VmlqNE5oeHliZi1CZ082T2RTX3NpaWZKeXNfUm1IV1IwX2hLaVFiQ2hxUmE2b051WGI1VFVVZ01FcUFXRm1LTzVNTl9Sc2dlTmVQWm_SAXdBVV95cUxQUFRRVDNKa3gybkp3RkN1cklYZng5T1lDamFDdWIzeGxiMTFGUWZHTDY0cUNlZXhiTlJZRDFEUzRQd2ZnUlJhY0I4NVRrRFVvbnVGWkVhRW9Wa2NIRnk5S19fX2JYSlI1UzRuUmNyT0J5NkdfUDE3aw?oc=5"
-     },
-     {
-      "t": "레인보우로보틱스·클로봇 강세에 로봇주 상승 출발...휴림로봇은 하락세",
-      "src": "CBC뉴스",
-      "d": "12-14 09:47",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84dHJFV09Wb3Y2NElqMWpzSnN1aFpIM0FUc200ektXOW0xT3V6d1MzdXZSemNJXzcyYzZOYms4cXNqUExRWkR6ZHR3YlY0LWZOcG1Tc19rXzJPZXVseW92MVdBSQ?oc=5"
-     }
-    ]
-   },
-   {
-    "code": "089850",
-    "name": "유비벨록스",
-    "mkt": "",
-    "px": 4665.0,
-    "chg": 11.34,
-    "up": false,
-    "amt_eok": 396,
-    "mcap_eok": 693,
+    "amt_eok": 1910,
+    "mcap_eok": 1133,
     "sec": "소프트웨어 개발 및 공급업",
     "dart": [
      {
       "t": "주주명부폐쇄기간또는기준일설정",
       "d": "12-14",
-      "by": "유비벨록스",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900864"
+      "by": "한국전자인증",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900382"
      }
     ],
     "news": [
      {
-      "t": "모바일 결제부터 플랫폼·AI SW까지…다날·카페24·엠로 어디로 튈까",
-      "src": "핀포인트뉴스",
-      "d": "12-14 15:45",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GVlg5dWpHcnVvS1BfRGdtel8zOTNiVWxQaUhkYUtKWmV2TTFzY1RvQVAwdl9pdlZLQ3FhWktqOWJfeFVrNnZ4U1NxWURicHlHVjQwMHBpVk1nM2ZnMWdoXzBYNENqRE03UWo5WFBBb21jMzJRcUxV0gF3QVVfeXFMTkZWWDl1akdydW9LUF9EZ216XzM5M2JVbFBpSGRhS0paZXZNMXNjVG9BUDB2X2l2VktDcWFaS2o5Yl94VWs2dnhTU3FZRGJweUdWNDAwcGlWTWczZmcxZ2hfMFg0Q2pETTdRajlYUEFvbWMzMlFxTFU?oc=5"
+      "t": "한국전자인증 상한가 마감…거래량 3090만주 넘어",
+      "src": "비건뉴스",
+      "d": "12-15 01:41",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tTmZlSkQzSktuY0diNjZROEJkc213eEpadU5ReUxmXzZPT3F4OFBETGFZMWlfNHdGT0QzcXd1YlFVM0NSZ1BUc3hrNXVuSm5pRk1OZ2c1Z0d2cnh5RHJ5eWs3OGVrQQ?oc=5"
      },
      {
-      "t": "[오프로]12월 13일 상한가 및 상승종목",
-      "src": "네이버 프리미엄콘텐츠",
-      "d": "12-13 17:48",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdGxKQ2xzaUZZTjZLTWc2bTlpYXVzakMycmdTM3NIendyXzNtVzY4dU55NWJ0bFlYZGhMZWJWSHpzYUFTWllqVDV6dmZWUGprblkxSlRZYi1IUXE3OW5fdlRDWUtmMjhBUjBKWW5BbFpmNEZ0MmNyV2hYd3lhNnY0RG9BNmo?oc=5"
+      "t": "한국전자인증, 이틀 조정 딛고 상한가…보안주 동반 강세",
+      "src": "CBC뉴스",
+      "d": "12-14 16:40",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93V1NBNzFUY1NEOThQZjVoZ0IwT2pGbVBEUHBpbzhwdzlOdUNvT0U4RUlVcklWZnRIRkNiQ3JBbnpmOVF6Z0FWYU1HZUthaHhFeVVQOGhVWDEtUGxfNjhtM2xrTEh0MFBf?oc=5"
      },
      {
-      "t": "대모(317850), 3분기 순손실 11억에도 12월 14일 주가 9.26% 상승",
-      "src": "시사매거진",
-      "d": "12-14 18:07",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjV3JFSUROVEQwOVJPeHNJakFIS1B6Mk5lMHFDZXZqWGhSSHVNaHAtMzYyamhQakxqdVd2aFhOeEl1cTIwd0dzdnpMWFBEREh2UDhNNW9BWWlSR29RNWpfWGNB?oc=5"
+      "t": "[공시] 안랩·에이전트AI·파수AI '거래정지 예고', 한국전자인증 '단일가 매매' 등...59건",
+      "src": "뉴스티앤티",
+      "d": "12-14 21:27",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDUldkV0sxbnNCNzRVUmxzMTdqeUUtbVlVOHJXMEZfU042NEsxU2FzdHFRN0k1bnVkbGxKWjN6MWdaN1liU0trYmZuZmNyWlBRWWhDUnN0d1RQZUxXNzZEc0ZaMFZnR1RmX2c?oc=5"
      },
      {
-      "t": "2026.12.14.(월) Signal Report",
-      "src": "네이버 프리미엄콘텐츠",
-      "d": "12-14 06:01",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVWhobXhXMF9CaDItSnp0THBsVTJ1WklqWkhGWnU0SWFlRGNCNEZ0Q0RkNlFjOVMxY2JYd0FBYXd4LWZDLV9sUXZYUGktTExIdzRvdVprbXhuNVBkTi0wLUtDTWtmeVV0TGdteHN5M2trMWM1azR5S3FzRlVPTnpjcTFn?oc=5"
+      "t": "[주식마감] AI 보안 위협 부각에 '보안주' 급등... 엔키화이트햇, 휴네시온, 한국전자인증, 샌즈랩 등 상한가",
+      "src": "금강일보",
+      "d": "12-14 19:40",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2NGxUeFltVTRQQndVRngzZE0ySVd6cUgtamljbEg2cVh2ejhSbGdhZHFNNTdGdk50OFloTW5SNXhvTUc4Vkc2dVZNRGlPNU5wRXVrVFhiN1dxazhtYkxVWU1Nck1uMi1HekE?oc=5"
+     },
+     {
+      "t": "[특징주] 한국전자인증, AI 해킹 우려 속 +24%대 급등",
+      "src": "전국매일신문",
+      "d": "12-14 11:29",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ROTdId1g2UHR3eDdyS0JjVDJDT25fd0t5RXczSzlmU0ViMXJFMDNENGpBajdRMHJwdklJZTlXYUpTTTVWYU95OEd5S1EyS2ZYendZVkd2bUJraFZhamd4SXNhQUFvSGJycDVkMXpR?oc=5"
+     },
+     {
+      "t": "[마감분석] 한국전자인증, 가격제한폭까지 상승하며 6,150원 마감",
+      "src": "재경일보",
+      "d": "12-14 15:47",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtUlFhc0ExVHRaQlJkM19LZGxXM05CQW1semNROVVndEkzdEUxb1laUjB0U1diamdndDY5U2pDRUVFMFFzenEtS3B6cw?oc=5"
      }
     ]
    },
    {
-    "code": "310200",
-    "name": "애니플러스",
+    "code": "411080",
+    "name": "샌즈랩",
     "mkt": "",
-    "px": 2775.0,
-    "chg": 11.22,
+    "px": 10060.0,
+    "chg": 29.31,
     "up": false,
-    "amt_eok": 206,
-    "mcap_eok": 1445,
-    "sec": "영화, 비디오물, 방송프로그램 제작 및 배급업",
+    "amt_eok": 865,
+    "mcap_eok": 1536,
+    "sec": "소프트웨어 개발 및 공급업",
     "dart": [],
     "news": [
      {
-      "t": "위험한 도박 1987 - 애니 플러스 체인 소맨",
-      "src": "oquefazercuritiba.com.br",
-      "d": "12-14 07:33",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZDhMUHd5RU1RS2F5azhYZkJQWHRNU3U0S2xEU1Q1Q1FON0oxcHA0THlkcTREcU1zZ0VuY1l6Z0o4QTV6RUxiSlVjN0NKWmtkZlh3Z2NLTkxYbUFadHZyNWNWVVJZemZUU3RTMzFSN0Y4cmtvWXpRcVVwcnRSV1pvcjNULU45WEQ3Tk8wcG5fVjVzWmJ2bFNtbllBQQ?oc=5"
+      "t": "샌즈랩, 14일 상한가 마감…거래량 11일의 10.5배",
+      "src": "비건뉴스",
+      "d": "12-15 04:20",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkNG5STGdFYld6R2xjZTVaeVg3UUJFOGhQV1ZDeHd3MDJMVjYwQ3h4TFY0X3cwRWdtUFQ1VllfMldhYXZlandGRDdsRmVlWThZQUNldVZSbGRocmVzOHdKWUlOa0FCdw?oc=5"
      },
      {
-      "t": "아냐의 귀여움부터 ‘단다단’의 속도까지…애니 흥행의 비밀[이재용의 소소한 책꽂이]",
-      "src": "서울경제",
-      "d": "12-12 07:30",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BVURuV2lQZVVoODNudlMtWGp2NnJkd000TFNMVDZVVjZtSXpLd0RPeHNaekFYeVhxX2hTdC03ZnMtWG1hYWVTZUVpUUhDZ1JJU0HSAVNBVV95cUxNOVd2alNyN3RMaHpieGxObVpCeVdKYzdvcUpEX2ZiNUc4SkdCdlR6N3Z1QXJibmVRWHBmV0hja1poZWJWY2tkNUZMOGpJVHFCYnJ4VQ?oc=5"
+      "t": "[주식마감] AI 보안 위협 부각에 '보안주' 급등... 엔키화이트햇, 휴네시온, 한국전자인증, 샌즈랩 등 상한가",
+      "src": "금강일보",
+      "d": "12-14 19:40",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2NGxUeFltVTRQQndVRngzZE0ySVd6cUgtamljbEg2cVh2ejhSbGdhZHFNNTdGdk50OFloTW5SNXhvTUc4Vkc2dVZNRGlPNU5wRXVrVFhiN1dxazhtYkxVWU1Nck1uMi1HekE?oc=5"
      },
      {
-      "t": "미스틱뮤즈, ‘AGF 2026’서 자체 부스 운영…‘다차원 정류장’ 콘셉트 선보여",
-      "src": "공감신문",
-      "d": "12-14 11:52",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42cGcxMUp4R2dTaU5JcGVfWnZMeVNNZjgzRVRTMGcwZ19WYXVFSUptUmVBek5Nb3h6RjhFczk3ZWJaR0ZiV1U4cmV2MWdkQXNSbW5FRVB3bVpfQUVNZGFyTWxoVWNJYlhF?oc=5"
+      "t": "[오늘의 특징주] 삼성SDI·샌즈랩·에이비엘바이오",
+      "src": "빅터뉴스",
+      "d": "12-14 16:36",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hSlZNYldrbXRNNG9zZ0ZJbFFCQlQ4OUt6LUZTVzhfb0ZvQW81SVRrbXpRYk9xa2lteEhQbXQxYmlWT2k4R0I1bDJJVlZCMVRHYVZPMEtjZlk1VTdpbmZwT2t1c0trVjA?oc=5"
+     },
+     {
+      "t": "[특징주] 샌즈랩, 보안 테마 매수세 유입에 강세...AI 기반 사이버 위협 인텔리전스 부각",
+      "src": "와이드경제",
+      "d": "12-14 11:00",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YSnlPUm93N215UzhvNE5LMFN0ZWJ2MU9DSklNZGxRbnpPRWlsUlRiVVdPdDBuSEFpOVVqaE5lQUdlZUo0ZlFKdkRLNDhycFJ0clhxWTdtWERmVExudWZ1Vk04bnptS0ZjTW9oeg?oc=5"
+     },
+     {
+      "t": "[특징주] AI 해킹 우려에 보안주 강세 마감…일부 상한가(종합)",
+      "src": "연합뉴스",
+      "d": "12-14 15:50",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91TkxkT042Tm1TTFVuMTdzN1RqZjdGT2RJWVM3c2hIa18zdjBQMUVrZThXYlJwSU9RSTBoQ1ZWRW1RdjBJLU5RZ0s1aGg1YWhKSDNlZHVXdDQ5Yzg?oc=5"
+     },
+     {
+      "t": "[장중수급포착] 샌즈랩, 외국인/기관 동시 순매수… 주가 +9.43%",
+      "src": "뉴스핌",
+      "d": "12-14 10:19",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kMzBZVlBqOHktdTRUTGhURVhGTUN1dGlvb3RCdkktNXBTN3c2SW5NQ1FCQzc4VWV2Z2NVVXZoLUt0azNURkRwempPNG1lNmNRY1FJM251WHNmb0F0?oc=5"
+     }
+    ]
+   },
+   {
+    "code": "150900",
+    "name": "파수AI",
+    "mkt": "",
+    "px": 12580.0,
+    "chg": 26.56,
+    "up": false,
+    "amt_eok": 232,
+    "mcap_eok": 1472,
+    "sec": "소프트웨어 개발 및 공급업",
+    "dart": [],
+    "news": [
+     {
+      "t": "파수AI 주가 14일 2640원 상승…1만2580원 마감",
+      "src": "비건뉴스",
+      "d": "12-15 03:24",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zZEtVZkJQVUtoamwtOUNZLWRCVEhlaUROZDdnX0ZKWXZEakd2Snpodm10bTIwWnhvTV9xYkswZ3dVSFpydWp6Y3pMS1p4and5RnV0Qm5VTmJqUTdCMjVnb3did0FIZw?oc=5"
+     },
+     {
+      "t": "[공시] 안랩·에이전트AI·파수AI '거래정지 예고', 한국전자인증 '단일가 매매' 등...59건",
+      "src": "뉴스티앤티",
+      "d": "12-14 21:27",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDUldkV0sxbnNCNzRVUmxzMTdqeUUtbVlVOHJXMEZfU042NEsxU2FzdHFRN0k1bnVkbGxKWjN6MWdaN1liU0trYmZuZmNyWlBRWWhDUnN0d1RQZUxXNzZEc0ZaMFZnR1RmX2c?oc=5"
+     },
+     {
+      "t": "[장중수급포착] 파수AI, 외국인/기관 동시 순매수… 주가 +13.18%",
+      "src": "뉴스핌",
+      "d": "12-14 13:30",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BM0F2X2hVVS1aYzJ6dEVGX1ZDV2U3bXBoNkFHYlVOVWR1ang1aElmREJnOFdNQnRhUmtwcml2d3RCSUljUHBJZ1NYakhZdG1YOGlqbTlmaUFUUWFp?oc=5"
+     },
+     {
+      "t": "[마감분석] 파수AI, 특별한 공시 없이 26.56% 급등 마감",
+      "src": "재경일보",
+      "d": "12-14 15:47",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IeWExZl9qaEV2SGdxNlY0aHp1NXV3UWVRTkxnYUxJcmdrS3UtQllPVk54aHJZS2JLY2VPY1d4WGVaT0g4c1NReDBxaw?oc=5"
+     },
+     {
+      "t": "한컴그룹 청리움, 가평 이웃에 김장김치 1500kg 나눈다",
+      "src": "지디넷코리아",
+      "d": "12-13 16:58",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YS25yanM5eFJhc3gtV3lEeGFCNFI2M0JHWWE1YjcxYWk4S1Y0TnZacUN2bnlxLU9ZOUtJU3FZZ0dPVGQ5MjZzQldONG1kOXVKSG52YUZn?oc=5"
+     },
+     {
+      "t": "파수AI 1만2,580원 마감…거래대금 209억원대",
+      "src": "잡포스트",
+      "d": "12-14 15:51",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByQkRYYi02OHQzWGxnbUsxY2diRncxaWFIZVJxTFFlVFlfYlRqSFdROE9GOFFiMUNnXzIxaHpfcFRINnNVc2w0OEpLb3NDdmdfdTVHUzl6Slp5bENjMWNGVG93R1o3MnZDallZM3JoZU1WUdIBckFVX3lxTFByQkRYYi02OHQzWGxnbUsxY2diRncxaWFIZVJxTFFlVFlfYlRqSFdROE9GOFFiMUNnXzIxaHpfcFRINnNVc2w0OEpLb3NDdmdfdTVHUzl6Slp5bENjMWNGVG93R1o3MnZDallZM3JoZU1WUQ?oc=5"
+     }
+    ]
+   },
+   {
+    "code": "053800",
+    "name": "안랩",
+    "mkt": "",
+    "px": 266500.0,
+    "chg": 23.95,
+    "up": false,
+    "amt_eok": 3217,
+    "mcap_eok": 29652,
+    "sec": "소프트웨어 개발 및 공급업",
+    "dart": [],
+    "news": [
+     {
+      "t": "안랩 이명수 팀장, AI 위협 분석 공로 KISA 원장상 수상",
+      "src": "지디넷코리아",
+      "d": "12-14 21:27",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YSEpmSk1JV01oU00teUV4ZGx5VEFPX0RWbjBCMlJyb1hNNlFBRDhVUFhZdFU5ZU9qblBPVGE3OFZzUlBJdEVkdkdCbC04RkRTS0xmMndR?oc=5"
+     },
+     {
+      "t": "이명수 안랩 A-FRIST팀장 ‘KISA 원장 표창’ 수상... 랜섬웨어-APT 연계 밝혀내",
+      "src": "보안뉴스",
+      "d": "12-14 17:04",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QTXEwQnlETHVHbjZaZGdqNHlPV0lPa3ZCUGM5WXhkXzh5WWlFU1RHbGNyeU9PSkVpU05hNHpfVzRYdGw4WmdyN3ZtTkJ2ak50VjVjcGhMVmNhejB6VmQyOEs1MGIzaFp6UXhj?oc=5"
+     },
+     {
+      "t": "K-보안주 질주...안랩 시총 첫 3조원, 엔키화이트햇 공모가 4배 돌파",
+      "src": "디일렉",
+      "d": "12-14 17:05",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5aDcyci0zYWY4RmVYbFNqMFJUeC1Ncjd5SDBYOWV2OXJVbks4OWtEeTAzdHJCVkZWTFZZTUptc1BQUDdzeEN4V19QNmlQUElMNS1lNjcyYmtFcEhYS295V2ZiM19tdw?oc=5"
+     },
+     {
+      "t": "AI가 해킹 무기로 변한다…안랩·지니언스 등 보안주 주목을",
+      "src": "핀포인트뉴스",
+      "d": "12-15 04:34",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96eDJNZ1BmNTRtaG56UV9Fa1RXd2FieGFmUjZ1OXdGcnVOSFQyOUFvdUVZamlERi1kbkNKMjdNN0laVDVwbXExQTNBWkU5cDBhRktKd2EtTjRLNVU2WllGR244cXZQU3UzVUNDcHJuQXNWU3fSAXdBVV95cUxNcEtqTjROd0tuVjZpemtrUlQ4dERWMGpyWWp2YjBtUGl0c3dMaWJQS0dhMzkzaDRUVDF5M2ZvRjhZQzJSV01iOTNTd21BYzNzT1pQTU13Vmo3d0ZMcGJ2QUwwdk5XVV93cFRObGFyQ1Y4bmx6eUxTNA?oc=5"
+     },
+     {
+      "t": "[2026 우수 정보보호 기술 성과] 안랩클라우드메이트, 생성형 AI 보안 기술로 대기업 잇단 수주",
+      "src": "전자신문",
+      "d": "12-14 17:00",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkR2tiY2VxYU5Zb3JBcHJNQzVjYjEta0lRalU1Q3JzYS1yN0FjN0d6VGp3V3RwQUU1S1lzTnh6RmZKMmVBcXA4ZzUtYlYzZw?oc=5"
+     },
+     {
+      "t": "\"국가배후 해킹부터 AI 자율 침투까지\"…안랩, 사이버 위협 대응 공로 표창",
+      "src": "뉴시스",
+      "d": "12-14 14:17",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44TGppNVRiS2VmY3dZU0QxdGlvOTRiU1BZX29vOWxidG84a1FUaW4yU09LRFBickotXzh1Uk1mbGFtZjltYy05b1NpczVLTmtXUURHaWJjMkd5YlhlbGFwcdIBeEFVX3lxTFBNcE9WUUg5UFpFNXhaMG1mOG1KSEw1cDRlVy1UWjkxdS1SdzFFUmc4M1IwOS1MMjZObWFGUGxIcjBfTnBfV0Yycy03YkhSazNmMV9pWUZWNzdQQXlxaFo5MG81WWZ6MEZKUXZtcHJIaU9xeDE1WEx2bA?oc=5"
+     }
+    ]
+   },
+   {
+    "code": "298380",
+    "name": "에이비엘바이오",
+    "mkt": "",
+    "px": 53700.0,
+    "chg": 23.59,
+    "up": false,
+    "amt_eok": 897,
+    "mcap_eok": 29393,
+    "sec": "기초 의약물질 제조업",
+    "dart": [],
+    "news": [
+     {
+      "t": "에이비엘바이오 \"신약플랫폼 고도화… 사업화 속도 낸다\"",
+      "src": "머니투데이",
+      "d": "12-15 03:45",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55blc4cEtrVU1XTENmOWc3Q1hibU4wcmViZ2Z2dE56SU04M2w0MTZZODBfaFZ2Y25yVlBocGZ6ekVuWE52U0g5UVdTdktlTFJ6SFc4bWpWdW5GenpfV2xhc29PbEd3ak41dXfSAW9BVV95cUxPTnE1bEdWcXRJUjhvV0VROFhnQ2cwdXdITWIwMDdnQUtOR2l6NVpQQ1BzSFhTdlJHMzZ3Q0p5UUxsZi1EZXU2bkl5SjBtZ1E4Q05sY3FUV2FmeU1qMGVSRnBXWVpXd3UzTXFyQWowRWs?oc=5"
+     },
+     {
+      "t": "[주식] 항암신약 연구성과 잇따라…에이비엘·리가켐 '껑충'",
+      "src": "히트뉴스",
+      "d": "12-14 16:32",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByNmVmcTNLVzJfcGhwNkZMVXdnRklNdEZVRnZDNFJZMGw0ckwtX0o5a2hPVWZLT3VKZnYzZ3ZqeUpHNWhOYWFWelJJa2ZRUkhEMjM0N0h2R3ZxQlhvUWZSZENwWWJzWUwwWVVB?oc=5"
+     },
+     {
+      "t": "[특징주] 에이비엘바이오, 유방암 병용임상 효과 확인으로 22.52% 급등",
+      "src": "바이오타임즈",
+      "d": "12-14 18:58",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EQ1YycklaejRhQ3B1ODk3Q3FQNTA5YlgwMC15N19JOE9wSTJNVHVTamI3Y0FNbGs5TlZUajFGNnAtc2s4bUVJeWJha05ieTh5WDBnekxuZDh6Y2I3c0wtbUdsck9OLTcwckhkaQ?oc=5"
+     },
+     {
+      "t": "[특징주] 제약·바이오株 동반 반등…에이비엘바이오 24%↑",
+      "src": "뉴스핌",
+      "d": "12-14 14:04",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtLTZIendITEhKSVh1aVl2cUxYY1NzbDlUb1JHVnU1Zl9faVBnTlRfN25EYmRBdEJmbWdUUnRQUDIyU2g3cndRQTljNG9PUXNNYzdIS3JmZm11cVI0?oc=5"
+     },
+     {
+      "t": "에이비엘, ‘B7-H4x4-1BB'+키트루다 “초기 ORR 75%”",
+      "src": "바이오스펙테이터",
+      "d": "12-14 13:16",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtRmpELU5kb3ZWUXdLX0JYUlJHc2ZPRGtOaTVjbUNvX0J4RDBlZzlEeEljZHFyNUJmVGJfelgwejU0SVlCdno3SVc0a01hUUU4eTEtOWdvcw?oc=5"
+     },
+     {
+      "t": "에이비엘바이오, 유방암 신약 병용 임상서 환자 8명 중 7명 종양 감소",
+      "src": "Chosunbiz",
+      "d": "12-14 09:57",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeElCV0lpS1BJNGNjMGYyYm1FcjFHYzdteWJtaXBCRG5QOHFiSWpVX2ZiM2hKSTV2R1FWQVRJLUk1WjlDek4wSUs5elV6RnM4c242ZlNGSWItSTNmZC1yeGx0YVZDdlM4LWg1ZFBGc2tOXzJ4Y1BuNnBpam8xanM5LVZOVmp3Qm_SAZsBQVVfeXFMTjNBTFgxeTlHVWZVRzZZeENsQWhJUEFpMHkzVmpXMVRDdWJ3OUlqRzRnd1FiY0FXSmpSbEtRd0V5VHRrQ0s4Q3FYVlhQRnkwSVQ0MDlIVUxHSlpZTVBSeXY1Ylo3cjRYZEJFRGNaZU51RlFxTDItTXpLY2pBeWIwVjAtS2xMYWl5aUJKTld2VXlkWVdaMmdsb3pmOGc?oc=5"
+     }
+    ]
+   },
+   {
+    "code": "170790",
+    "name": "파이오링크",
+    "mkt": "",
+    "px": 24600.0,
+    "chg": 21.78,
+    "up": false,
+    "amt_eok": 171,
+    "mcap_eok": 1574,
+    "sec": "통신 및 방송 장비 제조업",
+    "dart": [],
+    "news": [
+     {
+      "t": "파이오링크 주가 2만4600원 마감…21.18% 상승",
+      "src": "비건뉴스",
+      "d": "12-15 05:25",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iZG5LRVRZZjNEZ2ZjRlQ0d2U0bDRKYmVTZ3U5YWgwbFNtQVo2a3RLNmxUT29aSVM4bzREMVZUTGppUldwLXlOYzlIa0d3VGhfcW9WWS0zQkhGWGpSSEs4TlZReUlhQQ?oc=5"
+     },
+     {
+      "t": "파이오링크, 투자경고종목 주가 급등 시 매매거래정지 예고",
+      "src": "톱스타뉴스",
+      "d": "12-14 20:13",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pYXFoNmZfRGExcFR4dG5tYldJLUM1a0k1cTVtcDNpakxfbERPZkR2M3lxa2YwbTJMZWhWdmFqUkdFaWJxZnUxdHN3QjVhdVRvSzZRb2g1Ry1xLTlMMjVxVkZOQnlPMDR4aGNGNklnbmF1Zw?oc=5"
+     },
+     {
+      "t": "통신장비株에 매수세 유입… 파이오링크 주가 상승 탄력 확대",
+      "src": "핀포인트뉴스",
+      "d": "12-14 12:54",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kRTFLZDk4dVhUX3VhZzljdDNYdlQ3MDJxUEYyUXpHZGl0TVBiTk1WVmtKbHRYQWt3Z2hqY0VxU3EyN1BURGdPM1lTT3N2ZjVVOGxCYXJVZXJ1azZDclVvMVhMU21tYkJVM2xyRHlZcU5JSDTSAXdBVV95cUxQNDlKVEpQOHpWTTBSSE1JQ3JfU0U5djFBcndHT2NHNnc1SVNPdHFfYzBtWExGenBidGxLU2dvWHU1V2M0VnFoell4STVEMWNMNzFCM2RYSEsxLTAwZnludGN0ZjJwbTZnTF8zUkJzNHVvZl90YVRkdw?oc=5"
+     },
+     {
+      "t": "파이오링크 2만4,600원 마감…3분기 영업익 전년 동기의 약 5배",
+      "src": "잡포스트",
+      "d": "12-14 15:54",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xb3FNdjJubHNPb0RHVlZudTdRZHVJOWpGVHdDb0FUV25Pb0RkYTI0M0NDTWdKN09td1BpQ2Utd3FlNXVOejExbVhnOUs5MkZLazdoYXhld0pNWXZ6am82TUNpRUlvWEhHeWxtRENn0gFyQVVfeXFMT2RGZ0xCM2U1aExPX21hY0NTMkd4ZnZzMVoxOFNsUjVuM3R0RmJtX2JyS28xZGZkS2V5eWJDMFozc25CR183Nkw3NnVTclpjVTZROFBFRWlYSkotaFJoN0V0UVR6X0FBNzF1TWdaVFJpb3R3?oc=5"
      },
      {
       "t": "[공시] 애니메디솔루션 '거래정지 예고', 파이오링크·자이언트스텝·휴네시온 '투자경고' 등...56건",
@@ -342,180 +353,160 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14RmpBSFg3WW9CTEFrQ2YtRDJlMGRMU2s0MVJWMUV6ODN6Mm5TZXB0MG1zNVctak9QR0tDa29UWjFyLWN1cXk2WVFXWDFpUzlQbGlIY2JveUZ5LXNQN1drd2NEeVNKNU5YWFE?oc=5"
      },
      {
-      "t": "그리프라인, ‘명일방주: 엔드필드’ 1주년 기념 페스티벌 개최",
-      "src": "웨이브진",
-      "d": "12-13 06:42",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFAyYjZsRkRWYXZ1c3FDNmlWdDVtTk5ob1JwcGJGMDZtZFo1ZFhPajBqZDN5T0drWFFPVmNpRTc4MA?oc=5"
-     },
-     {
-      "t": "암호 화폐 p2p - 위쳐3 주니어 잡기 카지노",
-      "src": "oquefazercuritiba.com.br",
-      "d": "12-14 01:40",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQbFhhUjg0U2ZaSmxPREItYmJSMEI0N2laQ04xeFRIdUNDVzRnWmE5Nl9xX0FDRHZPckFib1ZiX3NIOTFDYy1xN1V1NWxYcHFMNUVuQ1BWM1JrZFlheUZDSVVvQlA5dXR5LVlNRmhjMURHd2hPaXpZdVVMeUJvN1V5V0hfR2k4XzFOdlJ2a3dtMjYwdXpfU0tNMkhuNHpMMVozN29sRHR0YU9Fa2M0ME5CMm1ydThfZG43RTl0UUZvQjRlZG5ac3BGMmZkcE1lN3BsYUpiNXVCX1VwUTQxWGpMZG44ZklaX0szMnY3bm1aRnpMTUFTRUFibFU3Sm44UXhwLXRwc2FCMGwxUkFDYTlObThlTTNDTFBGdjM4?oc=5"
+      "t": "\"급증하는 해킹, 방어를 넘어 잘 버티고 '회복'해야\"",
+      "src": "이데일리",
+      "d": "12-14 07:06",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc0NlRGN1MTFKdXd0V2tDV0VIaEsta0R0blVWQnV2UEFvVEJSQ2VPZlozNFJlNzdyd0lvNzJDMWZna1R0TUxlWDh4YXlRaTl3SV9wMFhzU1A4Z0xXemVlYUhyTEZsek1UTkJQVGRoVGlvN3F3b3N3S1FPU2FySVFidA?oc=5"
      }
     ]
    },
    {
-    "code": "486990",
-    "name": "노타",
+    "code": "289080",
+    "name": "SV인베스트먼트",
     "mkt": "",
-    "px": 16830.0,
-    "chg": 10.94,
+    "px": 3030.0,
+    "chg": 21.69,
     "up": false,
-    "amt_eok": 200,
-    "mcap_eok": 3576,
-    "sec": "소프트웨어 개발 및 공급업",
-    "dart": [
-     {
-      "t": "증권발행결과(자율공시) (제1회차 CB)",
-      "d": "12-14",
-      "by": "노타",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900666"
-     }
-    ],
-    "news": [
-     {
-      "t": "충북대 산업인공지능연구센터 '노타AI 김태호 CTO 초청 기업가정신 특강' 개최",
-      "src": "충청비즈",
-      "d": "12-14 15:31",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5acUpHRDZMM2ZXOWtZYXFzcnZjWjZ6eEZXN3ZCUThWcDRGR001Mm1NVWtNZHI0NWZyNGRtOVU5QzV5SzVKMzhwdWlPQkNDTER2RjhiMmdKSVZmdUE3SzNoUDlR?oc=5"
-     },
-     {
-      "t": "[종목 브리핑] 노타 CB 334억원 발행 완료",
-      "src": "비건뉴스",
-      "d": "12-15 04:09",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91dEhFUlpMQVZyaGxQMXB0MXl1MVo4UGRJdkNGTDdRcVVFb3JFcUN1SVk4dzhVYkc1M0VSLURtbzloOVdHNkdZQ0huWWJjam5WbFAzanhFQm5OTllTcjctbnpMR0RTQQ?oc=5"
-     },
-     {
-      "t": "노타, 제1회 사모 전환사채 334억 원 발행…납입일은 14일",
-      "src": "파이낸스투데이",
-      "d": "12-14 15:36",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzakJQeldOd3c5bjdKUnk5dVkzWllTYVREaEJzdW9PTVpPTG5EOFptM2k0a3BHVXBpWENfUk9oTE1YeC1Rb3NZS3k1VFVMMUxrQ2dQQTRubXlON0QtdDRMQ09Sc1RyT2pSZlFIVg?oc=5"
-     },
-     {
-      "t": "[통신리뷰] SKT, 노타와 'A.X K2' 경량화…AI 응답 속도·처리 효율 높인다(12월2주차)",
-      "src": "더구루",
-      "d": "12-13 00:00",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wd01PaXRZcC1UdTVjTFJIQWs3VU8xV0xBUkNtN2tpMnZqLUhBV09WRl8zeXoyR2FJb0FuUERCbi1hXzJvcTg4bnVUV3J0MUp6Yl9SMndDZ0hUY29mQ3N1empfaw?oc=5"
-     },
-     {
-      "t": "[SK텔레콤] 갤럭시 A18 LTE 기반 'ZEM폰 포켓몬 파이리 에디션' 15일 출시…국제 AI 학회 4곳서 추천 기술 연구 성과…노타와 독자 AI 모델 'A.X K2' 경량화",
-      "src": "웹이코노미",
-      "d": "12-14 23:39",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZRkZaekwwSjFFazBuM1I5a0hnV2JEN05zaEJfWDViSGZuRTFmOExJcENSSWZ3RC1nVUVNc3I3QTJYQVZnRUJGQ1pmUmU2NkFVWW9lczlKNU9zRWV6LTV3SkZFMnZacjZKN0NrcDlUVWJNQQ?oc=5"
-     },
-     {
-      "t": "특징주, 노타-온디바이스 AI 테마 상승세에 3.86% ↑",
-      "src": "매일경제",
-      "d": "12-14 09:15",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA1bGdMRWRBRDRqZDl6LUZ6S2F3aTN3bVRCSVd5TmEtT2l6WkRGa0NUdkVzd2xxVFhBdzBEd2lZVXhUWTBwc0E?oc=5"
-     }
-    ]
-   },
-   {
-    "code": "089590",
-    "name": "제주항공",
-    "mkt": "",
-    "px": 9710.0,
-    "chg": 10.34,
-    "up": false,
-    "amt_eok": 205,
-    "mcap_eok": 7895,
-    "sec": "항공 여객 운송업",
+    "amt_eok": 780,
+    "mcap_eok": 1810,
+    "sec": "기타 금융업",
     "dart": [],
     "news": [
      {
-      "t": "광주공항서 제주항공 여객기 안전점검으로 4시간 출발 지연",
-      "src": "연합뉴스TV",
-      "d": "12-14 17:56",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sVkhZMGdObmo4bmNUeENpODRkOW1mUnl5aGMtZmRjZzh3Rm0yNS01NDl0MkRycnRxSTZZR3FmdzhxRGo3NVNVbXRrZm9nUk1uM1VUMDVBSjc1QktGUU1MQXBkZ1YwT28?oc=5"
-     },
-     {
-      "t": "제주항공, 국내선 수요 감소에도 역주행…11개월 만에 작년 실적 돌파",
-      "src": "매일일보",
-      "d": "12-14 22:02",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2YUFSVVJMUlVUWWRMcWxxN3c3VG9LdG9LejNTNjRBY1BmdDZHT3p3QTVkeXdRMEFfQVg3VlByY1k2QVkxUzJ0MnAtbjIwX1lBenIxYWE1NTlNcGlEVzZ5MV9DY1c?oc=5"
-     },
-     {
-      "t": "광주공항서 제주항공 여객기 4시간 출발 지연…승객 불편",
-      "src": "연합뉴스",
-      "d": "12-14 21:11",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vR3pJdFBDS2RGak9OTlAxY18wNlhZQy1Rc3FKTmhxNGdkVVhWaTJsTGVvbHA5MXhWY0theGE0bGFoZXE0SGE2MjhiT3J2bEM5SWZHUldaOEMxZnfSAWBBVV95cUxPZHluX0Jwako4VHFwZkdMMUdTdGJFT2Q2aG9rN09sRnJ0R0pURUx2eUVTY05jWUJKZWNETUhPNDd1aEtEZG9ud0ZYUklCSFBpNWpfRzdmaW8wMjUxdG1lQ0c?oc=5"
-     },
-     {
-      "t": "[단독] 착륙 앞두고 사진 촬영을?…제주항공 조종실 안전관리 도마",
-      "src": "디지털데일리",
-      "d": "12-14 20:32",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pMEVRZkVjdEp4RWhDSFNJY1FqTU1Uel8zdHRrblFQTDlQUWxueEVaYWxiUmNpUm9XWXVCb2c5R3I2TGJld19ualFVakpWUHZxYnNJMEhvUTRWVk1xNW0zb0NyREc?oc=5"
-     },
-     {
-      "t": "'유가 급락에 엔저' 항공株 투심↑…대한·제주항공 신고가",
+      "t": "[적중! 대박 예감] 'SV인베스트먼트, 넥스아이' 내일장 예감 좋은 대박 종목?",
       "src": "머니투데이",
-      "d": "12-14 13:39",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91YkI5UUN2akYtbXdlNk1jZmFBY3N0UkxZWnR1LWoxdVVXMWZyV0J6aUk2UHVyd1RMbVdyOTdOOTBDLVRyT0w3bVMtRk9kNTB3M3owTkxFLWJDY3l1QmI3NWdDQmE4R0Z40gFuQVVfeXFMTUxfekJ5bXFRdVUwcHBPT2RwT2NHTXBGU0hSZUZzODg2N0VYWTJiT2U1NG1VRGc4NDFYQXZ0WDcxa0g3OGtKVzlrYmFEdkFrTFowVXN4R1F5ZjVNc3lqY21SanhBbnlJb3B1QkhMamc?oc=5"
+      "d": "12-15 06:31",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FVVl6UkxKT2NONjVnVGVRektMQnhIZVp0YXlZYmszUWhFTzBBUll0d1NMeXpDY1NtMWpsX3lyUmJKbE1NcUhlelNLS3NLUzRjSkgtMnh4VG05MWMzZTZsci1MdVlFVEw20gFuQVVfeXFMTmN2OHlRdENBMzhaYnJJZ0NLWXFoYktheTNReTBCVXIwNE5BTVhvRVpzN2o3RjcwY1NWOUNiS0hGeDh2V0tUVXp2LS1aZWxnWnU4ajdJdGp4ajNVTzJuRWJfVUN4b3pfLVFGVlVLd3c?oc=5"
      },
      {
-      "t": "제주항공 11월 누적 수송객, 작년 전체 실적 넘었다 |",
-      "src": "연합인포맥스",
-      "d": "12-14 11:17",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kWWtyM083Z21YM0h2Z1VRVVozNXN6ZkJPVm9CWFc2MzRaN3FTbkMtZkRNTFl1UjF2Q0FXTnA5Y2N2WF9nNmQ5TVRjSzViRGZpOGN0MzFTVWo1UGR5VGtra2lvd1FucW8wVTBZZlZ3VGhRMFhx?oc=5"
+      "t": "SV인베스트먼트 21.37% 상승 마감…거래량 2451만주",
+      "src": "비건뉴스",
+      "d": "12-15 03:55",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6SXVIcDBTTFRqdWpnZEpWRV9RM0NuZlU1MjZrQ2xkVUtvX2xSNWt1cTRlY0F6TEZDXzY3ekZjSXAycEhCb1BTaUQ4QTd2cUVyYkFocjFHaUNHY0E1a2V6eDRBVUZQZw?oc=5"
+     },
+     {
+      "t": "SV인베스트먼트 주가 15일 흐름 촉각...上가나 여부도 관심",
+      "src": "CBC뉴스",
+      "d": "12-15 00:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QOWljUWNER3VJaWZERk1QYm9EYmtMUk4zWUtWSUt2Zk9mZVItdVY2TnN4RVpZLTE4WmwxM3VQWHhWWGpDZ1Bzdm9PbFRyZGo5Qm96dDJteU1qbFN0MklHWmtyQTdPTDZB?oc=5"
+     },
+     {
+      "t": "[특징주] 삼성전자, 리벨리온 3000억 투자 검토 소식에…SV인베스트먼트 22% 급등",
+      "src": "Chosunbiz",
+      "d": "12-14 09:23",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRU1jTnFKaGx2VmdhUUJmSE04X3JfMU9FNVpVQ2NKMTBuMzdlbk8xbl9HeHd0MUZSa2NSWkdodF9OVXVac3lwWEdKblFxWDJZaGFqQzRUMFgzck1ZWXI5c1pHVG1DbUsxWWxjUlVqNi00eXRjVVFsUFM0Mmg4VnVzd05rZTh3NkJF0gGcAUFVX3lxTE50eVJ5cWRRQW1SdGRGNnRoVXpNcGUwTTBadGdxMFJFVW93U3pPYnBfSUN6eVc5NHJvdmt0UkdyTDh5WGNtRmdsSTV1TnlTZ3RzeWstczJVY1lYMWlmTkYyQnNiTGw1SVhBdi1USXNmWkR1T0FXTjdiQjRrSmNFZFVqVVl0Z2FUdnVJdXp1X0lMOGZIRTBRTUdoWXY0WQ?oc=5"
+     },
+     {
+      "t": "[특징주] 삼성전자 리벨리온 투자 검토에 SV인베스트먼트 22%대 급등",
+      "src": "뉴스핌",
+      "d": "12-14 10:04",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LZDAxLW0yOHo1YTlWVzZmYUZJdEhSbE95YXQ4UHJsNkE3c2hlaEdLVHhvVGlGOTdCdHc0dnlpTTNhMjhiU1VCYXhkR3RiemxDb05SZVozZHdrOUZV?oc=5"
+     },
+     {
+      "t": "[특징주] SV인베스트먼트, 삼성전자 리벨리온 투자 검토로 21%대 폭등",
+      "src": "아주경제",
+      "d": "12-14 13:49",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MdEl2OGw3REczUUM4TG5OX1ZKWjU3WUNJZXlYUE1jMWhNSGU2RFhHQ2ZGZ0czWkpLUWRBUEctMlN3SVExcHNMYkZSLUtyMDB1dkNkazJQUjFPZ9IBWEFVX3lxTFBrektQaDl5bnJZSHdJbEdIWVdxLVhWTUwtM0RIM2tKQ2VzdjhUdEpBOFRVM2ZjX3JCc3VtU19jelloM05FaHFEdy1rbVZZc014dVZDSkhQWXE?oc=5"
      }
     ]
    },
    {
-    "code": "0035S0",
-    "name": "빅웨이브로보틱스",
+    "code": "039830",
+    "name": "오로라",
     "mkt": "",
-    "px": 28900.0,
-    "chg": 9.89,
+    "px": 19970.0,
+    "chg": 21.55,
     "up": false,
-    "amt_eok": 2319,
-    "mcap_eok": 2966,
-    "sec": "KOSDAQ",
-    "dart": [
-     {
-      "t": "주주명부폐쇄기간또는기준일설정",
-      "d": "12-14",
-      "by": "빅웨이브로보틱스",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900462"
-     }
-    ],
+    "amt_eok": 172,
+    "mcap_eok": 2185,
+    "sec": "기타",
+    "dart": [],
     "news": [
      {
-      "t": "빅웨이브로보틱스 305만주 거래…장중 3만1,200원까지 올라",
-      "src": "잡포스트",
-      "d": "12-14 14:15",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xUWdOUE8tNFF3Q2hmNTBvWGgwbmFJM2NGYlZleXpHeGRUVnl0aTFuOVNmOXNQTTdqdktCVVpfRXdsMzF6VUdodUFyeEk2LWZHM3N4RV8wNV9UOXRrOEtnRV9iY0Z6dzBScEZpSld30gFyQVVfeXFMTlQzeDZtdl90NVQta0dQeTQ5b3QzZzNsakZ3ZWlJcHVVTERxQ0F6cXBIdjA0OXpDZzJvWFVNLU5nTTF0bml2Rlo0anBmek9PM2U1aVpXZkh6UElXNGdCbzR6ZDZfZ1RVMmkzdlY1c2N4TTlB?oc=5"
+      "t": "[장중수급포착] 오로라, 외국인/기관 동시 순매수… 주가 +17.50%",
+      "src": "뉴스핌",
+      "d": "12-14 10:19",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SUlZkR2JrcVUydFk3ZkNkLW5obTk3T3BsRmwwSmZrM2ZlUVRrZFZrWG5fOHVvaENiWWhvY1FnTkpWaGMtYTFsQjhib1pLM3BnUDRTaTAybzlndURE?oc=5"
      },
      {
-      "t": "[마감영상] 12/15(화) 관심종목 11선 — 엔키화이트햇 박스권 돌파 22,000원 매수",
-      "src": "네이버 프리미엄콘텐츠",
-      "d": "12-14 20:37",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd0g1TGVybWVZZTE3VlFLRUV3UzdBUnNDLUltLUVBNXV1UEdndTRrRVQ5cV9sRnlsV3lWV0Rhc29ielBkMG9XY3QyNFVKLXpmSG5XOWRrZGg1SWxRekxLbWV0Z0s2bUhIQ19PajNMeFA3Qy1QdC1xX3pRcUYzOFdHNVFRMVNvVEJYMF9UcnlBdEw?oc=5"
+      "t": "신발꾸미기 크록 샌들 장식 파츠 세트, 오로라곰돌, 1개",
+      "src": "toss.im",
+      "d": "12-13 04:37",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBkajhEcTNWTWw5N2xyMmZCd19OS0FsczlqbkJlX3FJZkVXaEJGWVRlYklHWHN2eUFoZUZlU0pMVWw?oc=5"
      },
      {
-      "t": "일손 부족이 키운 기업용 로봇 시장…내년 71조원 규모로 큰다",
-      "src": "지디넷코리아",
-      "d": "12-12 11:10",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NaHlHZGtMaThOZUkzdGM4bnN1R1ZMZGdJX1VjXzdCVnk1YXdjbFMyRzlCWDhWU1lYbGd6SDdSamwwZk5vSUhDMWdnWDYzVDhUdWFSRjln?oc=5"
+      "t": "오로라 거래량 33.3배로 늘어…종가 2만300원",
+      "src": "비건뉴스",
+      "d": "12-15 02:13",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16c3JKbFlmc3owV19zb0ZlQ2RxOWhCT3hscTNON0tXaHcxQ1ZFc0R2LUJJU01fS2tkY2k0YkZER2VSYUhuTmZCQlRaTUFPZ1dobnBOVGNOUWtYSHN0MnpIOXJsT0ZHQQ?oc=5"
      },
      {
-      "t": "[아침뉴스] 12/14 제2의 레인보우로보틱스 찾기 분주…삼성 인수설에 관련 테마주 '요동'",
-      "src": "네이버 프리미엄콘텐츠",
-      "d": "12-14 08:25",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRHVCbE4tWGUzQXo2NHRGZThONlNwaXJmdWJaWUFYVGViUm1qNVdXUUVnYnNzQTQzREpNOHlfMGowcVJub1E3OFQxZTVNX1dORG1CSnpnelRDU0FmXzBmTFVUREhPM1YxMC1PSGRyNjA5ODE5X2szSWNOMnAwV2dwTzN3NzUxdFVtWk9aYzdQckY?oc=5"
+      "t": "위크앤드 서울, 인스파이어에서 ‘오로라 크리스마스 마켓’ 개최",
+      "src": "핸드메이커",
+      "d": "12-14 09:45",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BQkMyZllVcjlhb3N0b2FkMElGdDJCSEkxNUxMYUVrN1BfWUhYZWFEM0N6ckVCa0U1RjU3ME92d3lSY0VGc0EtQVI2Mlh6bVBsaXRFQzhMdXNUTGFrbkdYaERYQWpJbkHSAWtBVV95cUxQMlFGM3lNNnNpd1cwWk1NaHlybGFfYTJPS0VlUzJIdWUxel9BZWFvM0JNNnRYVm9sMVdUZ1VFVDJ4Rlk1ZlAyMWMzZk9SRDhfbURyaGJsYzdPU3czbVFlcERjVlZibVJxay1PRQ?oc=5"
      },
      {
-      "t": "허쉬, 해롤드 싱글턴 3세 이사 퇴임 발표",
-      "src": "데이터투자",
-      "d": "12-12 06:14",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEOW5PY3VPRlZmX25RbFRoNXl1MXpKSXBaNUQ3dlhQWEFYNnhUR1NCYmM2cF9kLUdYS09iVWhqTUhrQUhRLW5GcVJmaVhaWjVFRjNVUWszb0lZM2RrTGR5ZDdBOXc0RHZpS0dPZThpTkdxZGs?oc=5"
+      "t": "위크앤드서울, 인스파이어서 ‘오로라 크리스마스 마켓’ 개최",
+      "src": "한스경제",
+      "d": "12-14 14:59",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lQWZqa0txWHhUVVJnSUlmV2hKcElYOElIOXdqeFVuNU15d2Nlb2IwTnhDOW90QWJVa2dxRmdxV2llZnN0UUJ1MnMzRnlrOTVQLUg4cU5LZ0JRcHFjT1JjQjQ0RXk5bXlqUUJn0gFvQVVfeXFMTkFGQVl3SG9TS0hWck5oY0ZZak1rQVM5enBBcU1ZcHFnYXYxaHFtNnFvdzFaT185blBSOURfUi0xcGZxSHB0TXZpTXZwNl9sSUpEX084YzZ4ZUF0dzVpNS01QktOVDZXN2JYMjVvTGFr?oc=5"
      },
      {
-      "t": "링크홈 홀딩스, 샤오위 리 이사 사임…이사회 6인 체제 재편",
-      "src": "데이터투자",
-      "d": "12-12 06:10",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zNUlsMV93QUY1U0czd191RF9DV01pQ19fS1NpN2E5ZVFCNFBlWDlkazJDa3RieTdxSmhFOFhTN1Z5SXNkX0ZrZmhnUGxaVlg3T0hlNU8yT3lkcTFaNHYwRUMwcDJSQ09UUk16YlI4ZnRqS1E?oc=5"
+      "t": "밤하늘 수놓는 오로라처럼… 국악관현악이 건네는 한 해의 '선물'",
+      "src": "광주in",
+      "d": "12-14 00:21",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UQUpSbkxxMUtjano2S1dEZm9pY3R4QkgzNUhuV1k0Zm00RlNUZzVJS1UyejY0OHJ5eWFOcmdQMzNxczlQTGx5QVVxQW5UUDlNcXB6QlhIdVd3QTlYUTBXZ0wzNkppbDNITmpkSA?oc=5"
+     }
+    ]
+   },
+   {
+    "code": "027360",
+    "name": "아주IB투자",
+    "mkt": "",
+    "px": 4080.0,
+    "chg": 20.89,
+    "up": false,
+    "amt_eok": 971,
+    "mcap_eok": 4743,
+    "sec": "기타 금융업",
+    "dart": [],
+    "news": [
+     {
+      "t": "[고래사냥] '티이엠씨·아주IB투자·에이디테크놀로지'! 내일장 고래 종목은?!",
+      "src": "MTN 머니투데이방송",
+      "d": "12-14 22:24",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pNVNjZ09mNlhyWmplaWhNUU9VOW9QaEVfaGpyNXNUMjZKWjlIc1lWTEw4TkdPNTVIRzBMVDM2dFRFUUlHZDJ2NUpsS1NXOHEwRmpKaEgybDd6QVp2?oc=5"
+     },
+     {
+      "t": "[특징주] 아주IB투자, 창투사 매수세 확산에 급등...운용자산 2.5조원 국내 톱5 VC 부각",
+      "src": "와이드경제",
+      "d": "12-14 10:51",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lRU9hYlZubUJUZnMxeUEtVk5lcEpGc3ZjclFQM1RCN1FGOFA1OVJqOVRUd1FBTUZJNnk1amozQl9LSFBXRFM0TWRBa2JnRHg2UXNBeUpvaDM3d2w5dlpYTWNuUlktZnFqWk5Pag?oc=5"
+     },
+     {
+      "t": "[특징주] 아주IB투자, 장중 19%대 급등하며 4000원선 돌파",
+      "src": "재경일보",
+      "d": "12-14 10:22",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZRzNGbEt3bms1ZjhXRjQyZUEtdVJVX21MNnl4bFg2cmhuOG1PTk1aRmtQa1duWlVfRE5qWXd2OEVVakNfWG5iMWFDTQ?oc=5"
+     },
+     {
+      "t": "딥엑스, 수은서 200억원 투자 유치…시리즈 D ‘순항’",
+      "src": "매일경제",
+      "d": "12-14 15:21",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vaHplaHZRc1NRb0c4ZTlBRXdQUWozOW52ZXdZQVVLMzd0ZWJRSXg0aUVacENnSmlMWUM2bF8wU29aSW9oN1lKckhfaXViT0FCVC0yRTV3?oc=5"
+     },
+     {
+      "t": "[특징주] 외국인 삼성전자·휴림로봇 매도…기관 항공주 매수",
+      "src": "뉴스티앤티",
+      "d": "12-14 11:40",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HbFVWWlA1TlpkdUl1NEtNSzY0RjAzWm5sTVhrN0xPSVdDbU5jZmxfbVJ4Y2JXVWFJdVdWNGtUZEE3dnpKaWQzZFBzVENDMWV6MVRwN29yM0h2R3NUWDA1ZldlM3BQU2JadHc?oc=5"
+     },
+     {
+      "t": "위성·발사체 밸류체인 들썩…모델솔루션·에이치브이엠 '날개'",
+      "src": "핀포인트뉴스",
+      "d": "12-14 15:34",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MN1FLY05USEM2TElJbGdhVV9TMFlkMHlqUnJlSUdEZnBtQlhwNnZ1MzhJLS1yVTUyWloySk5YRXFKRFlCZ3BrVktWSjREa0MxVUs5akc1bzJhQkFNMFFZdW9SWGpuYUFoeHB1WTdYd04xOUHSAXdBVV95cUxNSUhicGpwSmxuVzA1UW5QUGhqNDBtMnJGYXNJZEtBd1lMNkktRWk4NkJUQ3FqOTBlUFY0OGIwaWJROGFxRU5YYjNkTnpEYVV1RXRIZjhTNkUzZmZzaXRnWFNlMy1XQzNQVHZEOUpHUkdmSWZ4TzlTWQ?oc=5"
      }
     ]
    }
@@ -543,6 +534,12 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM2JRODJwa3ZiUlRqNUFweGY2YzhaNl8tZldhWm9fVFBpMWRDOGZoaS1SVjlJUTFvbjNNT2lXZGtQYlRvR0VWX3QzaFNwMjlkNm5XbXNrT1dCcGU5cjdid2g1WWRwcDdCc0xjbjJUb2RRZVlTcjFXT0Nrd3RvaXpkbklxRjR3Ujg0MEpjejA2YXc1dUNQUU1j?oc=5"
      },
      {
+      "t": "Why Did Pasqal Leap 29% to About USD 6.20 as Quantum Stocks Led Monday's Market Movers, and What Does It Mean for Pasqal Holding (NASDAQ:PSQL)?",
+      "src": "kalkine.com",
+      "d": "12-15 04:30",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNTGZ1NEgzcWtUb2V0cXpWcm1mcVFjSUN3blE0YWVHdnRQWEJGUzRWSmJQaDJpTzJ0WkJTZWF5eElYUVBfd2R0bTBudll5MjFVVlJybVNRVjNQX3Jnb1ZpTnpmUzFyVU9RMFdxMWtLOXFrT0x1V0RTRFJrNHVXOEt6eGJRelNvaXhYMjB4R2JWLWplOFpXVTBvdE1RR1hBWWxBWUlVYXFuUHh0OTI4ZGp4SFdlWmNhRXBXdGlHMEpuM1U0UERYMzQ3QkkyOWNZQm5LUE4zT013ZTZja3ZWa2FzdVhyTzFiNEM3ZHFqVkJ6aGd6WEhPZzhNWlZXdHZWSjlf?oc=5"
+     },
+     {
       "t": "PSQL Jun 2027 5.000 put (PSQL270617P00005000) stock price, news, quote and history",
       "src": "Yahoo Finance Australia",
       "d": "12-13 22:02",
@@ -565,12 +562,6 @@
       "src": "kalkine.ca",
       "d": "12-15 04:52",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS19rMDQ4YjFDc2p5cGVlVThHZGZCVGRoeGIwMk1EOEZVLXNwWjQ1eGQyamQ5QTJ3cEdQWXJRVjF0elNaMzdUTklTWGlpRG1RM1JsdlZHTzVVbXp0OXQ1Z2hsbXI2QjU0alJVSWNsOWpjTnp1ZE5naGZZNzNRQkJvZFFBWjVEX1lSUG1Db3k5VzdpdG42VHBYUlh6WTV2LXVkcDhQTkU2RUhZT244Qnd3amRkd0JGRWNTckRoNXBrcmx6LWd4OFRKMEZPYWRrNFZWLVZMZg?oc=5"
-     },
-     {
-      "t": "Which of the Top 4 AI, Quantum And Crypto Stocks Carries the Strongest Catalyst: SEALSQ (NASDAQ:LAES), CleanSpark (NASDAQ:CLSK), SharonAI Holdings (NASDAQ:SHAZ) or Pasqal Holding (NASDAQ:PSQL)?",
-      "src": "kalkine.ca",
-      "d": "12-15 04:52",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNVVhIYTZVY1ZCY05EeFNYZ2dwVktYalN2NUZsdmlXMF9ZOV9oWEh5Y2tZVkhVeExHbEdBaDNqdGlKeXZnZHVrSVA3TzV2eHVOQmkyZ3JTNXpPLU9tX1ZMSmtwQWtsUmFSamxjR0w2RG90TkF0aGNBMEpWbThfaFZ6ZWtFc05XVE5rc05ESkxCZXBnLXdIN1ZFUmc1eTJ6dlE2Tko2ME9LclZQMzFpclpMdFpncjRrWkdaNVQ0Rlk2ZFBEcUUwVWZEWGRfenpoVS1CYUt0WHMyQjlqbTJYTnk0aWhBNHc1TmpaVkU5bGlJdmNia2JuN0ZIMm14dGNBZTBjeHZtMXR1MnhxcnBGQVFrR0xlck84TlFTR212VXdPOWZuVkNNUFNIR0daenNEM19VTjdUMGNMT25Oa09tQ3pDQm9MSjMzZTg?oc=5"
      }
     ]
    },
@@ -592,12 +583,6 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY1NaUXVvVkdaNWZ3cWNCSFhibUNUdHpUN1BMN244eXFiWUhadmEtSzMxRjlRTG4yblNTdWdMT0VPWjZveFdCSW01blhZLTNkRlRKNzFyUkRsTVBmQjZXd0VjLWdIVUlVUmtaSmZaVWtyV3hGd2tzR0V4Zzd3LXY1Z0FOV3ZXRUlXOFlRY0ZobkVpVVU2ZW4wdlcyc3M?oc=5"
      },
      {
-      "t": "Braveheart Bio (BRVE) Stock Jumps 15.2% Today as Biotech Peers Barely Move",
-      "src": "GuruFocus",
-      "d": "12-15 01:40",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVzNLbElmTTlpMEdPcUdCTVhSSHNJWDlFdUY4Y3VBMTJ6X1pMS3MtaGZLeUNVZHVaQ0s4NHl2NDI5ZmFoVE55Unc0ZVhzeVpmaUd0VWo1UkNhVWVqamZfdjNlQlJtbnBXS0lMc2hsYy1tSTBQZktkN2M2OTVwbDJvUHFYVVhuZTlkVU5KUWI1d192Nm5SeTRqek80UUlnSy1mSnhBOF9PMEFwUkI5UFE?oc=5"
-     },
-     {
       "t": "What Is Pushing Braveheart Bio (NASDAQ:BRVE) Higher After a 23% Gain to About USD 33.83 on Monday?",
       "src": "kalkine.ca",
       "d": "12-15 04:52",
@@ -610,16 +595,22 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOXZlMGxEUG14MjdnelIzRVNDTlJrY3pvZm54RXJmUTlMeENDdVo4V1ZrNVI3OG9HcXh0cmI5UmVOM0lCXzFXTzM2NWVYM2FQQUhzalJGMzVxQVkyek4wYXdHc0xBMTA3OFhkQUNZaHRQSENpaHBuZER6dGppcGFrTzhnMkNpV19YV0NYQ0gxbk5acDFteEgzVlNsYmdfejlNajBBZjZGQ1RPTWRqZlNiaUI2cTV5Wmo3SzZlRWFB?oc=5"
      },
      {
-      "t": "Braveheart Bio (NASDAQ:BRVE) Stock Price Down 8.3% - Here's What Happened",
-      "src": "MarketBeat",
-      "d": "12-12 05:45",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmg4SmNOemNLZzMyNlZ2OFhVdm41OEhwUjFiTEdpWm1jYThQSmMxbE1zT29wb1paZXdzd3VHSktRV2xaSHVLbm84Ynk2TldUWTJac04tR3VIdVJYYk56OEh1WnBxaFhxM29yVTcxc2ppTjVaNGd5dHN4MUMyLTNrTGVWR25vQ0pub1ItTEVuN1p2cm94anBFNDVhanozczVMZ3FTTF9pYmpmcmxfLWhtVWRZaU9JdjA4bnpGWkx1N1MyczZl?oc=5"
-     },
-     {
       "t": "Braveheart Bio, Inc.(NasdaqGM: BRVE) added to Russell 2500 Growth Benchmark",
       "src": "www.marketscreener.com",
       "d": "12-14 17:51",
       "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOYVhtSkpDX3FNemx3MmM5dWRyT21QS1BFUzJxdWhrWUN4Q3ptZkozd1V5RFJqNWVTb3BVWE8zOGVOcElvekpZaVJXcDB5UnpMR1ViNl9PQUxwa05OeF80cnBrMTlnTE5rRmIxZjVTbWlQLVl5UjR0TzFraDdqLVV5b0c2cmt0OTNrdnJRSXYxVHk4WXY3X1JSNFJvbWpEUGRDT3JNeTVDZXVuTTdqQ3dtVVJsMDRPRzVXVS1UdGpGVHMxTzRZcU5mc0ZLdW9wNmgxSmIwQl9KdEhHQ2tpc1Bfc2VPNV9MUDVOckVNcmMzNXJ6WWp1d1k1VzRCem9QZG9pVURCRkJ5WGVrSnBLVWtKVzB2QVhiLUVtTFlnNXZSNGttSVVpUXliYlotdUFzYk56R3dTcHNZYnBLRzQ1?oc=5"
+     },
+     {
+      "t": "Braveheart Bio, Inc.(NasdaqGM: BRVE) added to Russell 3000 Value Benchmark",
+      "src": "www.marketscreener.com",
+      "d": "12-14 10:31",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWFVTUlhTNDhCYXFQZlF2bWZSUXZBandqQjVYekVERlF1M1E2RmJFNWMxcVNyRjZyMTM4ZE9mQXR0QUdqMldhN0FsM05OQmU2YWpjMXpRRXcxTzFNem44ZzgxQ1pISUIyaHVZOXIyaWkydHRyUVRCY3hZR01hbzd2d3ROcHlxSmkxbXg0NkVIWDNXX29Ua05QejdBNWJPb3pCNTNaWmlDQkpRNVVGa2NSTDBZeVBGX2xKM29na05wVW50Z0hRX2pFaUUyWFlGaG8zaUh1VGZZMktiUjBnUWMySDJrRjlySEs3OFl1SklsZmkwdld6WEg5NlY5UDhsSmpScHN4bTdtSktzeG1TeTBtSHFKdUZJMks4cUVERXlNTU5hRUlXMjRuTk1faHpVSHVqbzJxZXdYZjJNeW8?oc=5"
+     },
+     {
+      "t": "Braveheart Bio, Inc.(NasdaqGM: BRVE) added to Russell 3000 Growth Benchmark",
+      "src": "www.marketscreener.com",
+      "d": "12-14 10:10",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxORV9jYXc5cTBVdFpiVnN0anZIemR4Zk9DRkU3X2JVcUpxMWxva1ZRYTBEOU9WOUpsWnp2aE9zeS1nbkxYR3dncExpb1pQWFAxNVh3OU1GdldFVC1zS3ZFbk5pQ3I0ZmVqbUxjZzI3SHVpSWItOUk2c0xMMW1vU2lvSHJWQU1BU1Nyb1VhZGh2aU5VaXNMZTFSQlRDZ2N3eGZpMWZ6bjF6dERqRlR2YVJkbVduMTk2Y1o1ajVUQVhYX093Z2FHYmlWZnhXc1hYVlRyRm9mTV9SRGtxMXFORlRJeWhDSTBFTUlxdHB3TFpTM0pwQldma2pBRFp4aTdvbHNDRHBOVEJ0TGhFMXMycFR6QTNRODFVdEItYmZ5OXRhMGRBR25CV1ctNnpTMzFST0plUzQ5Nl9lalFWTnRu?oc=5"
      }
     ]
    },
@@ -641,22 +632,10 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXkyaGpvcUQ0UFpBTHFaeFNvRmFkT2VRRXpWUl9pd0RySWRreThKZTg5S29EcXpOZ203WUpRTC16cEVRRTUyYllVTVk0M01leFk3YTdhTjFSSjdxRmE1UVRnNlVNVTAzSktkcUd0aXVjOWs5UWd1NjFzRzZ6amhnRTlLQzkxYVdGc3J6WnMtaG5QT1pVcjFfS2VB?oc=5"
      },
      {
-      "t": "IQM Quantum Computers advances 10%, renewing gains after a recent swoon (IQMX:NASDAQ)",
-      "src": "Seeking Alpha",
-      "d": "12-12 05:43",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaWd6am5pMVhYellUT0NVbnFsaTVRSUJnVzY4UE9wSk40c3pHSExCd3I2eTZIMDJ2WlpmOHJLX2pFN1ZoYk5adzVxeWRuTzBNU240Yl9sZ2RJcWxDdllFVVhaTUhtTG5IdzR2SmdBdGVGb0drdlZkdlRiOHRyWWJEeVdFbXNHSWNRSWZVTktQd3hQRUtXQ2lOTFpaQmpyZ0xMQXNJVnVjc1VEVG8?oc=5"
-     },
-     {
       "t": "IQM Quantum Computers Oyj (HLSE:IQMX) - Stock Analysis",
       "src": "Simply Wall St",
       "d": "12-14 03:50",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYWg0UXZPYVo2bVhMN195ZzY3UUNuY2VIR3hpangwTWpuUEdGTTBIYU14dWpNYlozYjNUZGhlck1nZnZvWU5TS1FPR0pBMHhGeHlremowN3V1eF9OQ2g4VEh6WDlhcDFva0xQYnhkREJBTTU5QU9mUWFtc1N1bVhKT0R1Q2s?oc=5"
-     },
-     {
-      "t": "IQM Quantum Computers Oyj (IQMX) Stock Price, News & Analysis",
-      "src": "StockTitan",
-      "d": "12-12 06:01",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nbzBIYTN5S05DWkdyT2VLbF9CUG4zSnhrVzd2bHdzUW5hZzhrVVRGdnJXVTZrMVBsV3BoT2x3VENGT3hVdU1wNHFXR3JQOERpcmtj?oc=5"
      },
      {
       "t": "IQM Quantum Computers Oyj (IQMX.HE) stock price, news, quote and history",
@@ -669,6 +648,18 @@
       "src": "MarketBeat",
       "d": "12-15 01:06",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNDSTFHTXk1MklpaGFQeHBwaFpPMm51UWdGWmwyN0NIXzNLYzJBMkhqd0tWUzdpNmRScWtCVS1KWGhDbktiOWFhTVN1QXJQVjhiT1RaZFdHc1hhV2R5Y2FDel9nenliQ0FjczhKLUdqZnZmeDB4ZjRIT3ItQ19UUlJHREJhVW8ybmFTVEpHQXQ2ZGpBNFpwZXZ1VDdrYkZOcEJIeHRzYUhVelktVS1VRW1QNk5KX2Y0YkE?oc=5"
+     },
+     {
+      "t": "IQMX, EUR 7.86: Kuerschner sells five and a half percent at the bottom of his own chart",
+      "src": "Quantisnow",
+      "d": "12-12 07:32",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTDMtTzhEN3NtM0lvX2RxU1lHWHhlT2dndGR6SFZ0RWZ3ekZsYUhmNlN0bmppZXJYRXRXOVUydndGbGRUM3owVlk4X1FPb3A2QndjR1UzYlhDemYzT2s4a3VQT19uVGYxLUVRcGxRdkJPczlDMGhBaUJYRnR3djlsSFdTSEpUaGhvdFdrb0tBZkdHcDl0Z2UtZXZ6X003VFhCXzZ6ag?oc=5"
+     },
+     {
+      "t": "US Gap-Up and Gap-Down Stock Movers for Dec. 14",
+      "src": "ChartMill",
+      "d": "12-15 00:30",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPajNJNlBra0Y5eVFpOEFHRTJ5c1QxcnNTbW1NQ3JKcWdpNFc1Y2JPMzZ3WlBteFlqVXByZWpRNElIelExQWZyeWNHaEVEZHF5akJra2FJaFBDblhKUU1nbUQybDRYcVF4UDEteURzZ19xRjVSTHZfLTA0eDJjMm9mU1JudXFUakxpa25ZU3JqT0RueFJQVlFiTlBUWmNicm8?oc=5"
      }
     ]
    },
@@ -733,12 +724,6 @@
     "ind": "Biotechnology: In Vitro & In",
     "news": [
      {
-      "t": "ORKA tests its $115.52 high on yearly-dose data; a breakout opens $130 | That's TradingNEWS",
-      "src": "TradingNEWS",
-      "d": "12-15 02:46",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWhFbGdCVl9OU0pGejEwaFg3RTFzTW1heXVPX0xRbUFCU1NPd01fQ1dpTUY2VmU4R1duM3ZwNVRLMHNEWVhHdmhST3dQVkRYdHJDTkU2ZkRuQ2JQODBpcmpGb1Q1aWZUTUJ5V2M5dTlfZ2tuTE5kZ19NZG9kazQwS05aa1IyOW1tLXh1T0lnWlBFX2pXWDN5aDdzYWlkT0ZYaGIwZjJvWTJ3YlpaWlFkTkxYQzJiRFAtUDNkdmdYaU52QXc?oc=5"
-     },
-     {
       "t": "Oruka Scores A Whale Of A 'Home Run;' Is AbbVie Drenched?",
       "src": "Investor's Business Daily",
       "d": "12-15 03:04",
@@ -763,10 +748,16 @@
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQV2hHYkJRNXVLbWh6aUxncW92dmdpSTRXQXFmWG5BNVl1NmUzMml1RzZ3c1RVWm45bWtabmNsNG5WSXZBd0JvZk5UMThKTHdQRGluQVhWRDcwSXY4UDdHZGppTXJxYVk4RDRtQmgzZUJVeTNjYnRoM1FOVVRWTmNmM002cWRKVDBmZXRxWHBmZXhKak0yeFFjUVgzZkwwR3pybHRoNFBkYzhfeGVnSWJZc1VabzdEcG5tNGdUWms2UDRFeGw4UTJyZ05DRFR4RkJaaXZsdWVGNlR2d3pfU2Fzc2Q2cW40TkdKTk1jMGZ0UEFhX2Z6MXc?oc=5"
      },
      {
-      "t": "Why is Oruka Therapeutics stock surging today?",
-      "src": "Investing.com",
-      "d": "12-14 21:56",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcllkTy1hR3U3enhjQ3VQNDkzTDFMLWcyVUtzNkFVY1BablBUUXcwX3dxTjZhSUhOOEFiNkFDUVJEaTFhQnVGRno5WENjTmpiWHBNQ2Z6Q3lVSk15SVlIRC0wVnVubHBXU0ZJZWxvYVdXR0tjQkxJVXg5YUNpSnVWb1FIU0pRU3g5VV9VZXZwSDQ4UGIxcFJLZVJfMmJtajUyQi1lSjl5LTJLcVE?oc=5"
+      "t": "Oruka Therapeutics soars 23% on positive one-year psoriasis data (ORKA)",
+      "src": "Seeking Alpha",
+      "d": "12-15 00:35",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY3hWaXFSbktjaUZiSkJ4bnNIcEd6eFZ5SFhEdjk0SHYwZjQxeHc4anRsLVNTb2tGb2lwcS1nZXNJa1RaM2VZNG5zYkFyOUhFZGl0R2gtS1J2OWhiLUxIanNZVVltY2pMWGRnTHo2YVNzMG9vbF9EcUpURHRfVTZLNHRsZkNIWktwb2cxLXVDR2x6cnpfazU5WVJZLWVrcDRUUE1N?oc=5"
+     },
+     {
+      "t": "ORKA Stock Hits 6.5-Year Highs – Oruka’s Psoriasis Trial Data Exceeds Clear Street’s ‘Bull-Case Threshold’",
+      "src": "Stocktwits",
+      "d": "12-14 22:47",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQWhQdnBQTzVHRVVqQzdLOGF4amlHMEd6UWlkNEEySlFraFlnX1RsQ1JydWdJNGR6eXNjR1owVG9GeWNQa2VZZHBFYWhrbG10TkUyX2lzeXVlTG5UdUxqd3F1NFNJM203VEM1VlRIYmxDb0tsV0xTeHVyUEJESW5pRzNCS1VkelB0SGVLMUQwcjVJVVVkMHFIZWxhMGlNVGE0SUhyOEEtUFZTaUJqZUkwdGxJMldjeER1UWp3TjkxMGk5dklIU1BGUnlvZ1cyTUpqMXh0QjNlSlFhdUdjQUN4bUJleG5DOWFLWW1Uak9qZjhaNWcyU0ZXdEln?oc=5"
      }
     ]
    },
@@ -789,9 +780,15 @@
      },
      {
       "t": "SEALSQ Corp (LAES) stock price, news, quote and history",
-      "src": "Yahoo Finance UK",
-      "d": "12-12 12:50",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9haUhQMGI2VWtlY1Vkc2VaalpWd2Z1OHoyaTluQ0hKRXZUbnVaSU9lVjI2WnU4cjZSVHRZam5YRFFfdXpkdG5sWXlNZXpRMGgtVnc?oc=5"
+      "src": "Yahoo Finance Australia",
+      "d": "12-13 00:14",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QZHNVZTlKTHpFVG9RQ3llX1ZxWFR1dG1TX0VrMlZ3WXd4bTFiZHFWd1lITmk2QnZ2UUE3bVBjN1RMTnNEbTV6U2N1WlJhUmNMeHc?oc=5"
+     },
+     {
+      "t": "Which of the Top 4 AI, Quantum And Crypto Stocks Carries the Strongest Catalyst: SEALSQ (NASDAQ:LAES), CleanSpark (NASDAQ:CLSK), SharonAI Holdings (NASDAQ:SHAZ) or Pasqal Holding (NASDAQ:PSQL)?",
+      "src": "kalkine.ca",
+      "d": "12-15 04:52",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNVVhIYTZVY1ZCY05EeFNYZ2dwVktYalN2NUZsdmlXMF9ZOV9oWEh5Y2tZVkhVeExHbEdBaDNqdGlKeXZnZHVrSVA3TzV2eHVOQmkyZ3JTNXpPLU9tX1ZMSmtwQWtsUmFSamxjR0w2RG90TkF0aGNBMEpWbThfaFZ6ZWtFc05XVE5rc05ESkxCZXBnLXdIN1ZFUmc1eTJ6dlE2Tko2ME9LclZQMzFpclpMdFpncjRrWkdaNVQ0Rlk2ZFBEcUUwVWZEWGRfenpoVS1CYUt0WHMyQjlqbTJYTnk0aWhBNHc1TmpaVkU5bGlJdmNia2JuN0ZIMm14dGNBZTBjeHZtMXR1MnhxcnBGQVFrR0xlck84TlFTR212VXdPOWZuVkNNUFNIR0daenNEM19VTjdUMGNMT25Oa09tQ3pDQm9MSjMzZTg?oc=5"
      },
      {
       "t": "SEALSQ stock surges while buyers dominate the short-term trend",
@@ -800,22 +797,16 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOEIzSUUybHBvSjBUWllEYk5wcVVOMEQxQ1dndUU2M0V0R0pfSVlVVEtiV0dvZUhEMDFadzhfbG00a1FMNnNYUXZFN21mVzZnQ3c1Rm1Ba3cyTXR6aGhUOFktYk9LNnR0VEVxakdQbXQwQ1hnaTg1Slhxdkk5eEYwbmQxZnRjcVNoUXd1Sk00VzY?oc=5"
      },
      {
-      "t": "What Powered SEALSQ to an 18% Gain, About USD 3.96, on Monday's Movers List After Its 2027 Revenue Outlook and Texas Instruments Pact, and What It Means for SEALSQ (NASDAQ:LAES)?",
-      "src": "kalkine.ca",
-      "d": "12-15 04:52",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNTDcxX19rQVQ4Qk5kd0VCSEFwQzY2MWtLMGVDTFpLVldEQmpGdFY3bC1DMTA4NkNKanJuRFFFbGRBR0FHcEgyNWxjamdxMmFZNW9tRmFJSUNnU05WVnliTkEtNmk0S2pHcXFrc09qYVVyWngzRExnVkpNb01qdGg5V3FFWlA1b3IyQjY5UlQzeGNUTVRILVFSeXFETzhLNW5qNDhibEpNdjlPMWpiY2hfWFBDRFBRYm5oLTZlYk4ySVFzTWt3VWRQR2lnRVlEaGFRUnZZRWh0cl82R3drdGVseEpiSEs4ejEwTGRfa3JYbndCN05EaG1jdDJCYUctV1l1Uk9QNG9acUVqRXlzT0JFMjZkX1ZfWGhjM3FweVNRVG1YUDdFb0dvU1VBOA?oc=5"
-     },
-     {
       "t": "SEALSQ Corp Reports Receipt of Additional WISeSat.Space Holdings Corp. Ordinary Shares Pursuant to PIPE Subscription Agreement",
       "src": "Nasdaq",
       "d": "12-12 10:08",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOanMxR1RGVzVDZ09pTGozSHdlS1pYWnlaYTc5LTlDdDRqX29fN1dYVkticnE5Z2t5Yk9FVWkzVGFIaUk2aXU1T3Y1dnpXZ19RVDg0NFRuM1ZxRWFGQkRNcG5WM2FSeENxRWRkd3NFNVdYM0E3TENLejJQTW85Q19NU3JSQ1hJSERicWJ3dkJSUnN6VlliU3pSRHY2b0JRWVoxTlVZVGhhYmlFeHBiNzd5b2lNb0QtX2FwMk1SeFJTZw?oc=5"
      },
      {
-      "t": "Which of the Top 4 AI, Quantum And Crypto Stocks Carries the Strongest Catalyst: SEALSQ (NASDAQ:LAES), CleanSpark (NASDAQ:CLSK), SharonAI Holdings (NASDAQ:SHAZ) or Pasqal Holding (NASDAQ:PSQL)?",
-      "src": "kalkine.ca",
-      "d": "12-15 04:52",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNVVhIYTZVY1ZCY05EeFNYZ2dwVktYalN2NUZsdmlXMF9ZOV9oWEh5Y2tZVkhVeExHbEdBaDNqdGlKeXZnZHVrSVA3TzV2eHVOQmkyZ3JTNXpPLU9tX1ZMSmtwQWtsUmFSamxjR0w2RG90TkF0aGNBMEpWbThfaFZ6ZWtFc05XVE5rc05ESkxCZXBnLXdIN1ZFUmc1eTJ6dlE2Tko2ME9LclZQMzFpclpMdFpncjRrWkdaNVQ0Rlk2ZFBEcUUwVWZEWGRfenpoVS1CYUt0WHMyQjlqbTJYTnk0aWhBNHc1TmpaVkU5bGlJdmNia2JuN0ZIMm14dGNBZTBjeHZtMXR1MnhxcnBGQVFrR0xlck84TlFTR212VXdPOWZuVkNNUFNIR0daenNEM19VTjdUMGNMT25Oa09tQ3pDQm9MSjMzZTg?oc=5"
+      "t": "Quantum Computing News: IBM Eyes $30 Billion, SEALSQ Sees Up to 93% Growth",
+      "src": "TipRanks",
+      "d": "12-14 23:59",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVDRkdVJlWHBLTmVmRWd1NlBsUHZiZGRkNHJnb0NGQ0VXcEUxWk1ET0hPY0tHYkV5TUZqbFY4QzdOcG16WEJieEVDSzVtQy1FTWs0Z21DOFIxMHYxUjRVdWJBWlMzVDBmVnoyeVFicU9oRS1QUTBxRVgwWEZjRVcxQWVqWGlVZnlOUi1oNTBYYk92Sk9GQ0EzWEVTY0tCTThLTnc?oc=5"
      }
     ]
    },
@@ -837,16 +828,16 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXzA5T2JGZThmcUxuY2VMbmVvVl9sNnQzTFhMSnFLREwxWG5uS3ZCWm5SWjFldWRSUVJlSHpsQzUxTU5qb3dXSEhSSkg0UzBkNlh4LXRQMW1iYm9LY29Bc2pvbGI5aU9taldoSGdjc0FwN1NNRnB6T0ZneXh1eVFjSXVXNlp4aEZoclNrS0ZneFFqSXFobnJsVmNUajZaQm1zcVk2TDJXaVRFMm8?oc=5"
      },
      {
-      "t": "Incyte Hops On The Bull, Dragging A Key Rival On The Ride",
-      "src": "Investor's Business Daily",
-      "d": "12-15 02:20",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMzBRRUtid0NZT0ZzaVVpUVRNMVVBMmtSc2lSTThGYVZZdllJRy1FNTM1Y3pfZTAxaThaUXNoU2dJZmRhMEFMb0FvZU1EZUkwUVZuZ1Zxd3dKUWVUU0pUbkhTUFNlOF9oajFsekxEUk95UlNLZjFlbEgweTRXdGJ4b0F4ZW1LbGVIZEgtbDZfRmgwU042SUtLUlc3NFQyblRQcE5rRw?oc=5"
+      "t": "Why Did Damora Therapeutics Surge 14% to About 29.59 After Blood Cancer Data, and What Does It Mean for Damora Therapeutics (NASDAQ:DMRA)?",
+      "src": "kalkine.com",
+      "d": "12-15 04:30",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRTg0WVlnTjA2R2tUUXpaTXFRc1hhbnE5cy1FM2JJYVNyVHFMZmRtWHVkUjdWQnlLMzhDdnFsZDlJT2xMajdwNFgweHlDN25GbGxvYXBuLThCTVJ6ZFNKTVpVMnUzaTB5MzhkR2RicUFkWFJ1QmFyU0JxcHFRNUZYdU1JSGYzaU1sdFZrMnlqTy1SeDdzYXlNdGRxQTlqMDB1dDVBcUhjX2poZmtvTjcyM1BvZ1hHZndpUFdPb09zaWlRMFFsbGFzY201SE54cUxsUlJVazBJT3F6SG9EdGlxQWgwSUdYWHFzN05nc1hnUC1Jd0hRMVJzNjVXWQ?oc=5"
      },
      {
       "t": "Empowering Investor Success",
       "src": "Morningstar",
-      "d": "12-15 01:55",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qUUM0bFVwNFdjWVBwTFFjNDVPM2hQS1c5aEdaSTVXUFNhOHdYc0thTkotS1V4YWhjZXVlVU9ZcFMyLXIzVXVyT3ZmSktxZ1hjcmc?oc=5"
+      "d": "12-15 01:07",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOVXNlNDdxN1N6NmhwU0JmaEo1MXFxRW9wTnlNZ0lhdkFYM3JsdDRpdEcwdFRfT1BXUXluc01jTExlQlNLUHJ4QlBZcWVndGhaa2t4cGJjVWIyTWI0YXRoZGZybVpuZzRQQzZSQThRLWJ4MWdON2dwSFlLVkw2bnYxdGFSMmpKYmJqVExhRE8teThhRUVTMHVfbnBwaE5faVpsZ1JaZWNlMjRrRjRtUlF4RUZPNFlIcmdma2NaLWFoSzM3V0JOaVVLSjFUU2E1MHo4NV9ub1p0NW9TV19qc2ljOXBlTW04TjE4cHVNcWRvYzU1SGIzcEdBMGZkcEotekRhR045ZW1jUDNrcENhdXpjUm12M0I1VFVwZ1lHelpWa21ndUxP?oc=5"
      },
      {
       "t": "Perimeter Group, Oruka Therapeutics, Lattice Semiconductor And Other Big Stocks Moving Higher On Monday",
@@ -855,16 +846,16 @@
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPNTlFaUxwMWNIbktYWTBzUjBNbHFxR3ZtbnpXQkZSdGNvVENZcHRpLU53anZhZEVlLW9CRU9IbnZLRVFhc0pkdnFHMEwxX1hrNXJ6QXBMZ0FfcmthRDdhdGpmVW5DZWdCbGVzM2JXRi03Y2VjS3RiWmZaZFZVWjlKc2JXcmd4ZjM1RnlOd2JXaS1ONFVFQ1ctTkxrSjgzSXdxMm10cFUxVG9oNC1kWUIzMGcxeHVQUjZhcXl1SDktWWF6c3NkTlZKQ1RDY0pQX2o3MGpDS3ZZZlY0Z0hvWWlSV2xUdWtYdDNqVVhWcUVja1BGbElO?oc=5"
      },
      {
-      "t": "Corvex, Inc. (MOVE) Stock Price, News, Quote & History",
-      "src": "Yahoo! Finance Canada",
-      "d": "12-14 22:09",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ldEl3M1U4WHA1RjQzZFhKNm9IeDNoRGJxR2xZSjQ3bjYxeVZFTmZCYTZSM0tfaFBuNzB3bnpXYlp5TTlWejRnM2YwMEN1S1lJNFE?oc=5"
+      "t": "Why Damora (DMRA) Stock Is Up Today: Strong ASH Data, Analyst Praise",
+      "src": "GuruFocus",
+      "d": "12-15 00:40",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMTB4YXhhQm9kZ3ZLY1JINnlmRi0xanBXaEp2OC1KdnBjN0ZMWnVaT3VQV1oxMm4zTDFodmRYaHFDXzVpNVZ3QmlvUFB2dHdsWnZFTnU1b2UxblNsamJOU2FzOGNDZVI0YlBvbWNvcDNZVkJkNjlTQXMtR1NoTmZZNjlWdTNyYWk3LTBNRWhqWUNLZHdUaW9oRkN0YmJZNHU3X3BodW5B?oc=5"
      },
      {
-      "t": "Corvex, Inc. (MOVE) stock price, news, quote and history",
-      "src": "Yahoo Finance Australia",
-      "d": "12-14 21:30",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13X1FnOGlxdlFFTDc3c2NfVk5pNTNqb0xFR0xxazhVd2lkM2thZ0xucUNYR21TX3hRT3c0QVQ4Zk0tVFJMemFIaUlMR3c4T2d2OGc?oc=5"
+      "t": "Damora Therapeutics (DMRA) ASH Data Earns Buy Rating and $45 Target",
+      "src": "GuruFocus",
+      "d": "12-14 05:10",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUnB1WlZIMUxoMV9EQlVkVWx2bVpTaXY1RUVUbzhaTmU0WHhWMVVGOGJnU0ZVeGV4YUdYZEhYT2c0a05OQmV0Yng1QjZiRlctYjI4eEExZE0zM0FweWJGTmNEbC1CNnZ5Nnd4YzRGZzdDRUYwdWtwUmhHR0dfQlhzRTd3dEwxTnR4N2lqN0lwSHdUeHBYWnJhY1pxcDJWRGdVRmtaaUV3?oc=5"
      }
     ]
    },
@@ -959,10 +950,10 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTnMyZjUxV19MTXlhdlNiaU1nZTk2NmE3VkQ4YU1yaElUd3NjdkZzSm1iSHJGQjdBUXM2WC1YNE9tVFhudUpiYlZ0ZzhDZnpycHZyd2ZpZ2RoWEFBXzRMV0tsOTRsZWhBMU5fVTVmUDBDNnhXWmw3cEpURHBqemtKaFlwTXc5ZjA?oc=5"
      },
      {
-      "t": "(PRM) Long Term Investment Analysis (PRM:CA)",
-      "src": "Stock Traders Daily",
-      "d": "12-15 03:41",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcFJFSk0xN21pTE9nMXF1WmdVamZ5S1RNVjlBeGdVWG1hZlgzMVZKVE0xSU1mWUFQdllCTzA5VFZ1aDMwYmVNclR6d3Axb19FNDVvUTRuMkp5R2lxNEVwR2lyMzgyS1B2TlNsLXp4VnhRcllJYlIxd19teXFVRnFhSGJ0OTFxM3dqX1VLWnBOQ1RpajVhYmc?oc=5"
+      "t": "Perimeter Group stock rises on SmallCap 600 addition",
+      "src": "Quiver Quantitative",
+      "d": "12-15 06:20",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ1BwR2F1MUY3WlVwNXNtVnQzMnltTENDZTFZd0NGOWlhTmtwa3VqVjI2SnRaTU9GZnpfRU5ZcFhXRHJiNGJ6RFh2eENBeXhfX2IxZ3ZIWmlVTjlLdEVUQmMzdEFPY1FrWmVwQUJJN0tMdGtKNUplSjdsNjdraXBBYWtOWkYwV3JzbFJrT3BB?oc=5"
      }
     ]
    },
@@ -978,16 +969,16 @@
     "ind": "Other Consumer Services",
     "news": [
      {
+      "t": "Universal Technical Institute extends upswing, up another 12% (UTI)",
+      "src": "Seeking Alpha",
+      "d": "12-15 05:33",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQ1BkaDJKYW1CNE9hU2I1TkJWVVE0cHJNYnhUcEpBOXd5dDUxSzVrUUNpN3B6alVuMlpqM2pDYzhRZGtvaWhETmwycVRGbjk1NmxQWXBacXJic3VJa3pkVGVQNjRuNXdzMWNIS0YyXzktcUZGMGpsbVB0V2o2ZWpoblZIMHYzTnptRlc2ejdhVXFWZFhoUlNBdVNTSGRid0ltZllZdklvd284ODRHVU12TUtnOEZ2R1J0eG9TRXF4TUdkRmJXWlhXTVlLQVZ5eWIxT2NiMG5ybDRiY0lmMmlwd05JUjVFTmtzcFExVFAySTV2YjJW?oc=5"
+     },
+     {
       "t": "Patterson-uti Energy Stock Price Forecast. Should You Buy PTEN?",
       "src": "StockInvest.us",
       "d": "12-12 07:21",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfNlNYUk94OHBveGFLMW1memlfWVRwREczTVFaVTJMN3FOeXB4aVBiNDU2bEFwOGRmYjBxZWJodTlkYm1SejFGRw?oc=5"
-     },
-     {
-      "t": "Don't Ignore The Insider Selling In Universal Technical Institute",
-      "src": "Simply Wall St",
-      "d": "12-14 20:00",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWVFVMGM3dUZTdWZBbzRLbTNTSDJ0WGlRTGtsdkctZ19RTWFDM3lzOVFXUHpvb2RKWmd4NTREV1E0cHNXYzl6bXo1RXBwVl9rdDVzOHlJU1ZWUlpXU2YzY1BPVnVKbnlfbkNRQ1piQXBaOFBObzRSenpDRXVwekhxbUhZVndkYnp6MThhZnNCcE5uLWpQeWdsT2JxR3pTaWt4UWJreTlWOGN5WDRYbE5tMkc0eDV2LWNPaVBZTTdTVGhTLU5YbWJRMnFWV0phbHR0NlFfdGY3U0dpNGE5M2N3aGtZTXBCMlF2UWfSAe8BQVVfeXFMTVhuMV96UE40VGppR2tRb1BZLWhjcGJWcnlscjdHT28tcXdScVhJaThYLUhfWGF4Nm5CT21IZW40NVFRcG1jSFpfRG9EN0JPM1F6RElmTEJyMVhXenpmcFhCNkRhbnQ3eHZ3c1Bvd005Nl83MERHbWl2MVhGbXRRS0J5QUIzWXp4WkVJT3VTbTl4Rno0TDJsNVBKaDN2NGg0ZERfRXFwYUU5Zy10eUZUUUEtcVJFUFpwWUJpdkJncEZSeFRXM0t5NkNkS09aaDZkZUI2RUhYY3dRMHYyRkpoYmFubGpiS1V4Nlg2VzhqUmc?oc=5"
      },
      {
       "t": "Universal Technical Institute officer sells $236,168 in stock",
@@ -996,16 +987,16 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdU50a2dYaDliVTBYcjU2MVJGM2RkU1VWVFF6RW9kdC1Rc2lzdkFqZjVKZElBSEdsVTVpbmxsQk5JamVvNkZVbDRLVVlySllQbGNKVE9PUXpFeUhnRkw5am9DMWpjTDZhZ2hBQ195S1VfaVg5SVNULXZiVXpFSmxtQkRnOXh3WGNLY2xVTlhaNHJnODBxel9rU0NzcDdkZ0tlZk05TVE3V1o1SmpvNjViV0FzeFh6QWx2aFQwaHJlUHM0Zw?oc=5"
      },
      {
+      "t": "Don't Ignore The Insider Selling In Universal Technical Institute",
+      "src": "Simply Wall St",
+      "d": "12-14 20:00",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWVFVMGM3dUZTdWZBbzRLbTNTSDJ0WGlRTGtsdkctZ19RTWFDM3lzOVFXUHpvb2RKWmd4NTREV1E0cHNXYzl6bXo1RXBwVl9rdDVzOHlJU1ZWUlpXU2YzY1BPVnVKbnlfbkNRQ1piQXBaOFBObzRSenpDRXVwekhxbUhZVndkYnp6MThhZnNCcE5uLWpQeWdsT2JxR3pTaWt4UWJreTlWOGN5WDRYbE5tMkc0eDV2LWNPaVBZTTdTVGhTLU5YbWJRMnFWV0phbHR0NlFfdGY3U0dpNGE5M2N3aGtZTXBCMlF2UWfSAe8BQVVfeXFMTVhuMV96UE40VGppR2tRb1BZLWhjcGJWcnlscjdHT28tcXdScVhJaThYLUhfWGF4Nm5CT21IZW40NVFRcG1jSFpfRG9EN0JPM1F6RElmTEJyMVhXenpmcFhCNkRhbnQ3eHZ3c1Bvd005Nl83MERHbWl2MVhGbXRRS0J5QUIzWXp4WkVJT3VTbTl4Rno0TDJsNVBKaDN2NGg0ZERfRXFwYUU5Zy10eUZUUUEtcVJFUFpwWUJpdkJncEZSeFRXM0t5NkNkS09aaDZkZUI2RUhYY3dRMHYyRkpoYmFubGpiS1V4Nlg2VzhqUmc?oc=5"
+     },
+     {
       "t": "UTI Dec 2026 15.000 put (UTI261218P00015000) stock price, news, quote and history",
       "src": "Yahoo Finance UK",
       "d": "12-13 04:39",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0Y0ppX3VhZXRDbExTaVU3a1BPT2ltUWk4a1Q2U2d2d1pLVUxsbFd3WjVzOE1jUHk5NXdwM0ZOdHdGWTYxU2hBZ3ItdTRwMTNPR3o4NmptdUhkQVprcUNSVlFmcVE?oc=5"
-     },
-     {
-      "t": "Patterson-UTI Energy slumps 10% amid energy sector decline (PTEN:NASDAQ)",
-      "src": "Seeking Alpha",
-      "d": "12-12 05:33",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVWo5RlZVa1p4bGdGYUVDc3ZFOEZyMFR3MHRmZHhvTnZPa0FuUWtBNU9sbFpTRWh3X0dFYjVzMkp5bmh3MVpZaDYwRGs4NVNrc2QzN2c1RGFab0ZGenVSWmhibHE2NGc2dGhUVDlyTkJ5VTdVN1Q4SVEzQVZxOWNONlZQa1h2WVFaQ1RneEVaYjg4MmpzUGFFZHUtTQ?oc=5"
      },
      {
       "t": "Universal Technical Institute (NYSE:UTI) Shares Climb 8.3% - Here's Why",
@@ -1303,6 +1294,6 @@
  },
  "log": {
   "krx_err": "RuntimeError: KRX 목록 칸 없음: ['ChagesRatio']",
-  "dart_pages": 21
+  "dart_pages": 10
  }
 }
