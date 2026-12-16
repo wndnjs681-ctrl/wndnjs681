@@ -81,8 +81,18 @@ def check():
     print(f"markets={val}")
 
 
+def kr_due():
+    """국내 장 마감 종가를 아직 안 받았으면 True — 이때는 미국 마감을 기다리지 않고 바로 국내부터 수집한다"""
+    want, _ = last_session("^KS11", KST, KR_READY)
+    have, _ = _have("kr")
+    return not have or have < want.isoformat()
+
+
 def wait():
     now = datetime.now(ET)
+    if kr_due():
+        print("국내 새 종가 수집이 먼저 — 미국 장 마감을 기다리지 않음", flush=True)
+        return
     if now.weekday() >= 5 or (now.hour, now.minute) >= US_READY:
         print(f"대기 없음 (지금 {now:%a %H:%M} ET)")
         return
