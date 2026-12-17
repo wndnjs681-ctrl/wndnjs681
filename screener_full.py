@@ -38,7 +38,7 @@ PREV_KR = set()
 MIN_CAP_US = float(os.getenv("MIN_CAP_MUSD", "1000"))    # 미국 최소 시총(백만달러)
 MAX_KR     = int(os.getenv("MAX_KR", "2600"))
 MAX_US     = int(os.getenv("MAX_US", "1200"))
-MIN_BARS   = int(os.getenv("MIN_BARS", "30"))               # 지표 계산 최소 봉 수(신규상장 포함)
+MIN_BARS   = int(os.getenv("MIN_BARS", "10"))               # 지표 계산 최소 봉 수(신규상장 포함 — 상장 2주면 들어온다)
 WORKERS    = int(os.getenv("WORKERS", "10"))
 LOOKBACK_D = int(os.getenv("LOOKBACK_DAYS", "560"))      # 달력일 (약 2년 반)
 BB_LEN     = int(os.getenv("BB_LEN", "150"))             # 볼린저 기간
@@ -1118,6 +1118,7 @@ def universe_us():
     u["mcap"] = pd.to_numeric(mc, errors="coerce") / 1e6 if mc is not None else np.nan
     ind = _col(df, "Sector", "Industry")   # 큰 분류를 우선
     u["sector"] = ind.map(_safe_str) if ind is not None else ""
+    smap = {}
     try:                                   # S&P500 밖 종목은 나스닥 API 업종으로 채운다
         smap = us_sector_map()
         blank = u["sector"].isin(["", "nan", "None"])
@@ -1137,6 +1138,14 @@ def universe_us():
         miss = u["mcap"].isna()
         u.loc[miss, "mcap"] = u.loc[miss, "ticker"].map(US_MCAP)
         notes.append(f"나스닥시총={int(u['mcap'].notna().sum())}/{len(u)}")
+        # FDR 리스팅이 늦게 갱신돼 빠지는 대형 신규상장(예: ANT 앤트로픽)은 나스닥 스크리너에서 보탠다
+        have = set(u["ticker"])
+        add = [(t, US_NAME.get(t) or t, m) for t, m in US_MCAP.items()
+               if m >= US_ADD_MCAP and t not in have and re.fullmatch(r"[A-Z.]{1,6}", t)]
+        if add:
+            u = pd.concat([u, pd.DataFrame([{"ticker": t, "name": n, "mcap": m, "sector": smap.get(t, ""),
+                                             "value": np.nan} for t, n, m in add])], ignore_index=True)
+            notes.append("나스닥에서 보탬=" + ",".join(t for t, _, _ in add[:20]))
     if u["mcap"].notna().any():
         u = u[u["mcap"].fillna(0) >= MIN_CAP_US]
         u = u.sort_values("mcap", ascending=False)
@@ -1196,6 +1205,7 @@ def us_sector_map():
         if np.isfinite(mc) and mc > 0:
             for k in keys:
                 US_MCAP.setdefault(k, mc / 1e6)
+                US_NAME.setdefault(k, _safe_str(x.get("name")))
         sec = _safe_str(x.get("sector"))
         if not sec:
             continue
@@ -1206,6 +1216,8 @@ def us_sector_map():
 
 
 US_MCAP = {}   # us_sector_map 이 채운다: 티커 → 시총(백만달러)
+US_NAME = {}   # 같은 곳에서: 티커 → 회사명
+US_ADD_MCAP = float(os.getenv("US_ADD_MCAP_MUSD", "20000"))  # 리스팅에 없어도 넣는 대형 신규상장 기준(백만달러)
 
 
 def yahoo_fundamentals(symbols, est=None, asof=None):
