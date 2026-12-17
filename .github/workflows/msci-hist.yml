@@ -1,0 +1,30 @@
+name: msci-hist
+
+# MSCI 과거 리뷰 편출입 발표 받기 + 백테스트 — 수동 실행
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null && pip install --quiet requests finance-datareader
+      - run: python msci_hist_fetch.py
+      - name: Commit
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/msci
+          git diff --staged --quiet || git commit -m "msci-hist: $(date -u +%Y-%m-%d\ %H:%M) UTC"
+          git pull --rebase --autostash || true
+          git push
