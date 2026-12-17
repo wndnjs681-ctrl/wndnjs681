@@ -1,0 +1,417 @@
+    Geneva, November 11, 2008
+
+    MSCI GLOBAL STANDARD INDICES
+
+    The following are changes in constituents for the MSCI Global Standard Indices
+    which will take place as of the close of November 25, 2008.
+
+    SUMMARY PER COUNTRY and PER REGION:
+
+
+
+                                          Nb of                                   Nb of
+                                          Securities                              Securities
+    Region         Country                Added                                   Deleted
+
+    Asia Pacific
+                   AUSTRALIA              2                                       3
+                   CHINA                  6                                       9
+                   HONG KONG              0                                       3
+                   INDIA                  1                                       3
+                   INDONESIA              1                                       2
+                   JAPAN                  5                                       6
+                   KOREA                  2                                       1
+                   PHILIPPINES            0                                       1
+                   SINGAPORE              0                                       4
+                   TAIWAN                 1                                       15
+                   THAILAND               0                                       2
+
+                                          Nb of                                   Nb of
+                                          Securities                              Securities
+    Region         Country                Added                                   Deleted
+
+    Europe, Middle East and Africa
+                    AUSTRIA               0                                       4
+                    DENMARK               0                                       2
+                    FINLAND               0                                       2
+                    FRANCE                2                                       0
+                    GERMANY               0                                       5
+                    IRELAND               0                                       1
+                    ISRAEL                0                                       1
+                    ITALY                 2                                       1
+                    JORDAN                0                                       3
+                    NETHERLANDS           0                                       1
+                    NORWAY                0                                       3
+                    POLAND                3                                       4
+                    PORTUGAL              2                                       2
+                    RUSSIA                0                                       3
+                    SOUTH AFRICA          1                                       0
+                    SPAIN                 1                                       1
+                    SWEDEN                1                                       1
+                    SWITZERLAND           2                                       0
+                    TURKEY                0                                       3
+                    UNITED KINGDOM        1                                       7
+
+                                          Nb of                                   Nb of
+                                          Securities                              Securities
+    Region         Country                Added                                   Deleted
+
+    Americas
+                   ARGENTINA              0                                       1
+                   BRAZIL                 3                                       4
+                   CANADA                 4                                       4
+                   CHILE                  1                                       1
+                   MEXICO                 1                                       3
+                   PERU                   0                                       2
+                   USA                    25                                      23
+
+
+
+    ASIA PACIFIC
+
+
+Page 1 of 6                           MSCI Global Standard Indices - November 11, 2008         © MSCI 2008, All rights reserved.
+    MSCI AUSTRALIA INDEX
+    Additions                                    Deletions
+    NUFARM LIMITED                               BABCOCK & BROWN
+    QUEENSLAND GAS COMPANY                       BOART LONGYEAR GROUP
+                                                 PALADIN ENERGY
+
+
+
+    MSCI CHINA INDEX
+    Additions                                    Deletions
+    CHINA DONGXIANG                              CHINA EASTERN AIRLINES H
+    CHINA HUIYUAN JUICE GRP                      CHINA STH AIRLINES H
+    HUABAO INTL HLDG                             CITIC RESOURCES HOLDINGS
+    TSINGTAO BREWERY H                           GUANGZHOU INVESTMENT
+    WANT WANT CHINA HLDGS                        HIDILI INDUSTRY INTL DEV
+    WEICHAI POWER CO H                           HOPSON DEVELOPMENT HDGS
+                                                 KWG PPTY HLDG
+                                                 NINE DRAGONS PAPER
+                                                 SHOUGANG CONCORD INT'L
+
+
+
+    MSCI HONG KONG INDEX
+    Additions                                    Deletions
+    None                                         C C LAND HOLDINGS
+                                                 LEE & MAN PAPER MFG
+                                                 SHUN TAK HOLDINGS
+
+
+
+    MSCI INDIA INDEX
+    Additions                                    Deletions
+    SESA GOA                                     INDIABULLS FINL SERVICE
+                                                 INDIABULLS REAL ESTATE
+                                                 ULTRATECH CEMENT
+
+
+
+    MSCI INDONESIA INDEX
+    Additions                                    Deletions
+    LIPPO KARAWACI TBK                           INDAH KIAT PULP & PAPER
+                                                 TRUBA ALAM MANUNGGAL ENG
+
+
+
+    MSCI JAPAN INDEX
+    Additions                                    Deletions
+    ABC-MART                                     AIFUL CORP
+    MATSUI SECURITIES CO                         CSK HOLDINGS CORP
+    NISSAY DOWA GEN INS                          OKUMA CORP
+    SEVEN BANK                                   PIONEER CORP
+    TSUMURA & CO                                 TOHO TITANIUM CO
+                                                 TOKAI RIKA CO
+
+
+
+    MSCI KOREA INDEX
+    Additions                                    Deletions
+    KOREA EXPRESS CO                             TONG YANG SECURITIES
+    YUHAN CORP
+
+
+
+    MSCI PHILIPPINES INDEX
+    Additions                                    Deletions
+    None                                         MEGAWORLD CORP
+
+
+
+    MSCI SINGAPORE INDEX
+    Additions                                    Deletions
+    None                                         CAPITACOMMERCIAL TRUST
+                                                 KEPPEL LAND
+                                                 VENTURE CORP
+                                                 YANLORD LAND GROUP
+
+
+Page 2 of 6                   MSCI Global Standard Indices - November 11, 2008   © MSCI 2008, All rights reserved.
+    MSCI TAIWAN INDEX
+    Additions                                           Deletions
+    FORMOSA SUMCO TECHNOLOGY                            ASIA OPTICAL
+                                                        CATHAY REAL ESTATE DEV
+                                                        CHINA MOTOR CORP
+                                                        D-LINK CORP
+                                                        FARGLORY DEVELOPERS CO
+                                                        FIRICH ENTERPRISES CO
+                                                        INVENTEC APPLIANCES
+                                                        MOSEL VITELIC
+                                                        PAN-INTERNATIONAL IND
+                                                        VIA TECHNOLOGIES
+                                                        WAFER WORKS CORP
+                                                        WINBOND ELECTRONICS CORP
+                                                        WINTEK
+                                                        YAGEO CORP
+                                                        ZINWELL CORPORATION
+
+
+
+    MSCI THAILAND INDEX
+    Additions                                           Deletions
+    None                                                CENTRAL PATTANA PUB CO
+                                                        SIAM CEMENT
+
+
+
+    EUROPE, MIDDLE EAST AND AFRICA
+
+    MSCI AUSTRIA INDEX
+    Additions                                           Deletions
+    None                                                ANDRITZ
+                                                        ATRIUM EUROPEAN REAL EST
+                                                        IMMOEAST
+                                                        IMMOFINANZ
+
+
+
+    MSCI DENMARK INDEX
+    Additions                                           Deletions
+    None                                                ROCKWOOL INTERNATIONAL B
+                                                        SYDBANK
+
+
+
+    MSCI FINLAND INDEX
+    Additions                                           Deletions
+    None                                                CARGOTEC B
+                                                        YIT OY
+
+
+
+    MSCI FRANCE INDEX
+    Additions                                           Deletions
+    AUT. PARIS RHIN RHONE                               None
+    ILIAD
+
+
+
+    MSCI GERMANY INDEX
+    Additions                                           Deletions
+    None                                                ARCANDOR
+                                                        BILFINGER + BERGER
+                                                        IVG IMMOBILIEN
+                                                        PROSIEBEN SAT1 MEDIA VZ
+                                                        RHEINMETALL
+
+
+
+    MSCI IRELAND INDEX
+    Additions                                           Deletions
+    None                                                IRISH LIFE & PERMANENT
+
+
+
+Page 3 of 6                          MSCI Global Standard Indices - November 11, 2008   © MSCI 2008, All rights reserved.
+    MSCI ISRAEL INDEX
+    Additions                                    Deletions
+    None                                         IDB DEVELOPMENT CORP
+
+
+
+    MSCI ITALY INDEX
+    Additions                                    Deletions
+    SARAS                                        IFI PRIV
+    TENARIS (IT)
+
+
+
+    MSCI JORDAN INDEX
+    Additions                                    Deletions
+                                                 ARAB BANK
+                                                 UNITED ARAB INVESTORS
+                                                 JORDAN ELECTRIC POWER
+
+
+
+    MSCI NETHERLANDS INDEX
+    Additions                                    Deletions
+    None                                         TOMTOM
+
+
+
+    MSCI NORWAY INDEX
+    Additions                                    Deletions
+    None                                         ACERGY
+                                                 PETROLEUM GEO-SERVICES
+                                                 STOREBRAND
+
+
+
+    MSCI POLAND INDEX
+    Additions                                    Deletions
+    BK HANDLOWY W WARSZAWIE                      AGORA
+    CYFROWY POLSAT SA                            BIOTON
+    ING BANK SLASKI SA                           BPH PBK
+                                                 ECHO INVESTMENTS
+
+
+
+    MSCI PORTUGAL INDEX
+    Additions                                    Deletions
+    EDP RENOVAVEIS                               BANCO BPI
+    GALP ENERGIA SGPS SA-B                       SONAE SGPS
+
+
+
+    MSCI RUSSIA INDEX
+    Additions                                    Deletions
+    None                                         MAGNITOGORSK IRON&STEEL
+                                                 SBERBANK RUSSIA PREF(RUB
+                                                 TRANSNEFT PREF (USD)
+
+
+
+    MSCI SOUTH AFRICA INDEX
+    Additions                                    Deletions
+    GROWTHPOINT PROP LTD                         None
+
+
+
+    MSCI SPAIN INDEX
+    Additions                                    Deletions
+    BANCO DE VALENCIA                            GRUPO PRISA
+
+
+
+    MSCI SWEDEN INDEX
+    Additions                                    Deletions
+    VOLVO A                                      BOLIDEN
+
+
+
+    MSCI SWITZERLAND INDEX
+
+
+Page 4 of 6                   MSCI Global Standard Indices - November 11, 2008   © MSCI 2008, All rights reserved.
+    Additions                                      Deletions
+    BKW FMB ENERGIE                                None
+    LINDT & SPRUENGLI NAMEN
+
+
+
+    MSCI TURKEY INDEX
+    Additions                                      Deletions
+    None                                           DOGAN YAYIN HOLDING
+                                                   TAV HAVALIMANLARI HLDG
+                                                   TOFAS TURK OTOMOBIL FAB.
+
+
+
+    MSCI UNITED KINGDOM INDEX
+    Additions                                      Deletions
+    ADMIRAL GROUP                                  ENTERPRISE INNS
+                                                   INCHCAPE PLC
+                                                   MITCHELLS & BUTLERS
+                                                   MONDI PLC
+                                                   PERSIMMON
+                                                   RENTOKIL INITIAL
+                                                   WILLIAM HILL
+
+
+
+    AMERICAS
+
+    MSCI ARGENTINA INDEX
+    Additions                                      Deletions
+    None                                           TENARIS
+
+
+
+    MSCI BRAZIL INDEX
+    Additions                                      Deletions
+    AES TIETE PN                                   GOL PN
+    CTEEP PN                                       LLX LOGISTICA ON
+    PORTO SEGURO                                   LOCALIZA RENT A CAR
+                                                   MMX MINERACAO METALICOS
+
+
+
+    MSCI CANADA INDEX
+    Additions                                      Deletions
+    CRESCENT POINT ENER TRST                       LUNDIN MINING CORP
+    EMPIRE CO A                                    NORTEL NETWORKS CORP
+    INDUSTRIAL ALLIANCE INS                        OPTI CANADA
+    MANITOBA TELECOM SVCS.                         URANIUM ONE
+
+
+
+    MSCI CHILE INDEX
+    Additions                                      Deletions
+    CONCHATORO                                     MASISA (NEW)
+
+
+
+    MSCI MEXICO INDEX
+    Additions                                      Deletions
+    MEXICHEM SAB DE CV                             AXTEL CPO
+                                                   CONTROLADORA COM MEX UBC
+                                                   CORPORACION GEO B
+
+
+
+    MSCI PERU INDEX
+    Additions                                      Deletions
+    None                                           MINSUR I
+                                                   VOLCAN COMPANIA MINERA B
+
+
+
+    MSCI USA INDEX
+    Additions                                      Deletions
+    ALLIED WASTE INDUSTRIES                        AK STEEL HOLDING CORP
+    AMETEK                                         ALLIED CAPITAL CORP
+
+
+Page 5 of 6                     MSCI Global Standard Indices - November 11, 2008   © MSCI 2008, All rights reserved.
+    ARCH CAPITAL GROUP                            CADENCE DESIGN SYSTEMS
+    CENTURYTEL                                    CB RICHARD ELLIS GROUP
+    CHURCH & DWIGHT CO                            CENTEX CORP
+    DOLBY LABORATORIES A                          DOMTAR (NEW)
+    DOLLAR TREE                                   EXTERRAN
+    DRS TECHNOLOGIES                              FANNIE MAE
+    FLIR SYSTEMS                                  FREDDIE MAC
+    FTI CONSULTING                                GENERAL GROWTH PPTYS
+    HEALTH CARE REIT                              HERTZ GLOBAL HOLDING
+    HUNT (J.B.) TRANSPORT                         INTERSIL CORP A
+    ILLUMINA                                      JDS UNIPHASE CORP
+    IMCLONE SYSTEMS                               LENNAR CORP A
+    INTEGRYS ENERGY GROUP                         MANITOWOC CO
+    KINDER MORGAN MANAGEMENT                      MONSTER WORLDWIDE
+    PERRIGO CO                                    OFFICE DEPOT
+    PHILADELPHIA CONS HLDG                        QUICKSILVER RESOURCES
+    QUANTA SERVICES                               SIRIUS XM RADIO
+    RALCORP HOLDING                               STEEL DYNAMICS
+    SAIC                                          TESORO CORP
+    STERICYCLE                                    WILLIAMS-SONOMA
+    SYNOVUS FINANCIAL CORP                        WYNDHAM WORLDWIDE
+    TFS FINANCIAL
+    WARNER CHILCOTT
+
+
+
+
+Page 6 of 6                    MSCI Global Standard Indices - November 11, 2008   © MSCI 2008, All rights reserved.
+

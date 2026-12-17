@@ -1,0 +1,187 @@
+Geneva, August 13, 2008
+
+MSCI GLOBAL STANDARD INDICES
+
+The following are changes in constituents for the MSCI Global Standard Indices
+which will take place as of the close of August 29, 2008.
+
+SUMMARY PER COUNTRY and PER REGION:
+
+
+
+                                      Nb of                                        Nb of
+                                      Securities                                   Securities
+Region             Country            Added                                        Deleted
+
+Asia Pacific
+                   CHINA              1                                            0
+                   INDONESIA          1                                            0
+                   KOREA              1                                            0
+
+                                      Nb of                                        Nb of
+                                      Securities                                   Securities
+Region             Country            Added                                        Deleted
+
+Europe, Middle East and Africa
+                IRELAND               0                                            1
+                NETHERLANDS           1                                            0
+                NORWAY                1                                            0
+                PORTUGAL              1                                            0
+                RUSSIA                1                                            0
+                UNITED KINGDOM        1                                            2
+
+                                      Nb of                                        Nb of
+                                      Securities                                   Securities
+Region             Country            Added                                        Deleted
+
+Americas
+                   CANADA             1                                            0
+                   USA                2                                            2
+
+
+
+ASIA PACIFIC
+
+MSCI CHINA INDEX
+Additions                                              Deletions
+CHINA YURUN FOOD GROUP                                 None
+
+
+
+MSCI INDONESIA INDEX
+Additions                                              Deletions
+INDAH KIAT PULP & PAPER                                None
+
+
+
+MSCI KOREA INDEX
+Additions                                              Deletions
+S1 CORP (KR)                                           None
+
+
+
+EUROPE, MIDDLE EAST AND AFRICA
+
+MSCI IRELAND INDEX
+Additions                                              Deletions
+None                                                   SMURFIT KAPPA GROUP
+
+
+
+MSCI NETHERLANDS INDEX
+Additions                                              Deletions
+BOSKALIS WESTMINSTER CT                                None
+
+
+
+
+Page 1 of 3                           MSCI Global Standard Indices - August 13, 2008            © MSCI 2008, All rights reserved.
+MSCI NORWAY INDEX
+Additions                                    Deletions
+FRONTLINE                                    None
+
+
+
+MSCI PORTUGAL INDEX
+Additions                                    Deletions
+JERONIMO MARTINS SGPS                        None
+
+
+
+MSCI RUSSIA INDEX
+Additions                                    Deletions
+HYDROOGK OJSC(RUB)                           None
+
+
+
+MSCI UNITED KINGDOM INDEX
+Additions                                    Deletions
+DRAX GROUP                                   PUNCH TAVERNS
+                                             TAYLOR WIMPEY
+
+
+
+AMERICAS
+
+MSCI CANADA INDEX
+Additions                                    Deletions
+DUVERNAY OIL CORP                            None
+
+
+
+MSCI USA INDEX
+Additions                                    Deletions
+ALPHA NAT RESOURCES                          AUTONATION
+PETROHAWK ENERGY CORP                        OSHKOSH CORP
+
+
+
+
+Page 2 of 3                 MSCI Global Standard Indices - August 13, 2008   © MSCI 2008, All rights reserved.
+Notice and Disclaimer
+
+Copyright © 2008. All rights reserved
+
+
+   This document and all of the information contained in it, including without limitation all text, data, graphs, charts (collectively, the
+    “Information”) is the property of MSCl Inc. (“MSCI”), Barra, Inc. (“Barra”), or their affiliates (including without limitation Financial
+    Engineering Associates, Inc.) (alone or with one or more of them, “MSCI Barra”), or their direct or indirect suppliers or any third party
+    involved in the making or compiling of the Information (collectively, the “MSCI Barra Parties”), as applicable, and is provided for
+    informational purposes only. The Information may not be reproduced or redisseminated in whole or in part without prior written
+    permission from MSCI or Barra, as applicable.
+
+   The Information may not be used to verify or correct other data, to create indices, risk models or analytics, or in connection with
+    issuing, offering, sponsoring, managing or marketing any securities, portfolios, financial products or other investment vehicles based
+    on, linked to, tracking or otherwise derived from any MSCI or Barra product or data.
+
+   Historical data and analysis should not be taken as an indication or guarantee of any future performance, analysis, forecast or
+    prediction.
+
+   None of the Information constitutes an offer to sell (or a solicitation of an offer to buy), or a promotion or recommendation of, any
+    security, financial product or other investment vehicle or any trading strategy, and none of the MSCI Barra Parties endorses,
+    approves or otherwise expresses any opinion regarding any issuer, securities, financial products or instruments or trading
+    strategies. None of the Information, MSCI Barra indices, models or other products or services is intended to constitute investment
+    advice or a recommendation to make (or refrain from making) any kind of investment decision and may not be relied on as such.
+
+   The user of the Information assumes the entire risk of any use it may make or permit to be made of the Information.
+
+   NONE OF THE MSCI BARRA PARTIES MAKES ANY EXPRESS OR IMPLIED WARRANTIES OR REPRESENTATIONS WITH
+    RESPECT TO THE INFORMATION (OR THE RESULTS TO BE OBTAINED BY THE USE THEREOF), AND TO THE MAXIMUM
+    EXTENT PERMITTED BY LAW, MSCI AND BARRA, EACH ON THEIR BEHALF AND ON THE BEHALF OF EACH MSCI BARRA
+    PARTY, HEREBY EXPRESSLY DISCLAIMS ALL IMPLIED WARRANTIES (INCLUDING, WITHOUT LIMITATION, ANY IMPLIED
+    WARRANTIES OF ORIGINALITY, ACCURACY, TIMELINESS, NON-INFRINGEMENT, COMPLETENESS, MERCHANTABILITY
+    AND FITNESS FOR A PARTICULAR PURPOSE) WITH RESPECT TO ANY OF THE INFORMATION.
+
+   Without limiting any of the foregoing and to the maximum extent permitted by law, in no event shall any of the MSCI Barra Parties
+    have any liability regarding any of the Information for any direct, indirect, special, punitive, consequential (including lost profits) or
+    any other damages even if notified of the possibility of such damages. The foregoing shall not exclude or limit any liability that may
+    not by applicable law be excluded or limited, including without limitation (as applicable), any liability for death or personal injury to the
+    extent that such injury results from the negligence or wilful default of itself, its servants, agents or sub-contractors.
+
+   Any use of or access to products, services or information of MSCI or Barra or their subsidiaries requires a license from MSCI or
+    Barra, or their subsidiaries, as applicable. MSCI, Barra, MSCI Barra, EAFE, Aegis, Cosmos, BarraOne, and all other MSCI and
+    Barra product names are the trademarks, registered trademarks, or service marks of MSCI, Barra or their affiliates, in the United
+    States and other jurisdictions. The Global Industry Classification Standard (GICS) was developed by and is the exclusive property of
+    MSCI and Standard & Poor’s. “Global Industry Classification Standard (GICS)” is a service mark of MSCI and Standard & Poor’s.
+
+© 2008 MSCI Barra. All rights reserved.
+
+
+
+About MSCI Barra
+
+MSCI Barra is a leading provider of investment decision support tools to investment institutions worldwide.
+MSCI Barra products include indices and portfolio risk and performance analytics for use in managing equity,
+fixed income and multi-asset class portfolios.
+
+The company’s flagship products are the MSCI International Equity Indices, which are estimated to have over
+USD 3 trillion benchmarked to them, and the Barra risk models and portfolio analytics, which cover 56 equity
+and 46 fixed income markets. MSCI Barra is headquartered in New York, with research and commercial
+offices around the world. Morgan Stanley, a global financial services firm, is the controlling shareholder of
+MSCI Barra.
+
+
+
+
+    Page 3 of 3                                         MSCI Global Standard Indices - August 13, 2008                     © MSCI 2008, All rights reserved.
+

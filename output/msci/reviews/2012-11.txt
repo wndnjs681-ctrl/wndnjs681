@@ -1,0 +1,328 @@
+Geneva, November 14, 2012
+
+MSCI GLOBAL STANDARD INDICES
+
+The following are changes in constituents for the MSCI Global Standard Indices
+which will take place as of the close of November 30, 2012.
+
+SUMMARY PER COUNTRY and PER REGION:
+
+
+                               Nb of                         Nb of
+                               Securities                    Securities
+Region         Country         Added                         Deleted
+
+Asia Pacific
+               AUSTRALIA       2                             2
+               CHINA           2                             8
+               HONG KONG       2                             3
+               INDIA           2                             2
+               INDONESIA       2                             1
+               JAPAN           6                             5
+               KOREA           1                             2
+               MALAYSIA        0                             2
+               PHILIPPINES     0                             1
+               SINGAPORE       1                             2
+               TAIWAN          5                             5
+               THAILAND        4                             0
+
+                               Nb of                         Nb of
+                               Securities                    Securities
+Region         Country         Added                         Deleted
+
+Europe, Middle East and Africa
+             BELGIUM           0                             1
+             FRANCE            0                             1
+             GERMANY           0                             1
+             HUNGARY           0                             1
+             ITALY             0                             2
+             NETHERLANDS       1                             1
+             POLAND            0                             1
+             SPAIN             0                             1
+             SWEDEN            0                             3
+             SWITZERLAND       1                             2
+             TURKEY            1                             0
+             UNITED KINGDOM    1                             2
+
+                               Nb of                         Nb of
+                               Securities                    Securities
+Region         Country         Added                         Deleted
+
+Americas
+               BRAZIL          6                             2
+               CANADA          1                             2
+               CHILE           1                             0
+               MEXICO          4                             0
+               PERU            0                             1
+               USA             8                             7
+
+
+ASIA PACIFIC
+
+MSCI AUSTRALIA INDEX
+Additions                                  Deletions
+FLIGHT CENTRE                              FAIRFAX MEDIA
+TREASURY WINE ESTATES                      LYNAS CORPORATION
+
+
+MSCI CHINA INDEX
+Additions                                  Deletions
+CHINA FOODS                                CHINA RONGSHENG HEAVY IN
+HAITONG SECURITIES CO H                    CHINA YURUN FOOD GROUP
+                                           CHINA ZHENGTONG AUTO SER
+                                           CHINA ZHONGWANG HOLDINGS
+                                           CSG HOLDING CO B
+
+Page 1                                MSCI Global Standard Indices - November 14, 2012   © MSCI 2012, All rights reserved
+                                      HENGDELI HOLDINGS
+                                      METALLURGICAL CHINA H
+                                      SANY HEAVY EQUIPMENT INT
+
+
+MSCI HONG KONG INDEX
+Additions                             Deletions
+HKT TRUST AND HKT                     FOXCONN INTERNATIONAL
+SWIRE PROPERTIES                      HANG LUNG GROUP
+                                      LIFESTYLE INTL HLDGS
+
+
+MSCI INDIA INDEX
+Additions                             Deletions
+DIVI'S LABORATORIES                   GMR INFRASTRUCTURE
+UNITED BREWERIES                      UNITED PHOSPHORUS
+
+
+MSCI INDONESIA INDEX
+Additions                             Deletions
+GLOBAL MEDIACOM                       INT'L NICKEL INDONESIA
+MEDIA NUSANTARA CITRA
+
+
+MSCI JAPAN INDEX
+Additions                             Deletions
+ACOM CO                               KAWASAKI KISEN KAISHA
+CALBEE                                NISSHIN STEEL HLDGS CO
+DON QUIJOTE CO                        NTN CORP
+HIROSHIMA BANK                        SEIKO EPSON CORPORATION
+M3                                    TOSOH CORP
+PARK24 CO
+
+
+MSCI KOREA INDEX
+Additions                             Deletions
+CHEIL WORLDWIDE                       DONGKUK STEEL MILL CO
+                                      KP CHEMICAL CORP
+
+
+MSCI MALAYSIA INDEX
+Additions                             Deletions
+None                                  BERJAYA CORPORATION
+                                      SP SETIA
+
+
+MSCI PHILIPPINES INDEX
+Additions                             Deletions
+None                                  MANILA ELECTRIC CO
+
+
+MSCI SINGAPORE INDEX
+Additions                             Deletions
+CAPITACOMMERCIAL TRUST                COSCO CORP SINGAPORE
+                                      NEPTUNE ORIENT LINES
+
+
+MSCI TAIWAN INDEX
+Additions                             Deletions
+CHAILEASE HOLDING                     EVERLIGHT ELECTRONICS CO
+HERMES MICROVISION                    INOTERA MEMORIES
+MERIDA INDUSTRY CO                    MOTECH INDUSTRIES
+ORIENTAL UNION CHEMICAL               NAN YA PRINTED CIRCUIT
+SCINOPHARM TAIWAN                     SINOAMERICAN SILICON PRO
+
+
+MSCI THAILAND INDEX
+Additions                             Deletions
+AIRPORTS OF THAILAND                  None
+BANGKOK DUSIT MED. SVCS
+CENTRAL PATTANA PUB CO
+SIAM MAKRO
+
+
+EUROPE, MIDDLE EAST AND AFRICA
+
+Page 2                           MSCI Global Standard Indices - November 14, 2012   © MSCI 2012, All rights reserved
+MSCI BELGIUM INDEX
+Additions                        Deletions
+None                             MOBISTAR
+
+
+MSCI FRANCE INDEX
+Additions                        Deletions
+None                             ALCATEL LUCENT
+
+
+MSCI GERMANY INDEX
+Additions                        Deletions
+None                             WACKER CHEMIE
+
+
+MSCI HUNGARY INDEX
+Additions                        Deletions
+None                             RICHTER GEDEON
+
+
+MSCI ITALY INDEX
+Additions                        Deletions
+None                             AUTOGRILL
+                                 MEDIASET
+
+
+MSCI NETHERLANDS INDEX
+Additions                        Deletions
+ZIGGO                            SBM OFFSHORE
+
+
+MSCI POLAND INDEX
+Additions                        Deletions
+None                             TVN
+
+
+MSCI SPAIN INDEX
+Additions                        Deletions
+None                             ACERINOX
+
+
+MSCI SWEDEN INDEX
+Additions                        Deletions
+None                             HOLMEN B
+                                 MTG MODERN TIMES GROUP B
+                                 SSAB A
+
+
+MSCI SWITZERLAND INDEX
+Additions                        Deletions
+EMS-CHEMIE HOLDING               GAM HOLDING
+                                 STRAUMANN HOLDING
+
+
+MSCI TURKEY INDEX
+Additions                        Deletions
+TOFAS TURK OTOMOBIL FAB.         None
+
+
+MSCI UNITED KINGDOM INDEX
+Additions                        Deletions
+HARGREAVES LANSDOWN              LONMIN
+                                 MAN GROUP
+
+
+AMERICAS
+
+MSCI BRAZIL INDEX
+Additions                        Deletions
+AMBEV ON                         CTEEP PN
+BANCO BRADESCO ON                MMX MINERACAO METALICOS
+KROTON EDUCACIONAL UNIT
+LOJAS AMERICANAS ON
+QUALICORP
+
+Page 3                      MSCI Global Standard Indices - November 14, 2012   © MSCI 2012, All rights reserved
+WEG ON
+
+
+MSCI CANADA INDEX
+Additions                       Deletions
+DOLLARAMA                       FAIRFAX FINANCIAL HLDGS
+                                PRECISION DRILLING
+
+
+MSCI CHILE INDEX
+Additions                       Deletions
+ANDINA (EMBOTEL.) PREF B        None
+
+
+MSCI MEXICO INDEX
+Additions                       Deletions
+ALPEK                           None
+CONTROLADORA COM MEX UBC
+GRUPO AEROPORTUARIO B
+INDUSTRIAS CH CL B
+
+
+MSCI PERU INDEX
+Additions                       Deletions
+None                            VOLCAN COMPANIA MINERA B
+
+
+MSCI USA INDEX
+Additions                       Deletions
+LENNAR CORP A                   ABERCROMBIE & FITCH CO A
+LKQ CORP                        ADVANCED MICRO DEVICES
+OCEANEERING INTL                APOLLO GROUP A
+OGE ENERGY CORP                 GENWORTH FINANCIAL A
+POLARIS INDUSTRIES              URS CORP
+PULTE HOMES                     WALTER ENERGY
+RESMED                          WASHINGTON POST CO B
+UNDER ARMOUR A
+
+
+
+
+Page 4                     MSCI Global Standard Indices - November 14, 2012   © MSCI 2012, All rights reserved
+Notice and Disclaimer
+
+•     This document and all of the information contained in it, including without limitation all text, data, graphs, charts (collectively, the “Information”) is the property of
+      MSCl Inc., its subsidiaries (including without limitation Barra, Inc. and the RiskMetrics Group, Inc.) and/or their subsidiaries (including without limitation the FEA, ISS,
+      and CFRA companies) (alone or with one or more of them, “MSCI”), or their direct or indirect suppliers or any third party involved in the making or compiling of the
+      Information (collectively (including MSCI), the “MSCI Parties” or individually, an “MSCI Party”), as applicable, and is provided for informational purposes only. The
+      Information may not be reproduced or redisseminated in whole or in part without prior written permission from the applicable MSCI Party.
+
+•     The Information may not be used to verify or correct other data, to create indices, risk models or analytics, or in connection with issuing, offering, sponsoring,
+      managing or marketing any securities, portfolios, financial products or other investment vehicles based on, linked to, tracking or otherwise derived from any MSCI
+      products or data.
+
+•     Historical data and analysis should not be taken as an indication or guarantee of any future performance, analysis, forecast or prediction.
+
+•     None of the Information constitutes an offer to sell (or a solicitation of an offer to buy), or a promotion or recommendation of, any security, financial
+      product or other investment vehicle or any trading strategy, and none of the MSCI Parties endorses, approves or otherwise expresses any opinion
+      regarding any issuer, securities, financial products or instruments or trading strategies. None of the Information, MSCI indices, models or other products
+      or services is intended to constitute investment advice or a recommendation to make (or refrain from making) any kind of investment decision and may
+      not be relied on as such.
+
+•     The user of the Information assumes the entire risk of any use it may make or permit to be made of the Information.
+
+•     NONE OF THE MSCI PARTIES MAKES ANY EXPRESS OR IMPLIED WARRANTIES OR REPRESENTATIONS WITH RESPECT TO THE INFORMATION
+      (OR THE RESULTS TO BE OBTAINED BY THE USE THEREOF), AND TO THE MAXIMUM EXTENT PERMITTED BY LAW, MSCI, ON ITS BEHALF AND
+      ON THE BEHALF OF EACH MSCI PARTY, HEREBY EXPRESSLY DISCLAIMS ALL IMPLIED WARRANTIES (INCLUDING, WITHOUT LIMITATION, ANY
+      IMPLIED WARRANTIES OF ORIGINALITY, ACCURACY, TIMELINESS, NON-INFRINGEMENT, COMPLETENESS, MERCHANTABILITY AND FITNESS FOR A
+      PARTICULAR PURPOSE) WITH RESPECT TO ANY OF THE INFORMATION.
+
+•     Without limiting any of the foregoing and to the maximum extent permitted by law, in no event shall any of the MSCI Parties have any liability regarding
+      any of the Information for any direct, indirect, special, punitive, consequential (including lost profits) or any other damages even if notified of the
+      possibility of such damages. The foregoing shall not exclude or limit any liability that may not by applicable law be excluded or limited, including without
+      limitation (as applicable), any liability for death or personal injury to the extent that such injury results from the negligence or wilful default of itself, its
+      servants, agents or sub-contractors.
+
+•     Any use of or access to products, services or information of MSCI requires a license from MSCI. MSCI, Barra, RiskMetrics, ISS, CFRA, FEA, EAFE, Aegis, Cosmos,
+      BarraOne, and all other MSCI product names are the trademarks, registered trademarks, or service marks of MSCI in the United States and other jurisdictions.
+      The Global Industry Classification Standard (GICS) was developed by and is the exclusive property of MSCI and Standard & Poor's. “Global Industry Classification
+      Standard (GICS)” is a service mark of MSCI and Standard & Poor's.
+
+© 2012 MSCI. All rights reserved.
+
+About MSCI
+
+MSCI Inc. is a leading provider of investment decision support tools to investors globally, including asset managers, banks, hedge funds and pension
+funds. MSCI products and services include indices, portfolio risk and performance analytics, and governance tools.
+
+The company's flagship product offerings are: the MSCI indices which include over 120,000 daily indices covering more than 70 countries; Barra
+portfolio risk and performance analytics covering global equity and fixed income markets; RiskMetrics market and credit risk analytics; ISS governance
+research and outsourced proxy voting and reporting services; FEA valuation models and risk management software for the energy and commodities
+markets; and CFRA forensic accounting risk research, legal/regulatory risk assessment, and due-diligence. MSCI is headquartered in New York, with
+research and commercial offices around the world.
+
+
+
+
+Page 5                                                MSCI Global Standard Indices - November 14, 2012                                © MSCI 2012, All rights reserved
+

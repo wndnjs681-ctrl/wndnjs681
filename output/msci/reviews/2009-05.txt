@@ -1,0 +1,454 @@
+Geneva, May 13, 2009
+
+MSCI GLOBAL STANDARD INDICES
+
+The following are changes in constituents for the MSCI Global Standard Indices
+which will take place as of the close of May 29, 2009.
+
+SUMMARY PER COUNTRY and PER REGION:
+
+
+
+                                      Nb of                                             Nb of
+                                      Securities                                        Securities
+Region          Country               Added                                             Deleted
+
+Asia Pacific
+                AUSTRALIA             3                                                 2
+                CHINA                 3                                                 1
+                HONG KONG             1                                                 2
+                INDIA                 3                                                 4
+                JAPAN                 3                                                 4
+                KOREA                 3                                                 1
+                PHILIPPINES           0                                                 1
+                SINGAPORE             1                                                 1
+                TAIWAN                22                                                1
+                THAILAND              0                                                 2
+
+                                      Nb of                                             Nb of
+                                      Securities                                        Securities
+Region          Country               Added                                             Deleted
+
+Europe, Middle East and Africa
+                AUSTRIA               0                                                 2
+                CZECH REPUBLIC        0                                                 2
+                DENMARK               1                                                 3
+                FRANCE                1                                                 3
+                GERMANY               0                                                 2
+                GREECE                1                                                 0
+                ISRAEL                0                                                 4
+                ITALY                 0                                                 3
+                NETHERLANDS           0                                                 1
+                NORWAY                0                                                 2
+                POLAND                0                                                 3
+                PORTUGAL              0                                                 1
+                RUSSIA                1                                                 1
+                SOUTH AFRICA          1                                                 1
+                SWEDEN                0                                                 1
+                SWITZERLAND           1                                                 2
+                TURKEY                0                                                 2
+                UNITED KINGDOM        2                                                 9
+
+                                      Nb of                                             Nb of
+                                      Securities                                        Securities
+Region          Country               Added                                             Deleted
+
+Americas
+                ARGENTINA             0                                                 4
+                BRAZIL                1                                                 5
+                CANADA                4                                                 4
+                CHILE                 1                                                 0
+                MEXICO                0                                                 2
+                PERU                  3                                                 4
+                USA                   22                                                19
+
+
+
+ASIA PACIFIC
+
+MSCI AUSTRALIA INDEX
+Additions                                                Deletions
+ARROW ENERGY                                             GOODMAN INTERNATIONAL
+
+Page 1 of 6                               MSCI Global Standard Indices - May 13, 2009                © MSCI 2009, All rights reserved.
+ENERGY RESOURCES OF AUST                  MACQUARIE OFFICE TRUST
+PALADIN ENERGY
+
+
+
+MSCI CHINA INDEX
+Additions                                 Deletions
+KINGBOARD CHEM. HOLD(CN)                  CHINA HUIYUAN JUICE GRP
+RENHE COMMERCIAL HLDGS
+SHANDONG WEIGAO GP MED H
+
+
+
+MSCI HONG KONG INDEX
+Additions                                 Deletions
+PCCW                                      KINGBOARD CHEM. HOLDIGNS
+                                          PACIFIC BASIN SHIPPING
+
+
+
+MSCI INDIA INDEX
+Additions                                 Deletions
+BAJAJ AUTO                                ESSAR OIL
+IDEA CELLULAR                             INDIAN HOTELS CO
+UNITED PHOSPHORUS                         TATA COMMUNICATIONS
+                                          UNITECH
+
+
+
+MSCI JAPAN INDEX
+Additions                                 Deletions
+GS YUASA CORP                             ALPS ELECTRIC CO
+MCDONALD'S HLDGS CO JP                    HASEKO CORP
+RINNAI CORP                               NEC ELECTRONICS CORP
+                                          TAKEFUJI CORP
+
+
+
+MSCI KOREA INDEX
+Additions                                 Deletions
+CELLTRION                                 LG HAUSYS
+NCSOFT CORP
+SK BROADBAND CO
+
+
+
+MSCI PHILIPPINES INDEX
+Additions                                 Deletions
+None                                      ICTSI INT'L CONTAINER
+
+
+
+MSCI SINGAPORE INDEX
+Additions                                 Deletions
+STARHUB                                   PARKWAY HOLDINGS
+
+
+
+MSCI TAIWAN INDEX
+Additions                                 Deletions
+CAPITAL SECURITIES CORP                   PRO MOS TECHNOLOGIES
+CHICONY ELECTRONICS CO
+CLEVO COMPANY
+CORETRONIC CORPORATION
+CSBC CORP
+EVERGREEN INTERNATIONAL
+FARGLORY DEVELOPERS CO
+FORMOSA INT'L HOTELS
+GIANT MANUFACTURING CO.
+GLOBAL UNICHIP CORP
+MICRO-STAR INTERNATIONAL
+PHISON ELECTRONICS CORP
+PIXART IMAGING
+RUENTEX INDUSTRIES
+SIMPLO TECHNOLOGY CO
+SINCERE NAVIGATION
+TSRC CORP
+
+Page 2 of 6                MSCI Global Standard Indices - May 13, 2009   © MSCI 2009, All rights reserved.
+VIA TECHNOLOGIES
+WINBOND ELECTRONICS CORP
+WINTEK
+WPG HOLDINGS CO
+YOUNG FAST OPTOELECTRONI
+
+
+
+MSCI THAILAND INDEX
+Additions                                       Deletions
+None                                            AIRPORTS OF THAILAND
+                                                KASIKORNBANK
+
+
+
+EUROPE, MIDDLE EAST AND AFRICA
+
+MSCI AUSTRIA INDEX
+Additions                                       Deletions
+None                                            STRABAG SE
+                                                WIENERBERGER
+
+
+
+MSCI CZECH REPUBLIC INDEX
+Additions                                       Deletions
+None                                            CENTRAL EUROPEAN MEDIA A
+                                                UNIPETROL
+
+
+
+MSCI DENMARK INDEX
+Additions                                       Deletions
+H.LUNDBECK                                      DANISCO
+                                                FLSMIDTH & CO B
+                                                JYSKE BANK
+
+
+
+MSCI FRANCE INDEX
+Additions                                       Deletions
+FONCIERE DES REGIONS                            VALEO
+                                                WENDEL
+                                                ZODIAC AEROSPACE
+
+
+
+MSCI GERMANY INDEX
+Additions                                       Deletions
+None                                            HEIDELBERGCEMENT
+                                                Q-CELLS
+
+
+
+MSCI GREECE INDEX
+Additions                                       Deletions
+BANK OF CYPRUS                                  None
+
+
+
+MSCI ISRAEL INDEX
+Additions                                       Deletions
+None                                            AFRICA ISRAEL INV
+                                                GAZIT GLOBE (1982)
+                                                KOOR INDUSTRIES
+                                                OIL RAFINERIES
+
+
+
+MSCI ITALY INDEX
+Additions                                       Deletions
+None                                            BULGARI
+                                                ITALCEMENTI RNC
+                                                UNIPOL GRUPPO FINAN PRIV
+
+
+
+MSCI NETHERLANDS INDEX
+Additions                                       Deletions
+
+Page 3 of 6                      MSCI Global Standard Indices - May 13, 2009   © MSCI 2009, All rights reserved.
+None                                       SNS REAAL
+
+
+
+MSCI NORWAY INDEX
+Additions                                  Deletions
+None                                       AKER SOLUTIONS
+                                           FRONTLINE
+
+
+
+MSCI POLAND INDEX
+Additions                                  Deletions
+None                                       CERSANIT-KRASNYSTAW
+                                           ORBIS
+                                           POLIMEX MOSTOSTAL SIEDLC
+
+
+
+MSCI PORTUGAL INDEX
+Additions                                  Deletions
+None                                       ZON MULTIMEDIA SERVICOS
+
+
+
+MSCI RUSSIA INDEX
+Additions                                  Deletions
+POLYMETAL (RUB)                            PIK GROUP GDR
+
+
+
+MSCI SOUTH AFRICA INDEX
+Additions                                  Deletions
+DISCOVERY HOLDINGS                         BARLOWORLD
+
+
+
+MSCI SWEDEN INDEX
+Additions                                  Deletions
+None                                       MTG MODERN TIMES GROUP B
+
+
+
+MSCI SWITZERLAND INDEX
+Additions                                  Deletions
+SCHINDLER NAMEN                            EFG INTERNATIONAL
+                                           SULZER
+
+
+
+MSCI TURKEY INDEX
+Additions                                  Deletions
+None                                       ARCELIK
+                                           FORD OTOMOTIVE SANAYII
+
+
+
+MSCI UNITED KINGDOM INDEX
+Additions                                  Deletions
+FRESNILLO PLC                              DAILY MAIL & GEN TRUST A
+RANDGOLD RESOURCES                         HAYS
+                                           IMI
+                                           ITV
+                                           LOGICA
+                                           MEGGITT
+                                           STAGECOACH GROUP
+                                           TATE & LYLE
+                                           UNITED BUSINESS MEDIA
+
+
+
+AMERICAS
+
+MSCI ARGENTINA INDEX
+Additions                                  Deletions
+None                                       BANCO MACRO B
+                                           PETROBRAS ENERGIA PART B
+                                           SIDERAR A
+                                           TELECOM ARGENTINA B
+
+Page 4 of 6                 MSCI Global Standard Indices - May 13, 2009   © MSCI 2009, All rights reserved.
+MSCI BRAZIL INDEX
+Additions                                Deletions
+MARFRIG                                  DURATEX PN
+                                         GAFISA
+                                         LOJAS RENNER
+                                         SADIA PN
+                                         TAM PN
+
+
+
+MSCI CANADA INDEX
+Additions                                Deletions
+FRANCO-NEVADA CORP                       HARVEST ENERGY TRUST
+OPEN TEXT CORP                           MDS
+VERMILION ENERGY                         METHANEX CORP
+VITERRA                                  PRECISION DRILLING TRUST
+
+
+
+MSCI CHILE INDEX
+Additions                                Deletions
+AES GENER                                None
+
+
+
+MSCI MEXICO INDEX
+Additions                                Deletions
+None                                     BANCO COMPARTAMOS
+                                         EMPRESAS ICA
+
+
+
+MSCI PERU INDEX
+Additions                                Deletions
+BUENAVENTURA MINAS ADR                   BUENAVENTURA (MINAS)
+CREDICORP                                CIA MINERA MILPO
+SOUTHERN COPPER CORP                     CREDICORP (USD)
+                                         SOUTHERN COPPER C(USD
+
+
+
+MSCI USA INDEX
+Additions                                Deletions
+AIRGAS                                   ALPHA NAT RESOURCES
+AUTONATION                               AMYLIN PHARMACEUTICALS
+BLACKROCK A                              CAMDEN PROPERTY TRUST
+CALPINE CORP                             DYNEGY A
+CERNER CORP                              EASTMAN KODAK CO
+CROWN HOLDINGS                           FOREST OIL
+EATON VANCE CORP NV                      GANNETT CO
+EDWARDS LIFESCIENCES                     GENERAL MOTORS CORP
+FMC CORP                                 HEALTH NET
+IHS INC A                                HUNTINGTON BANCSHARES
+JEFFERIES GROUP                          LEXMARK INTERNATIONAL A
+LENDER PROCESSING SVCS                   MACERICH CO
+MAXIM INTEGRATED PRDCTS                  MGM MIRAGE
+METAVANTE HOLDING                        RELIANT ENERGY
+MYRIAD GENETICS                          SANDRIDGE ENERGY
+NUANCE COMMUNICATIONS                    SYNOVUS FINANCIAL CORP
+PEPSIAMERICAS                            TEREX CORP
+RAYONIER                                 UDR
+RED HAT                                  ZIONS BANCORP
+SBA COMMUNICATIONS A
+URS CORP
+WATSON PHARMACEUTICALS
+
+
+
+
+Page 5 of 6               MSCI Global Standard Indices - May 13, 2009   © MSCI 2009, All rights reserved.
+Notice and Disclaimer
+Copyright © 2009. All rights reserved
+
+•     This document and all of the information contained in it, including without limitation all text, data, graphs, charts (collectively, the
+      “Information”) is the property of MSCl Inc. (“MSCI”), Barra, Inc. (“Barra”), or their affiliates (including without limitation Financial Engineering
+      Associates, Inc.) (alone or with one or more of them, “MSCI Barra”), or their direct or indirect suppliers or any third party involved in the
+      making or compiling of the Information (collectively, the “MSCI Barra Parties”), as applicable, and is provided for informational purposes
+      only. The Information may not be reproduced or redisseminated in whole or in part without prior written permission from MSCI or Barra, as
+      applicable.
+
+      The Information may not be used to verify or correct other data, to create indices, risk models or analytics, or in connection with issuing,
+•     offering, sponsoring, managing or marketing any securities, portfolios, financial products or other investment vehicles based on, linked to,
+      tracking or otherwise derived from any MSCI or Barra product or data.
+
+
+
+•     Historical data and analysis should not be taken as an indication or guarantee of any future performance, analysis, forecast or prediction.
+
+
+
+•     None of the Information constitutes an offer to sell (or a solicitation of an offer to buy), or a promotion or recommendation of, any security,
+      financial product or other investment vehicle or any trading strategy, and none of the MSCI Barra Parties endorses, approves or otherwise
+      expresses any opinion regarding any issuer, securities, financial products or instruments or trading strategies. None of the Information,
+      MSCI Barra indices, models or other products or services is intended to constitute investment advice or a recommendation to make (or
+      refrain from making) any kind of investment decision and may not be relied on as such.
+
+•     The user of the Information assumes the entire risk of any use it may make or permit to be made of the Information.
+
+•     NONE OF THE MSCI BARRA PARTIES MAKES ANY EXPRESS OR IMPLIED WARRANTIES OR REPRESENTATIONS WITH RESPECT
+      TO THE INFORMATION (OR THE RESULTS TO BE OBTAINED BY THE USE THEREOF), AND TO THE MAXIMUM EXTENT
+      PERMITTED BY LAW, MSCI AND BARRA, EACH ON THEIR BEHALF AND ON THE BEHALF OF EACH MSCI BARRA PARTY, HEREBY
+      EXPRESSLY DISCLAIMS ALL IMPLIED WARRANTIES (INCLUDING, WITHOUT LIMITATION, ANY IMPLIED WARRANTIES OF
+      ORIGINALITY, ACCURACY, TIMELINESS, NON-INFRINGEMENT, COMPLETENESS, MERCHANTABILITY AND FITNESS FOR A
+      PARTICULAR PURPOSE) WITH RESPECT TO ANY OF THE INFORMATION.
+
+
+
+•     Without limiting any of the foregoing and to the maximum extent permitted by law, in no event shall any of the MSCI Barra Parties have any
+      liability regarding any of the Information for any direct, indirect, special, punitive, consequential (including lost profits) or any other damages
+      even if notified of the possibility of such damages. The foregoing shall not exclude or limit any liability that may not by applicable law be
+      excluded or limited, including without limitation (as applicable), any liability for death or personal injury to the extent that such injury results
+      from the negligence or wilful default of itself, its servants, agents or sub-contractors.
+
+•     Any use of or access to products, services or information of MSCI or Barra or their subsidiaries requires a license from MSCI or Barra, or
+      their subsidiaries, as applicable. MSCI, Barra, MSCI Barra, EAFE, Aegis, Cosmos, BarraOne, and all other MSCI and Barra product names
+      are the trademarks, registered trademarks, or service marks of MSCI, Barra or their affiliates, in the United States and other jurisdictions.
+      The Global Industry Classification Standard (GICS) was developed by and is the exclusive property of MSCI and Standard & Poor’s.
+      “Global Industry Classification Standard (GICS)” is a service mark of MSCI and Standard & Poor’s.
+
+
+
+
+About MSCI Barra
+MSCI Barra is a leading provider of investment decision support tools to investment institutions worldwide. MSCI Barra
+products include indices and portfolio risk and performance analytics for use in managing equity, fixed income and multi-
+asset class portfolios.
+
+The company’s flagship products are the MSCI International Equity Indices, which are estimated to have over
+USD 3 trillion benchmarked to them, and the Barra risk models and portfolio analytics, which cover 56 equity and 46 fixed
+income markets. MSCI Barra is headquartered in New York, with research and commercial offices around the world.
+Morgan Stanley, a global financial services firm, is the controlling shareholder of MSCI Barra.
+
+MSCI Barra was recently named Index Provider of the Year at the European Pensions Awards and Best Provider of
+Benchmark Indices in Aisa Pacific at the AsianInvestor Service Provider Awards.
+
+
+
+
+    Page 6 of 6                                            MSCI Global Standard Indices - May 13, 2009                          © MSCI 2009, All rights reserved.
+

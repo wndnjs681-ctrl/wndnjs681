@@ -1,0 +1,327 @@
+Geneva, May 16, 2011
+
+MSCI GLOBAL STANDARD INDICES
+
+The following are changes in constituents for the MSCI Global Standard Indices
+which will take place as of the close of May 31, 2011.
+
+SUMMARY PER COUNTRY and PER REGION:
+
+
+                               Nb of                       Nb of
+                               Securities                  Securities
+Region         Country         Added                       Deleted
+
+Asia Pacific
+               AUSTRALIA       2                           3
+               CHINA           8                           3
+               HONG KONG       1                           0
+               INDIA           6                           0
+               INDONESIA       1                           0
+               JAPAN           0                           20
+               KOREA           4                           3
+               MALAYSIA        3                           1
+               PHILIPPINES     1                           0
+               TAIWAN          0                           2
+
+                               Nb of                       Nb of
+                               Securities                  Securities
+Region         Country         Added                       Deleted
+
+Europe, Middle East and Africa
+             DENMARK           2                           0
+             EGYPT             0                           2
+             FRANCE            2                           2
+             GERMANY           0                           1
+             IRELAND           0                           1
+             ITALY             1                           0
+             NORWAY            1                           0
+             POLAND            1                           2
+             PORTUGAL          0                           1
+             RUSSIA            1                           1
+             SOUTH AFRICA      2                           1
+             SPAIN             0                           1
+             SWITZERLAND       1                           1
+             TURKEY            3                           0
+             UNITED KINGDOM    1                           3
+
+                               Nb of                       Nb of
+                               Securities                  Securities
+Region         Country         Added                       Deleted
+
+Americas
+               CANADA          3                           1
+               MEXICO          0                           1
+               USA             10                          7
+
+
+ASIA PACIFIC
+
+MSCI AUSTRALIA INDEX
+Additions                                Deletions
+ILUKA RESOURCES                          BILLABONG INTERNATIONAL
+LYNAS CORPORATION                        CSR
+                                         GOODMAN FIELDER
+
+
+MSCI CHINA INDEX
+Additions                                Deletions
+AVICHINA IND & TECH H                    CHINA TRAVEL INT'L
+CHINA MOLYBDENUM CO H                    HOPSON DEVELOPMENT HDGS
+CHINA STATE CONSTRUCTION                 SINOTRUK (HONG KONG)
+CHONGQING RURAL COMM H
+CSG HOLDING CO B
+INTIME DEPARTMENT STORE
+
+Page 1                                MSCI Global Standard Indices - May 16, 2011   © MSCI 2011, All rights reserved
+SANY HEAVY EQUIPMENT INT
+SIHUAN PHARMA HLDGS
+
+
+MSCI HONG KONG INDEX
+Additions                           Deletions
+GALAXY ENTERTAINMENT GRP            None
+
+
+MSCI INDIA INDEX
+Additions                           Deletions
+ASIAN PAINTS                        None
+BANK OF INDIA
+DABUR INDIA
+MUNDRA PORT AND SEZ
+SHRIRAM TRANSPORT FIN
+TITAN INDUSTRIES
+
+
+MSCI INDONESIA INDEX
+Additions                           Deletions
+XL AXIATA TBK                       None
+
+
+MSCI JAPAN INDEX
+Additions                           Deletions
+None                                CANON MARKETING JAPAN
+                                    DOWA HOLDINGS CO
+                                    FUJI MEDIA HOLDINGS
+                                    HANKYU HANSHIN HLDG
+                                    ITO EN
+                                    MATSUI SECURITIES CO
+                                    MITSUI MINING & SMELTING
+                                    MITSUMI ELECTRIC CO
+                                    NISSAN CHEMICAL IND
+                                    NISSHINBO HLDGS
+                                    OBIC CO
+                                    SAPPORO HOKUYO HOLDINGS
+                                    SAPPORO HOLDINGS
+                                    SENSHU IKEDA HOLDINGS
+                                    SEVENTY-SEVEN BANK
+                                    SHINKO ELECTRIC IND CO
+                                    TOKUYAMA CORP
+                                    TOKYO STEEL MFG CO
+                                    TOKYO TATEMONO CO
+                                    UNY CO
+
+
+MSCI KOREA INDEX
+Additions                           Deletions
+HYUNDAI HYSCO                       LG ELECTRONICS PREF
+HYUNDAI WIA CORP                    SK BROADBAND CO
+KOREA KUMHO PETROCHEM CO            TONG YANG SECURITIES
+KP CHEMICAL CORP
+
+
+MSCI MALAYSIA INDEX
+Additions                           Deletions
+MALAYSIA AIRPORTS HLDGS             MALAYSIAN AIRLINE SYSTEM
+MALAYSIA MARINE AND HEAV
+UEM LAND HOLDINGS
+
+
+MSCI PHILIPPINES INDEX
+Additions                           Deletions
+ICTSI INT'L CONTAINER               None
+
+
+MSCI TAIWAN INDEX
+Additions                           Deletions
+None                                MITAC INTERNATIONAL
+                                    PIXART IMAGING
+
+
+EUROPE, MIDDLE EAST AND AFRICA
+
+Page 2                           MSCI Global Standard Indices - May 16, 2011   © MSCI 2011, All rights reserved
+MSCI DENMARK INDEX
+Additions                    Deletions
+DANISCO                      None
+TDC
+
+
+MSCI EGYPT INDEX
+Additions                    Deletions
+None                         EL EZZ STEEL REBARS
+                             EL SEWEDY ELECTRIC CO
+
+
+MSCI FRANCE INDEX
+Additions                    Deletions
+ARKEMA                       BIOMERIEUX
+WENDEL                       PAGESJAUNES
+
+
+MSCI GERMANY INDEX
+Additions                    Deletions
+None                         PUMA
+
+
+MSCI IRELAND INDEX
+Additions                    Deletions
+None                         BANK IRELAND
+
+
+MSCI ITALY INDEX
+Additions                    Deletions
+BULGARI                      None
+
+
+MSCI NORWAY INDEX
+Additions                    Deletions
+GJENSIDIGE FORSIKRING        None
+
+
+MSCI POLAND INDEX
+Additions                    Deletions
+SYNTHOS                      ING BANK SLASKI SA
+                             PBG
+
+
+MSCI PORTUGAL INDEX
+Additions                    Deletions
+None                         BRISA
+
+
+MSCI RUSSIA INDEX
+Additions                    Deletions
+OJSC LSR GROUP GDR           OGK-4 (RUB)
+
+
+MSCI SOUTH AFRICA INDEX
+Additions                    Deletions
+BARLOWORLD                   MURRAY & ROBERTS HLDGS
+LIFE HEALTHCARE GROUP
+
+
+MSCI SPAIN INDEX
+Additions                    Deletions
+None                         BANCO DE VALENCIA
+
+
+MSCI SWITZERLAND INDEX
+Additions                    Deletions
+SULZER                       LOGITECH NAMEN
+
+
+MSCI TURKEY INDEX
+Additions                    Deletions
+EMLAK KONUT GAYRIMENKUL      None
+TAV HAVALIMANLARI HLDG
+
+Page 3                    MSCI Global Standard Indices - May 16, 2011   © MSCI 2011, All rights reserved
+TURKIYE SISE VE CAM FAB.
+
+
+MSCI UNITED KINGDOM INDEX
+Additions                      Deletions
+WOOD GROUP (JOHN)              CABLE & WIRELESS WORLDW.
+                               FIRSTGROUP
+                               THOMAS COOK GROUP
+
+
+AMERICAS
+
+MSCI CANADA INDEX
+Additions                      Deletions
+BELL ALIANT                    SHERRITT INT'L CORP RV
+EQUINOX MINERALS
+TOURMALINE OIL CORP
+
+
+MSCI MEXICO INDEX
+Additions                      Deletions
+None                           DESARROLLADORA HOMEX
+
+
+MSCI USA INDEX
+Additions                      Deletions
+CONTINENTAL RESOURCES          AMERICAN EAGLE OUTF.
+GREEN MOUNT COF ROASTERS       LENDER PROCESSING SVCS
+HCA HOLDINGS                   MEMC ELECTRONIC MATRLS
+HERTZ GLOBAL HOLDING           TELEPHONE & DATA SYSTEMS
+KINDER MORGAN                  TRANSATLANTIC HOLDINGS
+LULULEMON ATHLETICA            VALIDUS HOLDINGS
+NIELSEN HOLDINGS               WHITE MOUNTAIN INSURANCE
+SIRIUS XM RADIO
+WALTER ENERGY
+WHITING PETROLEUM
+
+
+
+
+Page 4                      MSCI Global Standard Indices - May 16, 2011   © MSCI 2011, All rights reserved
+Notice and Disclaimer
+
+•     This document and all of the information contained in it, including without limitation all text, data, graphs, charts (collectively, the “Information”) is the property of
+      MSCl Inc., its subsidiaries (including without limitation Barra, Inc. and the RiskMetrics Group, Inc.) and/or their subsidiaries (including without limitation the FEA, ISS,
+      and CFRA companies) (alone or with one or more of them, “MSCI”), or their direct or indirect suppliers or any third party involved in the making or compiling of the
+      Information (collectively (including MSCI), the “MSCI Parties” or individually, an “MSCI Party”), as applicable, and is provided for informational purposes only. The
+      Information may not be reproduced or redisseminated in whole or in part without prior written permission from the applicable MSCI Party.
+
+•     The Information may not be used to verify or correct other data, to create indices, risk models or analytics, or in connection with issuing, offering, sponsoring,
+      managing or marketing any securities, portfolios, financial products or other investment vehicles based on, linked to, tracking or otherwise derived from any MSCI
+      products or data.
+
+•     Historical data and analysis should not be taken as an indication or guarantee of any future performance, analysis, forecast or prediction.
+
+•     None of the Information constitutes an offer to sell (or a solicitation of an offer to buy), or a promotion or recommendation of, any security, financial
+      product or other investment vehicle or any trading strategy, and none of the MSCI Parties endorses, approves or otherwise expresses any opinion
+      regarding any issuer, securities, financial products or instruments or trading strategies. None of the Information, MSCI indices, models or other products
+      or services is intended to constitute investment advice or a recommendation to make (or refrain from making) any kind of investment decision and may
+      not be relied on as such.
+
+•     The user of the Information assumes the entire risk of any use it may make or permit to be made of the Information.
+
+•     NONE OF THE MSCI PARTIES MAKES ANY EXPRESS OR IMPLIED WARRANTIES OR REPRESENTATIONS WITH RESPECT TO THE INFORMATION
+      (OR THE RESULTS TO BE OBTAINED BY THE USE THEREOF), AND TO THE MAXIMUM EXTENT PERMITTED BY LAW, MSCI, ON ITS BEHALF AND
+      ON THE BEHALF OF EACH MSCI PARTY, HEREBY EXPRESSLY DISCLAIMS ALL IMPLIED WARRANTIES (INCLUDING, WITHOUT LIMITATION, ANY
+      IMPLIED WARRANTIES OF ORIGINALITY, ACCURACY, TIMELINESS, NON-INFRINGEMENT, COMPLETENESS, MERCHANTABILITY AND FITNESS FOR A
+      PARTICULAR PURPOSE) WITH RESPECT TO ANY OF THE INFORMATION.
+
+•     Without limiting any of the foregoing and to the maximum extent permitted by law, in no event shall any of the MSCI Parties have any liability regarding
+      any of the Information for any direct, indirect, special, punitive, consequential (including lost profits) or any other damages even if notified of the
+      possibility of such damages. The foregoing shall not exclude or limit any liability that may not by applicable law be excluded or limited, including without
+      limitation (as applicable), any liability for death or personal injury to the extent that such injury results from the negligence or wilful default of itself, its
+      servants, agents or sub-contractors.
+
+•     Any use of or access to products, services or information of MSCI requires a license from MSCI. MSCI, Barra, RiskMetrics, ISS, CFRA, FEA, EAFE, Aegis, Cosmos,
+      BarraOne, and all other MSCI product names are the trademarks, registered trademarks, or service marks of MSCI in the United States and other jurisdictions.
+      The Global Industry Classification Standard (GICS) was developed by and is the exclusive property of MSCI and Standard & Poor's. “Global Industry Classification
+      Standard (GICS)” is a service mark of MSCI and Standard & Poor's.
+
+© 2011 MSCI. All rights reserved.
+
+About MSCI
+
+MSCI Inc. is a leading provider of investment decision support tools to investors globally, including asset managers, banks, hedge funds and pension
+funds. MSCI products and services include indices, portfolio risk and performance analytics, and governance tools.
+
+The company's flagship product offerings are: the MSCI indices which include over 120,000 daily indices covering more than 70 countries; Barra
+portfolio risk and performance analytics covering global equity and fixed income markets; RiskMetrics market and credit risk analytics; ISS governance
+research and outsourced proxy voting and reporting services; FEA valuation models and risk management software for the energy and commodities
+markets; and CFRA forensic accounting risk research, legal/regulatory risk assessment, and due-diligence. MSCI is headquartered in New York, with
+research and commercial offices around the world.
+
+
+
+
+Page 5                                                    MSCI Global Standard Indices - May 16, 2011                                 © MSCI 2011, All rights reserved
+

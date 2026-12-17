@@ -1,0 +1,360 @@
+Geneva, November 10, 2010
+
+MSCI GLOBAL STANDARD INDICES
+
+The following are changes in constituents for the MSCI Global Standard Indices
+which will take place as of the close of November 30, 2010.
+
+SUMMARY PER COUNTRY and PER REGION:
+
+
+                               Nb of                         Nb of
+                               Securities                    Securities
+Region         Country         Added                         Deleted
+
+Asia Pacific
+               AUSTRALIA       1                             2
+               CHINA           15                            1
+               HONG KONG       2                             1
+               INDIA           5                             1
+               INDONESIA       2                             0
+               JAPAN           3                             4
+               KOREA           4                             1
+               PHILIPPINES     2                             0
+               SINGAPORE       1                             0
+               TAIWAN          7                             3
+               THAILAND        2                             0
+
+                               Nb of                         Nb of
+                               Securities                    Securities
+Region         Country         Added                         Deleted
+
+Europe, Middle East and Africa
+             BELGIUM           1                             0
+             CZECH REPUBLIC    0                             1
+             EGYPT             1                             0
+             FRANCE            0                             1
+             GERMANY           5                             0
+             GREECE            0                             1
+             ISRAEL            0                             2
+             ITALY             0                             2
+             POLAND            1                             0
+             RUSSIA            1                             0
+             SOUTH AFRICA      1                             0
+             SPAIN             1                             1
+             SWEDEN            1                             1
+             SWITZERLAND       1                             1
+             TURKEY            0                             1
+             UNITED KINGDOM    2                             0
+
+                               Nb of                         Nb of
+                               Securities                    Securities
+Region         Country         Added                         Deleted
+
+Americas
+               BRAZIL          7                             0
+               CANADA          5                             2
+               CHILE           1                             0
+               COLOMBIA        1                             0
+               MEXICO          2                             0
+               USA             7                             9
+
+
+ASIA PACIFIC
+
+MSCI AUSTRALIA INDEX
+Additions                                  Deletions
+RAMSAY HEALTH CARE                         ARISTOCRAT LEISURE
+                                           ENERGY RESOURCES OF AUST
+
+
+MSCI CHINA INDEX
+Additions                                  Deletions
+BOSIDENG INTL HLDGS                        YANTAI CHANGYU PIONEER B
+BRILLIANCE CHINA AUTO
+
+Page 1                                MSCI Global Standard Indices - November 10, 2010   © MSCI 2010, All rights reserved
+CHINA GAS HOLDINGS
+CHINA NATNL MATERIAL   H
+CHINA RESOURCES CEMENT
+CHINA SHANSHUI CEMENT GR
+CHINA STH AIRLINES H
+EVERGRANDE REAL ESTATE
+GCL POLY ENERGY
+GREAT WALL MOTOR H
+HENGDELI HOLDINGS
+LONKING HOLDINGS
+YUEXIU PROPERTY CO
+ZHAOJIN MINING IND H
+ZHUZHOU CSR TIMES ELEC H
+
+
+MSCI HONG KONG INDEX
+Additions                       Deletions
+INDL&COMM BK CHINA(ASIA)        TELEVISION BROADCASTS
+SJM HOLDINGS
+
+
+MSCI INDIA INDEX
+Additions                       Deletions
+CANARA BANK                     RELIANCE NATURAL RESOURC
+INDUSIND BANK
+LIC HOUSING FINANCE
+LUPIN
+ULTRATECH CEMENT
+
+
+MSCI INDONESIA INDEX
+Additions                       Deletions
+CHAROEN POKPHAND INDON.         None
+KALBE FARMA
+
+
+MSCI JAPAN INDEX
+Additions                       Deletions
+GREE                            ACOM CO
+MIRACA HOLDINGS                 JAFCO CO
+NABTESCO CORP                   NISSHA PRINTING CO
+                                TAIHEIYO CEMENT CORP
+
+
+MSCI KOREA INDEX
+Additions                       Deletions
+HANJIN SHIPPING CO (NEW)        HITE BREWERY CO (NEW)
+HYUNDAI MERCHANT MARINE
+LG CHEM PREF
+MANDO
+
+
+MSCI PHILIPPINES INDEX
+Additions                       Deletions
+ABOITIZ POWER                   None
+ALLIANCE GLOBAL GROUP
+
+
+MSCI SINGAPORE INDEX
+Additions                       Deletions
+GLOBAL LOGISTICS PROP           None
+
+
+MSCI TAIWAN INDEX
+Additions                       Deletions
+CHINA MOTOR CORP                CHINESE GAMER INT'L
+CHINA PETROCHEMICAL DEV         COMPAL COMMUNICATIONS
+HIGHWEALTH CONSTRUCTION         MICRO-STAR INTERNATIONAL
+LEE CHANG YUNG CHEM IND
+NAN KANG RUBBER TIRE CO
+SINOAMERICAN SILICON PRO
+TAINAN SPINNING
+
+
+MSCI THAILAND INDEX
+
+Page 2                     MSCI Global Standard Indices - November 10, 2010   © MSCI 2010, All rights reserved
+Additions                             Deletions
+INDORAMA VENTURES                     None
+THAI AIRWAYS INT'L
+
+
+EUROPE, MIDDLE EAST AND AFRICA
+
+MSCI BELGIUM INDEX
+Additions                             Deletions
+BEKAERT                               None
+
+
+MSCI CZECH REPUBLIC INDEX
+Additions                             Deletions
+None                                  CENTRAL EUROPEAN MEDIA A
+
+
+MSCI EGYPT INDEX
+Additions                             Deletions
+NATIONAL STE GENERALE BK              None
+
+
+MSCI FRANCE INDEX
+Additions                             Deletions
+None                                  IPSEN
+
+
+MSCI GERMANY INDEX
+Additions                             Deletions
+BRENNTAG                              None
+KABEL DEUTSCHLAND HOLD
+LANXESS
+PROSIEBEN SAT1 MEDIA VZ
+SPRINGER (AXEL)
+
+
+MSCI GREECE INDEX
+Additions                             Deletions
+None                                  BANK OF PIRAEUS
+
+
+MSCI ISRAEL INDEX
+Additions                             Deletions
+None                                  DISCOUNT INVESTMENT CORP
+                                      ORMAT INDUSTRIES
+
+
+MSCI ITALY INDEX
+Additions                             Deletions
+None                                  BANCA POPOLARE MILANO
+                                      MEDIOLANUM
+
+
+MSCI POLAND INDEX
+Additions                             Deletions
+ENEA POLAND                           None
+
+
+MSCI RUSSIA INDEX
+Additions                             Deletions
+TRANSNEFT PREF (RUB)                  None
+
+
+MSCI SOUTH AFRICA INDEX
+Additions                             Deletions
+SPAR GROUP (ZA)                       None
+
+
+MSCI SPAIN INDEX
+Additions                             Deletions
+AMADEUS IT HLDG A                     GAMESA CORP TECNOLOGICA
+
+
+MSCI SWEDEN INDEX
+Additions                             Deletions
+
+Page 3                           MSCI Global Standard Indices - November 10, 2010   © MSCI 2010, All rights reserved
+INDUSTRIVARDEN C                 SSAB SVENSKT STAL B
+
+
+MSCI SWITZERLAND INDEX
+Additions                        Deletions
+TRANSOCEAN                       NOBEL BIOCARE HLDGS INH
+
+
+MSCI TURKEY INDEX
+Additions                        Deletions
+None                             DOGAN SIRKETLER GRUBU
+
+
+MSCI UNITED KINGDOM INDEX
+Additions                        Deletions
+ESSAR ENERGY                     None
+WEIR GROUP
+
+
+AMERICAS
+
+MSCI BRAZIL INDEX
+Additions                        Deletions
+AMIL PARTICIPACOES               None
+ANHANGUERA EDU UNIT
+CIA HERING
+DIAGNOSTICOS AMERICA ON
+ECORODOVIAS INFRA E LOG
+ODONTOPREV ON
+TOTVS
+
+
+MSCI CANADA INDEX
+Additions                        Deletions
+BAYTEX ENERGY TRUST              ENSIGN ENERGY SERVICES
+CENTERRA GOLD                    PROVIDENT ENERGY TRUST
+MEG ENERGY CORP
+OSISKO MINING CORP
+PENGROWTH ENERGY TRUST
+
+
+MSCI CHILE INDEX
+Additions                        Deletions
+CORPBANCA                        None
+
+
+MSCI COLOMBIA INDEX
+Additions                        Deletions
+CORP FIN COLOMBIANA ORD          None
+
+
+MSCI MEXICO INDEX
+Additions                        Deletions
+BANCO COMPARTAMOS                None
+EMBOTELLADORAS ARCA
+
+
+MSCI USA INDEX
+Additions                        Deletions
+ALEXION PHARMACEUTICALS          AUTONATION
+AUTOLIV                          CHARLES RIVER LABS INTL
+AVAGO TECHNOLOGIES               DEAN FOODS CORP
+CB RICHARD ELLIS GROUP           HARSCO CORP
+CHIPOTLE MEXICAN GRILL           ITT EDUCATIONAL SERVICES
+CONCHO RESOURCES                 LEVEL 3 COMMUNICATIONS
+TRW AUTOMOTIVE                   SUPERVALU
+                                 TFS FINANCIAL
+                                 TRANSOCEAN (NEW)
+
+
+
+
+Page 4                      MSCI Global Standard Indices - November 10, 2010   © MSCI 2010, All rights reserved
+Notice and Disclaimer
+
+•     This document and all of the information contained in it, including without limitation all text, data, graphs, charts (collectively, the “Information”) is the property of
+      MSCl Inc., its subsidiaries (including without limitation Barra, Inc. and the RiskMetrics Group, Inc.) and/or their subsidiaries (including without limitation the FEA, ISS,
+      and CFRA companies) (alone or with one or more of them, “MSCI”), or their direct or indirect suppliers or any third party involved in the making or compiling of the
+      Information (collectively (including MSCI), the “MSCI Parties” or individually, an “MSCI Party”), as applicable, and is provided for informational purposes only. The
+      Information may not be reproduced or redisseminated in whole or in part without prior written permission from the applicable MSCI Party.
+
+•     The Information may not be used to verify or correct other data, to create indices, risk models or analytics, or in connection with issuing, offering, sponsoring,
+      managing or marketing any securities, portfolios, financial products or other investment vehicles based on, linked to, tracking or otherwise derived from any MSCI
+      products or data.
+
+•     Historical data and analysis should not be taken as an indication or guarantee of any future performance, analysis, forecast or prediction.
+
+•     None of the Information constitutes an offer to sell (or a solicitation of an offer to buy), or a promotion or recommendation of, any security, financial
+      product or other investment vehicle or any trading strategy, and none of the MSCI Parties endorses, approves or otherwise expresses any opinion
+      regarding any issuer, securities, financial products or instruments or trading strategies. None of the Information, MSCI indices, models or other products
+      or services is intended to constitute investment advice or a recommendation to make (or refrain from making) any kind of investment decision and may
+      not be relied on as such.
+
+•     The user of the Information assumes the entire risk of any use it may make or permit to be made of the Information.
+
+•     NONE OF THE MSCI PARTIES MAKES ANY EXPRESS OR IMPLIED WARRANTIES OR REPRESENTATIONS WITH RESPECT TO THE INFORMATION
+      (OR THE RESULTS TO BE OBTAINED BY THE USE THEREOF), AND TO THE MAXIMUM EXTENT PERMITTED BY LAW, MSCI, ON ITS BEHALF AND
+      ON THE BEHALF OF EACH MSCI PARTY, HEREBY EXPRESSLY DISCLAIMS ALL IMPLIED WARRANTIES (INCLUDING, WITHOUT LIMITATION, ANY
+      IMPLIED WARRANTIES OF ORIGINALITY, ACCURACY, TIMELINESS, NON-INFRINGEMENT, COMPLETENESS, MERCHANTABILITY AND FITNESS FOR A
+      PARTICULAR PURPOSE) WITH RESPECT TO ANY OF THE INFORMATION.
+
+•     Without limiting any of the foregoing and to the maximum extent permitted by law, in no event shall any of the MSCI Parties have any liability regarding
+      any of the Information for any direct, indirect, special, punitive, consequential (including lost profits) or any other damages even if notified of the
+      possibility of such damages. The foregoing shall not exclude or limit any liability that may not by applicable law be excluded or limited, including without
+      limitation (as applicable), any liability for death or personal injury to the extent that such injury results from the negligence or wilful default of itself, its
+      servants, agents or sub-contractors.
+
+•     Any use of or access to products, services or information of MSCI requires a license from MSCI. MSCI, Barra, RiskMetrics, ISS, CFRA, FEA, EAFE, Aegis, Cosmos,
+      BarraOne, and all other MSCI product names are the trademarks, registered trademarks, or service marks of MSCI in the United States and other jurisdictions.
+      The Global Industry Classification Standard (GICS) was developed by and is the exclusive property of MSCI and Standard & Poor's. “Global Industry Classification
+      Standard (GICS)” is a service mark of MSCI and Standard & Poor's.
+
+© 2010 MSCI. All rights reserved.
+
+About MSCI
+
+MSCI Inc. is a leading provider of investment decision support tools to investors globally, including asset managers, banks, hedge funds and pension
+funds. MSCI products and services include indices, portfolio risk and performance analytics, and governance tools.
+
+The company's flagship product offerings are: the MSCI indices which include over 120,000 daily indices covering more than 70 countries; Barra
+portfolio risk and performance analytics covering global equity and fixed income markets; RiskMetrics market and credit risk analytics; ISS governance
+research and outsourced proxy voting and reporting services; FEA valuation models and risk management software for the energy and commodities
+markets; and CFRA forensic accounting risk research, legal/regulatory risk assessment, and due-diligence. MSCI is headquartered in New York, with
+research and commercial offices around the world.
+
+
+
+
+Page 5                                                MSCI Global Standard Indices - November 10, 2010                                © MSCI 2010, All rights reserved
+
