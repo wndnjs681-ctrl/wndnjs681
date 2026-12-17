@@ -26,21 +26,14 @@
 "LOTTE CHILSUNG BEVERAGE",
 "NCSOFT CORP",
 "NONG SHIM CO (NEW)",
-"ORION CORP",
-"PACIFIC CORP",
-"POONGSAN CORP",
-"S1 CORP (KR)",
-"SAMSUNG FINE CHEMICAL",
-"STX ENGINE CO",
-"YUHAN CORP"
+"ORION CORP"
 ]
 },
 {
 "rv": "2008-08",
 "ann": "2008-08-13",
 "in": [
-"S1 CORP (KR)",
-"EUROPE, MIDDLE EAST AND AFRICA"
+"S1 CORP (KR)"
 ],
 "out": []
 },
@@ -195,8 +188,7 @@
 "rv": "2012-08",
 "ann": "2012-08-15",
 "in": [
-"AMOREG",
-"EUROPE, MIDDLE EAST AND AFRICA"
+"AMOREG"
 ],
 "out": [
 "STX PAN OCEAN"
@@ -379,9 +371,7 @@
 {
 "rv": "2017-08",
 "ann": "2017-08-10",
-"in": [
-"EUROPE, MIDDLE EAST AND AFRICA"
-],
+"in": [],
 "out": [
 "LG UPLUS"
 ]

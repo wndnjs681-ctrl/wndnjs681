@@ -29,6 +29,8 @@ def parse(path):
             continue
         if s.startswith("Additions") and "Deletions" in s:
             cut = l.find("Deletions"); continue
+        if re.fullmatch(r"[A-Z ,]*(AMERICAS|EUROPE|ASIA|PACIFIC|MIDDLE EAST|AFRICA)[A-Z ,]*", s):
+            break
         a, d = l[:cut].strip(), l[cut:].strip()
         # 왼쪽 칸이 밀린 경우: 두 칸 이상 공백으로 나눈다
         if a and len(a) > 0 and not d:

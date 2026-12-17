@@ -10,7 +10,7 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -19,7 +19,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: sudo apt-get install -y -qq poppler-utils >/dev/null && pip install --quiet requests finance-datareader
-      - run: python msci_hist_fetch.py
+      - run: python msci_hist_fetch.py && python msci_hist_parse.py && python msci_backtest.py
       - name: Commit
         run: |
           git config user.name  "github-actions[bot]"
