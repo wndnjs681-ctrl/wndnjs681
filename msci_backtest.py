@@ -263,6 +263,14 @@ def main():
             summ[k][per_name] = {col: round(float(pd.to_numeric(dd[col], errors="coerce").mean()), 2)
                                  for col in ("pre20", "a2e", "e1", "post20")} | {"n": int(len(dd))}
 
+    snaps = {rv: [[c, round(float(v))] for c, v in mc.head(450).items()] for rv, (mc, _, _) in snap.items()}
+    atvs = {rv: {c: round(float(v), 1) for c, v in a.dropna().items() if comp.get(c) in set(mc.head(450).index)}
+            for rv, (mc, _, a) in snap.items()}
+    lst = {c: [str(close[c].first_valid_index())[:10], str(close[c].last_valid_index())[:10]] for c in close.columns}
+    json.dump({"snaps": snaps, "atv": atvs, "names": {c: sec[c]["n"] for c in sec}, "life": lst,
+               "dates": {r["rv"]: [str(days[r["ic"]])[:10], str(days[r["ia"]])[:10] if r["ia"] is not None else None,
+                                   str(days[min(r["ie"], len(days) - 1)])[:10]] for r in reviews}},
+              open(os.path.join(OUT, "bt_snap.json"), "w"), ensure_ascii=False)
     res = {"made": time.strftime("%Y-%m-%d %H:%M"), "span": [reviews[0]["rv"], reviews[-1]["rv"]],
            "nreview": len(reviews), "summary": summ, "best": best,
            "grid_top": sorted(grid, key=lambda g: -g["score"])[:15], "reviews": rv_rows, "cases": cases}
