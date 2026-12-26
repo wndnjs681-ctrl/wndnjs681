@@ -1,0 +1,36 @@
+{
+ "generated_at": "2026-12-26T11:57:21+09:00",
+ "markets": {
+  "kr": {
+   "asof": "2026-12-24",
+   "n": 1216,
+   "shards": 16,
+   "sc": 1,
+   "daily_years": 2.0,
+   "from": "2000-01-04",
+   "bytes": 14347616,
+   "max_shard": 997727
+  },
+  "us": {
+   "asof": "2026-12-24",
+   "n": 1237,
+   "shards": 16,
+   "sc": 100,
+   "daily_years": 2.0,
+   "from": "2000-01-03",
+   "bytes": 18205675,
+   "max_shard": 1370910
+  }
+ },
+ "diag": {
+  "us": {
+   "inc": 1237,
+   "full": 0,
+   "refetch": 0,
+   "fail": 0,
+   "skipped": 0,
+   "jumps": 489,
+   "fails": []
+  }
+ }
+}
